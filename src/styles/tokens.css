@@ -1,0 +1,540 @@
+/**
+  * Do not edit directly, this file was auto-generated via Style Dictionary.
+  * Run "npm run tokens" after updating JSON files in /tokens.
+  */
+
+  /**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --space-scale-12-m: 12px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-14-m: 14px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-8-s: 8px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-10-s: 10px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-22-xl: 22px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-24-xl: 24px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-28-xl: 28px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-2-xxs: 2px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-5-xs: 5px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-6-xs: 6px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-16-l: 16px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-18-l: 18px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-20-l: 20px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-15p5-l: 15.5px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-32-xxl: 32px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-36-xxl: 36px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-31p5-xxl: 31.5px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-40-xxxl: 40px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-80-7xl: 80px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-64-6xl: 64px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-68-6xl: 68px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-96-8xl: 96px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-104-8xl: 104px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-108-9xl: 108px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-112-9xl: 112px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-48-4xl: 48px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-58-5xl: 58px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-56-5xl: 56px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-144-10xl: 144px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-176-11xl: 176px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-172-11xl: 172px; /** Source value. Apply its semantic alias to designs. */
+  --space-scale-224-12xl: 224px; /** Source value. Apply its semantic alias to designs. */
+  --type-font-family: Inter; /** Source value. Apply its semantic alias to designs. */
+  --type-weight-bold: 700; /** Source value. Apply its semantic alias to designs. */
+  --type-weight-regular: 400; /** Source value. Apply its semantic alias to designs. */
+  --type-weight-medium: 500; /** Source value. Apply its semantic alias to designs. */
+  --type-weight-semi-bold: Semi Bold; /** Source value. Apply its semantic alias to designs. */
+  --type-size-21-l: 21px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-12-xxs: 12px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-16-s: 16px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-14-xs: 14px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-17-s: 17px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-18-m: 18px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-20-l: 20px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-24-xl: 24px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-30-xxl: 30px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-48-4xl: 48px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-72-6xl: 72px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-54-5xl: 54px; /** Source value. Apply its semantic alias to designs. */
+  --type-size-36-xxxl: 36px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-24-xl: 24px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-20-l: 20px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-22-l: 22px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-18-m: 18px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-36-xxxl: 36px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-28-xxl: 28px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-32-xxl: 32px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-26-xl: 26px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-58-5xl: 58px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-40-xxxl: 40px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-16-s: 16px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-48-4xl: 48px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-72-6xl: 72px; /** Source value. Apply its semantic alias to designs. */
+  --type-leading-60-5xl: 60px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-0-body-labels-captions-brand-kit-and-group-titles: 0px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-neg0p45-content-headings: -0.45px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-neg1p2-page-titles: -1.2px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-neg3p6-display-titles: -3.6px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-neg0p75-primary-section-titles: -0.75px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-neg1-cta-titles: -1px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-neg0p6-secondary-section-titles: -0.6px; /** Source value. Apply its semantic alias to designs. */
+  --type-tracking-neg0p9-featured-section-titles: -0.9px; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-050-base: #F1F3F9; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-850-base: #1F2937; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-700-base: #334155; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-800-base: #1E293B; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-025-base: #F8FAFC; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-500-base: #64748B; /** Source value. Apply its semantic alias to designs. */
+  --color-neutral-000-base: #FFFFFF; /** Source value. Apply its semantic alias to designs. */
+  --color-neutral-1000-base: #000000; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-600-base: #4F46E5; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-300-base: #A5B4FC; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-100-base: #E0E7FF; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-050-base: #EEF2FF; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-400-base: #9AA7C9; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-800-base: #39486C; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-700-base: #4B5D83; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-050-base: #F1F3FA; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-100-base: #EDEEF6; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-200-base: #DBE2F0; /** Source value. Apply its semantic alias to designs. */
+  --color-palette-01-dark: #7873E0; /** Supplied dark palette #7873E0 · positions 1, 7, 18. Semantic colors reference this value in Dark mode. */
+  --color-palette-02-dark: #23293A; /** Supplied dark palette #23293A · positions 2, 22. Semantic colors reference this value in Dark mode. */
+  --color-palette-03-dark: #B0BCF6; /** Supplied dark palette #B0BCF6 · positions 3, 19. Semantic colors reference this value in Dark mode. */
+  --color-palette-04-dark: #1A1A1A; /** Supplied dark palette #1A1A1A · positions 4. Semantic colors reference this value in Dark mode. */
+  --color-palette-05-dark: #202B35; /** Supplied dark palette #202B35 · positions 5. Semantic colors reference this value in Dark mode. */
+  --color-palette-06-dark: #23293B; /** Supplied dark palette #23293B · positions 6, 11, 23. Semantic colors reference this value in Dark mode. */
+  --color-palette-08-dark: #C1CCDC; /** Supplied dark palette #C1CCDC · positions 8. Semantic colors reference this value in Dark mode. */
+  --color-palette-09-dark: #B1BCCC; /** Supplied dark palette #B1BCCC · positions 9, 13. Semantic colors reference this value in Dark mode. */
+  --color-palette-10-dark: #919CAB; /** Supplied dark palette #919CAB · positions 10. Semantic colors reference this value in Dark mode. */
+  --color-palette-12-dark: #EBEBEB; /** Supplied dark palette #EBEBEB · positions 12, 17, 24. Semantic colors reference this value in Dark mode. */
+  --color-palette-14-dark: #C3CDDA; /** Supplied dark palette #C3CDDA · positions 14. Semantic colors reference this value in Dark mode. */
+  --color-palette-15-dark: #ADB6CE; /** Supplied dark palette #ADB6CE · positions 15. Semantic colors reference this value in Dark mode. */
+  --color-palette-16-dark: #242C3C; /** Supplied dark palette #242C3C · positions 16. Semantic colors reference this value in Dark mode. */
+  --color-palette-20-dark: #25283E; /** Supplied dark palette #25283E · positions 20. Semantic colors reference this value in Dark mode. */
+  --color-palette-21-dark: #24293B; /** Supplied dark palette #24293B · positions 21. Semantic colors reference this value in Dark mode. */
+  --inset-page-gutter-20-40: 40px; /** 360 px → 20 px; 1512 px → 40 px. Fluid handoff: clamp(20px, 13.7500px + 1.7361vw, 40px). Figma modes preview the endpoints. */
+  --inset-navigation-8-20: 20px; /** 360 px → 8 px; 1512 px → 20 px. Fluid handoff: clamp(8px, 4.2500px + 1.0417vw, 20px). Figma modes preview the endpoints. */
+  --inset-section-36-96: 96px; /** 360 px → 36 px; 1512 px → 96 px. Fluid handoff: clamp(36px, 17.2500px + 5.2083vw, 96px). Figma modes preview the endpoints. */
+  --inset-section-28-64: 64px; /** 360 px → 28 px; 1512 px → 64 px. Fluid handoff: clamp(28px, 16.7500px + 3.1250vw, 64px). Figma modes preview the endpoints. */
+  --inset-section-28-40: 40px; /** 360 px → 28 px; 1512 px → 40 px. Fluid handoff: clamp(28px, 24.2500px + 1.0417vw, 40px). Figma modes preview the endpoints. */
+  --inset-section-40-96: 96px; /** 360 px → 40 px; 1512 px → 96 px. Fluid handoff: clamp(40px, 22.5000px + 4.8611vw, 96px). Figma modes preview the endpoints. */
+  --inset-card-16-32: 32px; /** 360 px → 16 px; 1512 px → 32 px. Fluid handoff: clamp(16px, 11.0000px + 1.3889vw, 32px). Figma modes preview the endpoints. */
+  --inset-section-40-112: 112px; /** 360 px → 40 px; 1512 px → 112 px. Fluid handoff: clamp(40px, 17.5000px + 6.2500vw, 112px). Figma modes preview the endpoints. */
+  --inset-cta-20-24: 24px; /** 360 px → 20 px; 1512 px → 24 px. Fluid handoff: clamp(20px, 18.7500px + 0.3472vw, 24px). Figma modes preview the endpoints. */
+  --inset-cta-32-68: 68px; /** 360 px → 32 px; 1512 px → 68 px. Fluid handoff: clamp(32px, 20.7500px + 3.1250vw, 68px). Figma modes preview the endpoints. */
+  --inset-section-36-80: 80px; /** 360 px → 36 px; 1512 px → 80 px. Fluid handoff: clamp(36px, 22.2500px + 3.8194vw, 80px). Figma modes preview the endpoints. */
+  --inset-section-28-144: 144px; /** 360 px → 28 px; 1512 px → 144 px. Fluid handoff: clamp(28px, -8.2500px + 10.0694vw, 144px). Figma modes preview the endpoints. */
+  --inset-section-40-80: 80px; /** 360 px → 40 px; 1512 px → 80 px. Fluid handoff: clamp(40px, 27.5000px + 3.4722vw, 80px). Figma modes preview the endpoints. */
+  --inset-card-16-18: 18px; /** 360 px → 16 px; 1512 px → 18 px. Fluid handoff: clamp(16px, 15.3750px + 0.1736vw, 18px). Figma modes preview the endpoints. */
+  --inset-section-40-64: 64px; /** 360 px → 40 px; 1512 px → 64 px. Fluid handoff: clamp(40px, 32.5000px + 2.0833vw, 64px). Figma modes preview the endpoints. */
+  --inset-info-16-24: 24px; /** 360 px → 16 px; 1512 px → 24 px. Fluid handoff: clamp(16px, 13.5000px + 0.6944vw, 24px). Figma modes preview the endpoints. */
+  --inset-section-40-48: 48px; /** 360 px → 40 px; 1512 px → 48 px. Fluid handoff: clamp(40px, 37.5000px + 0.6944vw, 48px). Figma modes preview the endpoints. */
+  --inset-panel-16-24: 24px; /** 360 px → 16 px; 1512 px → 24 px. Fluid handoff: clamp(16px, 13.5000px + 0.6944vw, 24px). Figma modes preview the endpoints. */
+  --inset-cta-32-36: 36px; /** 360 px → 32 px; 1512 px → 36 px. Fluid handoff: clamp(32px, 30.7500px + 0.3472vw, 36px). Figma modes preview the endpoints. */
+  --inset-section-40-144: 144px; /** 360 px → 40 px; 1512 px → 144 px. Fluid handoff: clamp(40px, 7.5000px + 9.0278vw, 144px). Figma modes preview the endpoints. */
+  --inset-section-40-176: 176px; /** 360 px → 40 px; 1512 px → 176 px. Fluid handoff: clamp(40px, -2.5000px + 11.8056vw, 176px). Figma modes preview the endpoints. */
+  --inset-section-40-224: 224px; /** 360 px → 40 px; 1512 px → 224 px. Fluid handoff: clamp(40px, -17.5000px + 15.9722vw, 224px). Figma modes preview the endpoints. */
+  --inset-section-40-172: 172px; /** 360 px → 40 px; 1512 px → 172 px. Fluid handoff: clamp(40px, -1.2500px + 11.4583vw, 172px). Figma modes preview the endpoints. */
+  --gap-navigation-12-32: 32px; /** 360 px → 12 px; 1512 px → 32 px. Fluid handoff: clamp(12px, 5.7500px + 1.7361vw, 32px). Figma modes preview the endpoints. */
+  --gap-stack-24-108: 108px; /** 360 px → 24 px; 1512 px → 108 px. Fluid handoff: clamp(24px, -2.2500px + 7.2917vw, 108px). Figma modes preview the endpoints. */
+  --gap-stack-24-96: 96px; /** 360 px → 24 px; 1512 px → 96 px. Fluid handoff: clamp(24px, 1.5000px + 6.2500vw, 96px). Figma modes preview the endpoints. */
+  --gap-section-24-48: 48px; /** 360 px → 24 px; 1512 px → 48 px. Fluid handoff: clamp(24px, 16.5000px + 2.0833vw, 48px). Figma modes preview the endpoints. */
+  --gap-cards-20-20: 20px; /** Fixed 20 px. */
+  --gap-section-24-32: 32px; /** 360 px → 24 px; 1512 px → 32 px. Fluid handoff: clamp(24px, 21.5000px + 0.6944vw, 32px). Figma modes preview the endpoints. */
+  --gap-cards-20-32: 32px; /** 360 px → 20 px; 1512 px → 32 px. Fluid handoff: clamp(20px, 16.2500px + 1.0417vw, 32px). Figma modes preview the endpoints. */
+  --gap-section-24-40: 40px; /** 360 px → 24 px; 1512 px → 40 px. Fluid handoff: clamp(24px, 19.0000px + 1.3889vw, 40px). Figma modes preview the endpoints. */
+  --gap-section-24-36: 36px; /** 360 px → 24 px; 1512 px → 36 px. Fluid handoff: clamp(24px, 20.2500px + 1.0417vw, 36px). Figma modes preview the endpoints. */
+  --gap-stack-24-104: 104px; /** 360 px → 24 px; 1512 px → 104 px. Fluid handoff: clamp(24px, -1.0000px + 6.9444vw, 104px). Figma modes preview the endpoints. */
+  --gap-cards-20-58: 58px; /** 360 px → 20 px; 1512 px → 58 px. Fluid handoff: clamp(20px, 8.1250px + 3.2986vw, 58px). Figma modes preview the endpoints. */
+  --gap-panel-20-24: 24px; /** 360 px → 20 px; 1512 px → 24 px. Fluid handoff: clamp(20px, 18.7500px + 0.3472vw, 24px). Figma modes preview the endpoints. */
+  --gap-cards-20-40: 40px; /** 360 px → 20 px; 1512 px → 40 px. Fluid handoff: clamp(20px, 13.7500px + 1.7361vw, 40px). Figma modes preview the endpoints. */
+  --gap-section-16-24: 24px; /** 360 px → 16 px; 1512 px → 24 px. Fluid handoff: clamp(16px, 13.5000px + 0.6944vw, 24px). Figma modes preview the endpoints. */
+  --type-navigation: 16px; /** 360 px → 14 px; 1512 px → 16 px. Fluid handoff: clamp(14px, 13.3750px + 0.1736vw, 16px). Figma modes preview the endpoints. */
+  --type-display: 72px; /** 360 px → 40 px; 1512 px → 72 px. Fluid handoff: clamp(40px, 30.0000px + 2.7778vw, 72px). Figma modes preview the endpoints. */
+  --type-section: 30px; /** 360 px → 26 px; 1512 px → 30 px. Fluid handoff: clamp(26px, 24.7500px + 0.3472vw, 30px). Figma modes preview the endpoints. */
+  --type-cta: 54px; /** 360 px → 34 px; 1512 px → 54 px. Fluid handoff: clamp(34px, 27.7500px + 1.7361vw, 54px). Figma modes preview the endpoints. */
+  --type-page-title: 48px; /** 360 px → 36 px; 1512 px → 48 px. Fluid handoff: clamp(36px, 32.2500px + 1.0417vw, 48px). Figma modes preview the endpoints. */
+  --type-subsection: 24px; /** 360 px → 22 px; 1512 px → 24 px. Fluid handoff: clamp(22px, 21.3750px + 0.1736vw, 24px). Figma modes preview the endpoints. */
+  --type-featured: 36px; /** 360 px → 30 px; 1512 px → 36 px. Fluid handoff: clamp(30px, 28.1250px + 0.5208vw, 36px). Figma modes preview the endpoints. */
+  --leading-navigation: 24px; /** 360 px → 20 px; 1512 px → 24 px. Fluid handoff: clamp(20px, 18.7500px + 0.3472vw, 24px). Figma modes preview the endpoints. */
+  --leading-display-72: 72px; /** 360 px → 44 px; 1512 px → 72 px. Fluid handoff: clamp(44px, 35.2500px + 2.4306vw, 72px). Figma modes preview the endpoints. */
+  --leading-section-36: 36px; /** 360 px → 32 px; 1512 px → 36 px. Fluid handoff: clamp(32px, 30.7500px + 0.3472vw, 36px). Figma modes preview the endpoints. */
+  --leading-cta-60: 60px; /** 360 px → 40 px; 1512 px → 60 px. Fluid handoff: clamp(40px, 33.7500px + 1.7361vw, 60px). Figma modes preview the endpoints. */
+  --leading-page-title-48: 48px; /** 360 px → 40 px; 1512 px → 48 px. Fluid handoff: clamp(40px, 37.5000px + 0.6944vw, 48px). Figma modes preview the endpoints. */
+  --leading-subsection-32: 32px; /** 360 px → 28 px; 1512 px → 32 px. Fluid handoff: clamp(28px, 26.7500px + 0.3472vw, 32px). Figma modes preview the endpoints. */
+  --leading-featured-40: 40px; /** 360 px → 36 px; 1512 px → 40 px. Fluid handoff: clamp(36px, 34.7500px + 0.3472vw, 40px). Figma modes preview the endpoints. */
+  --tracking-display: -3.6px; /** 360 px → -1.45 px; 1512 px → -3.6 px. Fluid handoff: clamp(-3.6px, -0.7781px - 0.1866vw, -1.45px). */
+  --space-inset-default-m: var(--space-scale-12-m); /** Existing inset for medium layouts. */
+  --space-gap-default-m: var(--space-scale-12-m); /** Existing gap for medium layouts. */
+  --space-gap-panel-content-m: var(--space-scale-14-m); /** Existing gap for panel content layouts. */
+  --space-inset-default-s: var(--space-scale-8-s); /** Existing inset for small layouts. */
+  --space-gap-compact-card-s: var(--space-scale-10-s); /** Existing gap for compact card layouts. */
+  --space-gap-default-s: var(--space-scale-8-s); /** Existing gap for small layouts. */
+  --space-inset-button-inline-xl: var(--space-scale-22-xl); /** Existing inset for button inline layouts. */
+  --space-gap-default-xl: var(--space-scale-24-xl); /** Existing gap for extra large layouts. */
+  --space-inset-default-xl: var(--space-scale-24-xl); /** Existing inset for extra large layouts. */
+  --space-gap-reference-group-xl: var(--space-scale-28-xl); /** Existing gap for reference group layouts. */
+  --space-inset-default-xxs: var(--space-scale-2-xxs); /** Existing inset for extra small layouts. */
+  --space-gap-media-caption-xs: var(--space-scale-5-xs); /** Existing gap for media caption layouts. */
+  --space-gap-compact-xs: var(--space-scale-6-xs); /** Existing gap for compact layouts. */
+  --space-gap-default-l: var(--space-scale-16-l); /** Existing gap for large layouts. */
+  --space-inset-media-card-l: var(--space-scale-18-l); /** Existing inset for media card layouts. */
+  --space-inset-default-l: var(--space-scale-16-l); /** Existing inset for large layouts. */
+  --space-inset-header-block-l: var(--space-scale-20-l); /** Existing inset for header block layouts. */
+  --space-gap-hero-copy-l: var(--space-scale-20-l); /** Existing gap for hero copy layouts. */
+  --space-gap-text-card-row-l: var(--space-scale-15p5-l); /** Existing gap for text card row layouts. */
+  --space-gap-feature-copy-l: var(--space-scale-18-l); /** Existing gap for feature copy layouts. */
+  --space-inset-card-xxl: var(--space-scale-32-xxl); /** Existing inset for card layouts. */
+  --space-gap-section-xxl: var(--space-scale-32-xxl); /** Existing gap for section small layouts. */
+  --space-inset-cta-compact-xxl: var(--space-scale-36-xxl); /** Existing inset for cta compact layouts. */
+  --space-gap-section-36-xxl: var(--space-scale-36-xxl); /** Existing gap for section medium layouts. */
+  --space-gap-profile-row-xxl: var(--space-scale-31p5-xxl); /** Existing gap for profile row layouts. */
+  --space-inset-header-inline-xxxl: var(--space-scale-40-xxxl); /** Existing inset for header inline layouts. */
+  --space-gap-section-xxxl: var(--space-scale-40-xxxl); /** Existing gap for section large layouts. */
+  --space-inset-section-7xl: var(--space-scale-80-7xl); /** Existing inset for section medium layouts. */
+  --space-inset-section-6xl: var(--space-scale-64-6xl); /** Existing inset for section small layouts. */
+  --space-inset-cta-wide-6xl: var(--space-scale-68-6xl); /** Existing inset for cta wide layouts. */
+  --space-inset-section-8xl: var(--space-scale-96-8xl); /** Existing inset for section large layouts. */
+  --space-gap-technology-columns-8xl: var(--space-scale-104-8xl); /** Existing gap for technology columns layouts. */
+  --space-gap-feature-columns-8xl: var(--space-scale-96-8xl); /** Existing gap for feature columns layouts. */
+  --space-gap-hero-columns-9xl: var(--space-scale-108-9xl); /** Existing gap for hero columns layouts. */
+  --space-inset-section-9xl: var(--space-scale-112-9xl); /** Existing inset for section extra large layouts. */
+  --space-gap-section-4xl: var(--space-scale-48-4xl); /** Existing gap for section extra large layouts. */
+  --space-inset-section-compact-4xl: var(--space-scale-48-4xl); /** Existing inset for section compact layouts. */
+  --space-gap-app-screens-5xl: var(--space-scale-58-5xl); /** Existing gap for app screens layouts. */
+  --space-gap-profile-rows-5xl: var(--space-scale-56-5xl); /** Existing gap for profile rows layouts. */
+  --space-inset-section-ergonomics-10xl: var(--space-scale-144-10xl); /** Existing inset for section ergonomics layouts. */
+  --space-inset-top-layer-10xl: var(--space-scale-144-10xl); /** Top-layer inset for page title openings: 144 points total, adding 80 points to the standard 64-point top inset. */
+  --space-inset-section-detail-11xl: var(--space-scale-176-11xl); /** Existing inset for section detail layouts. */
+  --space-inset-section-references-11xl: var(--space-scale-172-11xl); /** Existing inset for section references layouts. */
+  --space-inset-section-feedback-12xl: var(--space-scale-224-12xl); /** Existing inset for section feedback layouts. */
+  --type-brand-family-primary-l: var(--type-font-family); /** family for brand primary. */
+  --type-label-family-navigation-s: var(--type-font-family); /** family for label navigation. */
+  --type-label-family-primary-s: var(--type-font-family); /** family for label primary. */
+  --type-label-family-compact-xxs: var(--type-font-family); /** family for label compact. */
+  --type-label-family-badge-xs: var(--type-font-family); /** family for label badge. */
+  --type-body-family-secondary-xs: var(--type-font-family); /** family for body secondary. */
+  --type-media-label-family-primary-s: var(--type-font-family); /** family for media label primary. */
+  --type-media-caption-family-secondary-xxs: var(--type-font-family); /** family for media caption secondary. */
+  --type-heading-feature-family-default-xxl: var(--type-font-family); /** family for heading feature. */
+  --type-body-family-primary-s: var(--type-font-family); /** family for body primary. */
+  --type-body-family-lead-m: var(--type-font-family); /** family for body lead. */
+  --type-heading-panel-family-default-xl: var(--type-font-family); /** family for heading panel. */
+  --type-body-family-compact-xs: var(--type-font-family); /** family for body compact. */
+  --type-heading-card-family-default-l: var(--type-font-family); /** family for heading card. */
+  --type-body-family-relaxed-s: var(--type-font-family); /** family for body relaxed. */
+  --type-heading-card-family-compact-m: var(--type-font-family); /** family for heading card compact. */
+  --type-caption-family-emphasis-m: var(--type-font-family); /** family for caption emphasis. */
+  --type-heading-info-family-default-m: var(--type-font-family); /** family for heading info. */
+  --type-heading-kit-family-default-4xl: var(--type-font-family); /** family for heading kit. */
+  --type-body-family-intro-l: var(--type-font-family); /** family for body intro. */
+  --type-heading-kit-section-family-default-xxl: var(--type-font-family); /** family for heading kit section. */
+  --type-caption-footer-family-primary-xs: var(--type-font-family); /** family for caption footer primary. */
+  --type-caption-footer-family-secondary-xxs: var(--type-font-family); /** family for caption footer secondary. */
+  --type-heading-page-family-default-4xl: var(--type-font-family); /** family for heading page. */
+  --type-display-family-primary-6xl: var(--type-font-family); /** family for display primary. */
+  --type-heading-section-family-primary-xxl: var(--type-font-family); /** family for heading section primary. */
+  --type-heading-cta-family-primary-5xl: var(--type-font-family); /** family for heading cta primary. */
+  --type-heading-cta-family-secondary-xxl: var(--type-font-family); /** family for heading cta secondary. */
+  --type-heading-section-family-secondary-xl: var(--type-font-family); /** family for heading section secondary. */
+  --type-heading-section-family-featured-xxxl: var(--type-font-family); /** family for heading section featured. */
+  --type-heading-group-family-default-xs: var(--type-font-family); /** family for heading group. */
+  --type-label-family-reference-xxs: var(--type-font-family); /** family for label reference. */
+  --type-caption-family-primary-xxs: var(--type-font-family); /** family for caption primary. */
+  --type-brand-weight-primary-l: var(--type-weight-bold); /** weight for brand primary. */
+  --type-label-weight-navigation-s: var(--type-weight-regular); /** weight for label navigation. */
+  --type-label-weight-primary-s: var(--type-weight-medium); /** weight for label primary. */
+  --type-label-weight-compact-xxs: var(--type-weight-semi-bold); /** weight for label compact. */
+  --type-label-weight-badge-xs: var(--type-weight-bold); /** weight for label badge. */
+  --type-body-weight-secondary-xs: var(--type-weight-regular); /** weight for body secondary. */
+  --type-media-label-weight-primary-s: var(--type-weight-semi-bold); /** weight for media label primary. */
+  --type-media-caption-weight-secondary-xxs: var(--type-weight-regular); /** weight for media caption secondary. */
+  --type-heading-feature-weight-default-xxl: var(--type-weight-semi-bold); /** weight for heading feature. */
+  --type-body-weight-primary-s: var(--type-weight-regular); /** weight for body primary. */
+  --type-body-weight-lead-m: var(--type-weight-regular); /** weight for body lead. */
+  --type-heading-panel-weight-default-xl: var(--type-weight-semi-bold); /** weight for heading panel. */
+  --type-body-weight-compact-xs: var(--type-weight-regular); /** weight for body compact. */
+  --type-heading-card-weight-default-l: var(--type-weight-semi-bold); /** weight for heading card. */
+  --type-body-weight-relaxed-s: var(--type-weight-regular); /** weight for body relaxed. */
+  --type-heading-card-weight-compact-m: var(--type-weight-semi-bold); /** weight for heading card compact. */
+  --type-caption-weight-emphasis-m: var(--type-weight-bold); /** weight for caption emphasis. */
+  --type-heading-info-weight-default-m: var(--type-weight-semi-bold); /** weight for heading info. */
+  --type-heading-kit-weight-default-4xl: var(--type-weight-bold); /** weight for heading kit. */
+  --type-body-weight-intro-l: var(--type-weight-regular); /** weight for body intro. */
+  --type-heading-kit-section-weight-default-xxl: var(--type-weight-bold); /** weight for heading kit section. */
+  --type-caption-footer-weight-primary-xs: var(--type-weight-regular); /** weight for caption footer primary. */
+  --type-caption-footer-weight-secondary-xxs: var(--type-weight-regular); /** weight for caption footer secondary. */
+  --type-heading-page-weight-default-4xl: var(--type-weight-bold); /** weight for heading page. */
+  --type-display-weight-primary-6xl: var(--type-weight-bold); /** weight for display primary. */
+  --type-heading-section-weight-primary-xxl: var(--type-weight-bold); /** weight for heading section primary. */
+  --type-heading-cta-weight-primary-5xl: var(--type-weight-regular); /** weight for heading cta primary. */
+  --type-heading-cta-weight-secondary-xxl: var(--type-weight-regular); /** weight for heading cta secondary. */
+  --type-heading-section-weight-secondary-xl: var(--type-weight-bold); /** weight for heading section secondary. */
+  --type-heading-section-weight-featured-xxxl: var(--type-weight-bold); /** weight for heading section featured. */
+  --type-heading-group-weight-default-xs: var(--type-weight-semi-bold); /** weight for heading group. */
+  --type-label-weight-reference-xxs: var(--type-weight-regular); /** weight for label reference. */
+  --type-caption-weight-primary-xxs: var(--type-weight-regular); /** weight for caption primary. */
+  --type-brand-size-primary-l: var(--type-size-21-l); /** size for brand primary. */
+  --type-label-size-navigation-s: var(--type-size-16-s); /** size for label navigation. */
+  --type-label-size-primary-s: var(--type-size-16-s); /** size for label primary. */
+  --type-label-size-compact-xxs: var(--type-size-12-xxs); /** size for label compact. */
+  --type-label-size-badge-xs: var(--type-size-14-xs); /** size for label badge. */
+  --type-body-size-secondary-xs: var(--type-size-14-xs); /** size for body secondary. */
+  --type-media-label-size-primary-s: var(--type-size-17-s); /** size for media label primary. */
+  --type-media-caption-size-secondary-xxs: var(--type-size-12-xxs); /** size for media caption secondary. */
+  --type-heading-feature-size-default-xxl: var(--type-size-30-xxl); /** size for heading feature. */
+  --type-body-size-primary-s: var(--type-size-16-s); /** size for body primary. */
+  --type-body-size-lead-m: var(--type-size-18-m); /** size for body lead. */
+  --type-heading-panel-size-default-xl: var(--type-size-24-xl); /** size for heading panel. */
+  --type-body-size-compact-xs: var(--type-size-14-xs); /** size for body compact. */
+  --type-heading-card-size-default-l: var(--type-size-20-l); /** size for heading card. */
+  --type-body-size-relaxed-s: var(--type-size-16-s); /** size for body relaxed. */
+  --type-heading-card-size-compact-m: var(--type-size-18-m); /** size for heading card compact. */
+  --type-caption-size-emphasis-m: var(--type-size-18-m); /** size for caption emphasis. */
+  --type-heading-info-size-default-m: var(--type-size-18-m); /** size for heading info. */
+  --type-heading-kit-size-default-4xl: var(--type-size-48-4xl); /** size for heading kit. */
+  --type-body-size-intro-l: var(--type-size-20-l); /** size for body intro. */
+  --type-heading-kit-section-size-default-xxl: var(--type-size-30-xxl); /** size for heading kit section. */
+  --type-caption-footer-size-primary-xs: var(--type-size-14-xs); /** size for caption footer primary. */
+  --type-caption-footer-size-secondary-xxs: var(--type-size-12-xxs); /** size for caption footer secondary. */
+  --type-heading-page-size-default-4xl: var(--type-size-48-4xl); /** size for heading page. */
+  --type-display-size-primary-6xl: var(--type-size-72-6xl); /** size for display primary. */
+  --type-heading-section-size-primary-xxl: var(--type-size-30-xxl); /** size for heading section primary. */
+  --type-heading-cta-size-primary-5xl: var(--type-size-54-5xl); /** size for heading cta primary. */
+  --type-heading-cta-size-secondary-xxl: var(--type-size-30-xxl); /** size for heading cta secondary. */
+  --type-heading-section-size-secondary-xl: var(--type-size-24-xl); /** size for heading section secondary. */
+  --type-heading-section-size-featured-xxxl: var(--type-size-36-xxxl); /** size for heading section featured. */
+  --type-heading-group-size-default-xs: var(--type-size-14-xs); /** size for heading group. */
+  --type-label-size-reference-xxs: var(--type-size-12-xxs); /** size for label reference. */
+  --type-caption-size-primary-xxs: var(--type-size-12-xxs); /** size for caption primary. */
+  --type-brand-leading-primary-l: var(--type-leading-24-xl); /** leading for brand primary. */
+  --type-label-leading-navigation-s: var(--type-leading-24-xl); /** leading for label navigation. */
+  --type-label-leading-primary-s: var(--type-leading-24-xl); /** leading for label primary. */
+  --type-label-leading-compact-xxs: var(--type-leading-20-l); /** leading for label compact. */
+  --type-label-leading-badge-xs: var(--type-leading-20-l); /** leading for label badge. */
+  --type-body-leading-secondary-xs: var(--type-leading-22-l); /** leading for body secondary. */
+  --type-media-label-leading-primary-s: var(--type-leading-22-l); /** leading for media label primary. */
+  --type-media-caption-leading-secondary-xxs: var(--type-leading-18-m); /** leading for media caption secondary. */
+  --type-heading-feature-leading-default-xxl: var(--type-leading-36-xxxl); /** leading for heading feature. */
+  --type-body-leading-primary-s: var(--type-leading-24-xl); /** leading for body primary. */
+  --type-body-leading-lead-m: var(--type-leading-28-xxl); /** leading for body lead. */
+  --type-heading-panel-leading-default-xl: var(--type-leading-32-xxl); /** leading for heading panel. */
+  --type-body-leading-compact-xs: var(--type-leading-20-l); /** leading for body compact. */
+  --type-heading-card-leading-default-l: var(--type-leading-28-xxl); /** leading for heading card. */
+  --type-body-leading-relaxed-s: var(--type-leading-26-xl); /** leading for body relaxed. */
+  --type-heading-card-leading-compact-m: var(--type-leading-26-xl); /** leading for heading card compact. */
+  --type-caption-leading-emphasis-m: var(--type-leading-28-xxl); /** leading for caption emphasis. */
+  --type-heading-info-leading-default-m: var(--type-leading-28-xxl); /** leading for heading info. */
+  --type-heading-kit-leading-default-4xl: var(--type-leading-58-5xl); /** leading for heading kit. */
+  --type-body-leading-intro-l: var(--type-leading-28-xxl); /** leading for body intro. */
+  --type-heading-kit-section-leading-default-xxl: var(--type-leading-40-xxxl); /** leading for heading kit section. */
+  --type-caption-footer-leading-primary-xs: var(--type-leading-20-l); /** leading for caption footer primary. */
+  --type-caption-footer-leading-secondary-xxs: var(--type-leading-16-s); /** leading for caption footer secondary. */
+  --type-heading-page-leading-default-4xl: var(--type-leading-48-4xl); /** leading for heading page. */
+  --type-display-leading-primary-6xl: var(--type-leading-72-6xl); /** leading for display primary. */
+  --type-heading-section-leading-primary-xxl: var(--type-leading-36-xxxl); /** leading for heading section primary. */
+  --type-heading-cta-leading-primary-5xl: var(--type-leading-60-5xl); /** leading for heading cta primary. */
+  --type-heading-cta-leading-secondary-xxl: var(--type-leading-36-xxxl); /** leading for heading cta secondary. */
+  --type-heading-section-leading-secondary-xl: var(--type-leading-32-xxl); /** leading for heading section secondary. */
+  --type-heading-section-leading-featured-xxxl: var(--type-leading-40-xxxl); /** leading for heading section featured. */
+  --type-heading-group-leading-default-xs: var(--type-leading-20-l); /** leading for heading group. */
+  --type-label-leading-reference-xxs: var(--type-leading-18-m); /** leading for label reference. */
+  --type-caption-leading-primary-xxs: var(--type-leading-18-m); /** leading for caption primary. */
+  --type-brand-tracking-primary-l: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for brand primary. */
+  --type-label-tracking-navigation-s: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for label navigation. */
+  --type-label-tracking-primary-s: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for label primary. */
+  --type-label-tracking-compact-xxs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for label compact. */
+  --type-label-tracking-badge-xs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for label badge. */
+  --type-body-tracking-secondary-xs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for body secondary. */
+  --type-media-label-tracking-primary-s: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for media label primary. */
+  --type-media-caption-tracking-secondary-xxs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for media caption secondary. */
+  --type-heading-feature-tracking-default-xxl: var(--type-tracking-neg0p45-content-headings); /** tracking for heading feature. */
+  --type-body-tracking-primary-s: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for body primary. */
+  --type-body-tracking-lead-m: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for body lead. */
+  --type-heading-panel-tracking-default-xl: var(--type-tracking-neg0p45-content-headings); /** tracking for heading panel. */
+  --type-body-tracking-compact-xs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for body compact. */
+  --type-heading-card-tracking-default-l: var(--type-tracking-neg0p45-content-headings); /** tracking for heading card. */
+  --type-body-tracking-relaxed-s: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for body relaxed. */
+  --type-heading-card-tracking-compact-m: var(--type-tracking-neg0p45-content-headings); /** tracking for heading card compact. */
+  --type-caption-tracking-emphasis-m: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for caption emphasis. */
+  --type-heading-info-tracking-default-m: var(--type-tracking-neg0p45-content-headings); /** tracking for heading info. */
+  --type-heading-kit-tracking-default-4xl: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for heading kit. */
+  --type-body-tracking-intro-l: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for body intro. */
+  --type-heading-kit-section-tracking-default-xxl: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for heading kit section. */
+  --type-caption-footer-tracking-primary-xs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for caption footer primary. */
+  --type-caption-footer-tracking-secondary-xxs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for caption footer secondary. */
+  --type-heading-page-tracking-default-4xl: var(--type-tracking-neg1p2-page-titles); /** tracking for heading page. */
+  --type-display-tracking-primary-6xl: var(--type-tracking-neg3p6-display-titles); /** tracking for display primary. */
+  --type-heading-section-tracking-primary-xxl: var(--type-tracking-neg0p75-primary-section-titles); /** tracking for heading section primary. */
+  --type-heading-cta-tracking-primary-5xl: var(--type-tracking-neg1-cta-titles); /** tracking for heading cta primary. */
+  --type-heading-cta-tracking-secondary-xxl: var(--type-tracking-neg1-cta-titles); /** tracking for heading cta secondary. */
+  --type-heading-section-tracking-secondary-xl: var(--type-tracking-neg0p6-secondary-section-titles); /** tracking for heading section secondary. */
+  --type-heading-section-tracking-featured-xxxl: var(--type-tracking-neg0p9-featured-section-titles); /** tracking for heading section featured. */
+  --type-heading-group-tracking-default-xs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for heading group. */
+  --type-label-tracking-reference-xxs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for label reference. */
+  --type-caption-tracking-primary-xxs: var(--type-tracking-0-body-labels-captions-brand-kit-and-group-titles); /** tracking for caption primary. */
+  --color-surface-canvas-base: var(--color-slate-050-base); /** Use for surface canvas. */
+  --color-surface-primary-base: var(--color-neutral-000-base); /** Use for surface primary. */
+  --color-surface-tinted-base: var(--color-indigo-050-base); /** Use for surface tinted. */
+  --color-surface-secondary-base: var(--color-slate-025-base); /** Use for surface secondary. */
+  --color-surface-feature-base: var(--color-indigo-300-base); /** Use for surface feature. */
+  --color-surface-accent-base: var(--color-indigo-600-base); /** Use for surface accent. */
+  --color-surface-logo-base: var(--color-neutral-000-base); /** Use for surface logo. */
+  --color-border-canvas-base: var(--color-neutral-000-base); /** Use for border canvas. */
+  --color-border-placeholder-base: var(--color-blue-gray-400-base); /** Use for border placeholder. */
+  --color-border-subtle-base: var(--color-blue-gray-200-base); /** Use for border subtle. */
+  --color-text-accent-foreground: var(--color-indigo-600-base); /** Use for text accent. */
+  --color-text-supporting-foreground: var(--color-slate-850-base); /** Use for text supporting. */
+  --color-text-inverse-foreground: var(--color-neutral-000-base); /** Use for text inverse. */
+  --color-text-secondary-foreground: var(--color-slate-700-base); /** Use for text secondary. */
+  --color-text-badge-foreground: var(--color-slate-800-base); /** Use for text badge. */
+  --color-text-primary-foreground: var(--color-neutral-1000-base); /** Use for text primary. */
+  --color-text-guidance-foreground: var(--color-slate-700-base); /** Use for text guidance. */
+  --color-text-muted-foreground: var(--color-slate-500-base); /** Use for text muted. */
+  --color-text-on-feature-foreground: var(--color-indigo-050-base); /** Use for text on feature. */
+  --color-action-primary-base: var(--color-neutral-1000-base); /** Use for action primary. */
+  --color-action-inverse-base: var(--color-neutral-000-base); /** Use for action inverse. */
+  --color-badge-primary-base: var(--color-indigo-600-base); /** Use for badge primary. */
+  --color-badge-secondary-base: var(--color-indigo-300-base); /** Use for badge secondary. */
+  --color-media-primary-base: var(--color-indigo-100-base); /** Use for media primary. */
+  --color-media-neutral-base: var(--color-blue-gray-050-base); /** Use for media neutral. */
+  --color-media-secondary-base: var(--color-indigo-050-base); /** Use for media secondary. */
+  --color-media-embed-base: var(--color-blue-gray-100-base); /** Use for media embed. */
+  --color-placeholder-text-primary-foreground: var(--color-blue-gray-800-base); /** Use for text placeholder primary. */
+  --color-placeholder-text-secondary-foreground: var(--color-blue-gray-700-base); /** Use for text placeholder secondary. */
+  --color-icon-primary-base: var(--color-neutral-1000-base); /** Use for icon primary. */
+}
+
+
+  /* Dark Theme Overrides */
+  /**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-theme="dark"] {
+  --color-slate-050-base: #F1F3F9; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-850-base: #1F2937; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-700-base: #334155; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-800-base: #1E293B; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-025-base: #F8FAFC; /** Source value. Apply its semantic alias to designs. */
+  --color-slate-500-base: #64748B; /** Source value. Apply its semantic alias to designs. */
+  --color-neutral-000-base: #FFFFFF; /** Source value. Apply its semantic alias to designs. */
+  --color-neutral-1000-base: #000000; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-600-base: #4F46E5; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-300-base: #A5B4FC; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-100-base: #E0E7FF; /** Source value. Apply its semantic alias to designs. */
+  --color-indigo-050-base: #EEF2FF; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-400-base: #9AA7C9; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-800-base: #39486C; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-700-base: #4B5D83; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-050-base: #F1F3FA; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-100-base: #EDEEF6; /** Source value. Apply its semantic alias to designs. */
+  --color-blue-gray-200-base: #DBE2F0; /** Source value. Apply its semantic alias to designs. */
+  --color-palette-01-dark: #7873E0; /** Supplied dark palette #7873E0 · positions 1, 7, 18. Semantic colors reference this value in Dark mode. */
+  --color-palette-02-dark: #23293A; /** Supplied dark palette #23293A · positions 2, 22. Semantic colors reference this value in Dark mode. */
+  --color-palette-03-dark: #B0BCF6; /** Supplied dark palette #B0BCF6 · positions 3, 19. Semantic colors reference this value in Dark mode. */
+  --color-palette-04-dark: #1A1A1A; /** Supplied dark palette #1A1A1A · positions 4. Semantic colors reference this value in Dark mode. */
+  --color-palette-05-dark: #202B35; /** Supplied dark palette #202B35 · positions 5. Semantic colors reference this value in Dark mode. */
+  --color-palette-06-dark: #23293B; /** Supplied dark palette #23293B · positions 6, 11, 23. Semantic colors reference this value in Dark mode. */
+  --color-palette-08-dark: #C1CCDC; /** Supplied dark palette #C1CCDC · positions 8. Semantic colors reference this value in Dark mode. */
+  --color-palette-09-dark: #B1BCCC; /** Supplied dark palette #B1BCCC · positions 9, 13. Semantic colors reference this value in Dark mode. */
+  --color-palette-10-dark: #919CAB; /** Supplied dark palette #919CAB · positions 10. Semantic colors reference this value in Dark mode. */
+  --color-palette-12-dark: #EBEBEB; /** Supplied dark palette #EBEBEB · positions 12, 17, 24. Semantic colors reference this value in Dark mode. */
+  --color-palette-14-dark: #C3CDDA; /** Supplied dark palette #C3CDDA · positions 14. Semantic colors reference this value in Dark mode. */
+  --color-palette-15-dark: #ADB6CE; /** Supplied dark palette #ADB6CE · positions 15. Semantic colors reference this value in Dark mode. */
+  --color-palette-16-dark: #242C3C; /** Supplied dark palette #242C3C · positions 16. Semantic colors reference this value in Dark mode. */
+  --color-palette-20-dark: #25283E; /** Supplied dark palette #25283E · positions 20. Semantic colors reference this value in Dark mode. */
+  --color-palette-21-dark: #24293B; /** Supplied dark palette #24293B · positions 21. Semantic colors reference this value in Dark mode. */
+  --color-surface-canvas-base: var(--color-palette-02-dark); /** Use for surface canvas. */
+  --color-surface-primary-base: var(--color-palette-04-dark); /** Use for surface primary. */
+  --color-surface-tinted-base: var(--color-palette-06-dark); /** Use for surface tinted. */
+  --color-surface-secondary-base: var(--color-palette-05-dark); /** Use for surface secondary. */
+  --color-surface-feature-base: var(--color-palette-03-dark); /** Use for surface feature. */
+  --color-surface-accent-base: var(--color-palette-01-dark); /** Use for surface accent. */
+  --color-surface-logo-base: var(--color-palette-04-dark); /** Use for surface logo. */
+  --color-border-canvas-base: var(--color-palette-04-dark); /** Use for border canvas. */
+  --color-border-placeholder-base: var(--color-palette-15-dark); /** Use for border placeholder. */
+  --color-border-subtle-base: var(--color-palette-16-dark); /** Use for border subtle. */
+  --color-text-accent-foreground: var(--color-palette-01-dark); /** Use for text accent. */
+  --color-text-supporting-foreground: var(--color-palette-14-dark); /** Use for text supporting. */
+  --color-text-inverse-foreground: var(--color-palette-04-dark); /** Use for text inverse. */
+  --color-text-secondary-foreground: var(--color-palette-09-dark); /** Use for text secondary. */
+  --color-text-badge-foreground: var(--color-palette-08-dark); /** Use for text badge. */
+  --color-text-primary-foreground: var(--color-palette-12-dark); /** Use for text primary. */
+  --color-text-guidance-foreground: var(--color-palette-09-dark); /** Use for text guidance. */
+  --color-text-muted-foreground: var(--color-palette-10-dark); /** Use for text muted. */
+  --color-text-on-feature-foreground: var(--color-palette-06-dark); /** Use for text on feature. */
+  --color-action-primary-base: var(--color-palette-12-dark); /** Use for action primary. */
+  --color-action-inverse-base: var(--color-palette-04-dark); /** Use for action inverse. */
+  --color-badge-primary-base: var(--color-palette-01-dark); /** Use for badge primary. */
+  --color-badge-secondary-base: var(--color-palette-03-dark); /** Use for badge secondary. */
+  --color-media-primary-base: var(--color-palette-02-dark); /** Use for media primary. */
+  --color-media-neutral-base: var(--color-palette-21-dark); /** Use for media neutral. */
+  --color-media-secondary-base: var(--color-palette-06-dark); /** Use for media secondary. */
+  --color-media-embed-base: var(--color-palette-20-dark); /** Use for media embed. */
+  --color-placeholder-text-primary-foreground: var(--color-palette-08-dark); /** Use for text placeholder primary. */
+  --color-placeholder-text-secondary-foreground: var(--color-palette-10-dark); /** Use for text placeholder secondary. */
+  --color-icon-primary-base: var(--color-palette-12-dark); /** Use for icon primary. */
+}
+
+
+  /* Mobile Responsive Overrides (<= 768px) */
+  @media (max-width: 768px) {
+  
+  :root {
+    --inset-page-gutter-20-40: 20px; /** 360 px → 20 px; 1512 px → 40 px. Fluid handoff: clamp(20px, 13.7500px + 1.7361vw, 40px). Figma modes preview the endpoints. */
+    --inset-navigation-8-20: 8px; /** 360 px → 8 px; 1512 px → 20 px. Fluid handoff: clamp(8px, 4.2500px + 1.0417vw, 20px). Figma modes preview the endpoints. */
+    --inset-section-36-96: 36px; /** 360 px → 36 px; 1512 px → 96 px. Fluid handoff: clamp(36px, 17.2500px + 5.2083vw, 96px). Figma modes preview the endpoints. */
+    --inset-section-28-64: 28px; /** 360 px → 28 px; 1512 px → 64 px. Fluid handoff: clamp(28px, 16.7500px + 3.1250vw, 64px). Figma modes preview the endpoints. */
+    --inset-section-28-40: 28px; /** 360 px → 28 px; 1512 px → 40 px. Fluid handoff: clamp(28px, 24.2500px + 1.0417vw, 40px). Figma modes preview the endpoints. */
+    --inset-section-40-96: 40px; /** 360 px → 40 px; 1512 px → 96 px. Fluid handoff: clamp(40px, 22.5000px + 4.8611vw, 96px). Figma modes preview the endpoints. */
+    --inset-card-16-32: 16px; /** 360 px → 16 px; 1512 px → 32 px. Fluid handoff: clamp(16px, 11.0000px + 1.3889vw, 32px). Figma modes preview the endpoints. */
+    --inset-section-40-112: 40px; /** 360 px → 40 px; 1512 px → 112 px. Fluid handoff: clamp(40px, 17.5000px + 6.2500vw, 112px). Figma modes preview the endpoints. */
+    --inset-cta-20-24: 20px; /** 360 px → 20 px; 1512 px → 24 px. Fluid handoff: clamp(20px, 18.7500px + 0.3472vw, 24px). Figma modes preview the endpoints. */
+    --inset-cta-32-68: 32px; /** 360 px → 32 px; 1512 px → 68 px. Fluid handoff: clamp(32px, 20.7500px + 3.1250vw, 68px). Figma modes preview the endpoints. */
+    --inset-section-36-80: 36px; /** 360 px → 36 px; 1512 px → 80 px. Fluid handoff: clamp(36px, 22.2500px + 3.8194vw, 80px). Figma modes preview the endpoints. */
+    --inset-section-28-144: 28px; /** 360 px → 28 px; 1512 px → 144 px. Fluid handoff: clamp(28px, -8.2500px + 10.0694vw, 144px). Figma modes preview the endpoints. */
+    --inset-section-40-80: 40px; /** 360 px → 40 px; 1512 px → 80 px. Fluid handoff: clamp(40px, 27.5000px + 3.4722vw, 80px). Figma modes preview the endpoints. */
+    --inset-card-16-18: 16px; /** 360 px → 16 px; 1512 px → 18 px. Fluid handoff: clamp(16px, 15.3750px + 0.1736vw, 18px). Figma modes preview the endpoints. */
+    --inset-section-40-64: 40px; /** 360 px → 40 px; 1512 px → 64 px. Fluid handoff: clamp(40px, 32.5000px + 2.0833vw, 64px). Figma modes preview the endpoints. */
+    --inset-info-16-24: 16px; /** 360 px → 16 px; 1512 px → 24 px. Fluid handoff: clamp(16px, 13.5000px + 0.6944vw, 24px). Figma modes preview the endpoints. */
+    --inset-section-40-48: 40px; /** 360 px → 40 px; 1512 px → 48 px. Fluid handoff: clamp(40px, 37.5000px + 0.6944vw, 48px). Figma modes preview the endpoints. */
+    --inset-panel-16-24: 16px; /** 360 px → 16 px; 1512 px → 24 px. Fluid handoff: clamp(16px, 13.5000px + 0.6944vw, 24px). Figma modes preview the endpoints. */
+    --inset-cta-32-36: 32px; /** 360 px → 32 px; 1512 px → 36 px. Fluid handoff: clamp(32px, 30.7500px + 0.3472vw, 36px). Figma modes preview the endpoints. */
+    --inset-section-40-144: 40px; /** 360 px → 40 px; 1512 px → 144 px. Fluid handoff: clamp(40px, 7.5000px + 9.0278vw, 144px). Figma modes preview the endpoints. */
+    --inset-section-40-176: 40px; /** 360 px → 40 px; 1512 px → 176 px. Fluid handoff: clamp(40px, -2.5000px + 11.8056vw, 176px). Figma modes preview the endpoints. */
+    --inset-section-40-224: 40px; /** 360 px → 40 px; 1512 px → 224 px. Fluid handoff: clamp(40px, -17.5000px + 15.9722vw, 224px). Figma modes preview the endpoints. */
+    --inset-section-40-172: 40px; /** 360 px → 40 px; 1512 px → 172 px. Fluid handoff: clamp(40px, -1.2500px + 11.4583vw, 172px). Figma modes preview the endpoints. */
+    --gap-navigation-12-32: 12px; /** 360 px → 12 px; 1512 px → 32 px. Fluid handoff: clamp(12px, 5.7500px + 1.7361vw, 32px). Figma modes preview the endpoints. */
+    --gap-stack-24-108: 24px; /** 360 px → 24 px; 1512 px → 108 px. Fluid handoff: clamp(24px, -2.2500px + 7.2917vw, 108px). Figma modes preview the endpoints. */
+    --gap-stack-24-96: 24px; /** 360 px → 24 px; 1512 px → 96 px. Fluid handoff: clamp(24px, 1.5000px + 6.2500vw, 96px). Figma modes preview the endpoints. */
+    --gap-section-24-48: 24px; /** 360 px → 24 px; 1512 px → 48 px. Fluid handoff: clamp(24px, 16.5000px + 2.0833vw, 48px). Figma modes preview the endpoints. */
+    --gap-cards-20-20: 20px; /** Fixed 20 px. */
+    --gap-section-24-32: 24px; /** 360 px → 24 px; 1512 px → 32 px. Fluid handoff: clamp(24px, 21.5000px + 0.6944vw, 32px). Figma modes preview the endpoints. */
+    --gap-cards-20-32: 20px; /** 360 px → 20 px; 1512 px → 32 px. Fluid handoff: clamp(20px, 16.2500px + 1.0417vw, 32px). Figma modes preview the endpoints. */
+    --gap-section-24-40: 24px; /** 360 px → 24 px; 1512 px → 40 px. Fluid handoff: clamp(24px, 19.0000px + 1.3889vw, 40px). Figma modes preview the endpoints. */
+    --gap-section-24-36: 24px; /** 360 px → 24 px; 1512 px → 36 px. Fluid handoff: clamp(24px, 20.2500px + 1.0417vw, 36px). Figma modes preview the endpoints. */
+    --gap-stack-24-104: 24px; /** 360 px → 24 px; 1512 px → 104 px. Fluid handoff: clamp(24px, -1.0000px + 6.9444vw, 104px). Figma modes preview the endpoints. */
+    --gap-cards-20-58: 20px; /** 360 px → 20 px; 1512 px → 58 px. Fluid handoff: clamp(20px, 8.1250px + 3.2986vw, 58px). Figma modes preview the endpoints. */
+    --gap-panel-20-24: 20px; /** 360 px → 20 px; 1512 px → 24 px. Fluid handoff: clamp(20px, 18.7500px + 0.3472vw, 24px). Figma modes preview the endpoints. */
+    --gap-cards-20-40: 20px; /** 360 px → 20 px; 1512 px → 40 px. Fluid handoff: clamp(20px, 13.7500px + 1.7361vw, 40px). Figma modes preview the endpoints. */
+    --gap-section-16-24: 16px; /** 360 px → 16 px; 1512 px → 24 px. Fluid handoff: clamp(16px, 13.5000px + 0.6944vw, 24px). Figma modes preview the endpoints. */
+    --type-navigation: 14px; /** 360 px → 14 px; 1512 px → 16 px. Fluid handoff: clamp(14px, 13.3750px + 0.1736vw, 16px). Figma modes preview the endpoints. */
+    --type-display: 40px; /** 360 px → 40 px; 1512 px → 72 px. Fluid handoff: clamp(40px, 30.0000px + 2.7778vw, 72px). Figma modes preview the endpoints. */
+    --type-section: 26px; /** 360 px → 26 px; 1512 px → 30 px. Fluid handoff: clamp(26px, 24.7500px + 0.3472vw, 30px). Figma modes preview the endpoints. */
+    --type-cta: 34px; /** 360 px → 34 px; 1512 px → 54 px. Fluid handoff: clamp(34px, 27.7500px + 1.7361vw, 54px). Figma modes preview the endpoints. */
+    --type-page-title: 36px; /** 360 px → 36 px; 1512 px → 48 px. Fluid handoff: clamp(36px, 32.2500px + 1.0417vw, 48px). Figma modes preview the endpoints. */
+    --type-subsection: 22px; /** 360 px → 22 px; 1512 px → 24 px. Fluid handoff: clamp(22px, 21.3750px + 0.1736vw, 24px). Figma modes preview the endpoints. */
+    --type-featured: 30px; /** 360 px → 30 px; 1512 px → 36 px. Fluid handoff: clamp(30px, 28.1250px + 0.5208vw, 36px). Figma modes preview the endpoints. */
+    --leading-navigation: 20px; /** 360 px → 20 px; 1512 px → 24 px. Fluid handoff: clamp(20px, 18.7500px + 0.3472vw, 24px). Figma modes preview the endpoints. */
+    --leading-display-72: 44px; /** 360 px → 44 px; 1512 px → 72 px. Fluid handoff: clamp(44px, 35.2500px + 2.4306vw, 72px). Figma modes preview the endpoints. */
+    --leading-section-36: 32px; /** 360 px → 32 px; 1512 px → 36 px. Fluid handoff: clamp(32px, 30.7500px + 0.3472vw, 36px). Figma modes preview the endpoints. */
+    --leading-cta-60: 40px; /** 360 px → 40 px; 1512 px → 60 px. Fluid handoff: clamp(40px, 33.7500px + 1.7361vw, 60px). Figma modes preview the endpoints. */
+    --leading-page-title-48: 40px; /** 360 px → 40 px; 1512 px → 48 px. Fluid handoff: clamp(40px, 37.5000px + 0.6944vw, 48px). Figma modes preview the endpoints. */
+    --leading-subsection-32: 28px; /** 360 px → 28 px; 1512 px → 32 px. Fluid handoff: clamp(28px, 26.7500px + 0.3472vw, 32px). Figma modes preview the endpoints. */
+    --leading-featured-40: 36px; /** 360 px → 36 px; 1512 px → 40 px. Fluid handoff: clamp(36px, 34.7500px + 0.3472vw, 40px). Figma modes preview the endpoints. */
+    --tracking-display: -1.45px; /** 360 px → -1.45 px; 1512 px → -3.6 px. Fluid handoff: clamp(-3.6px, -0.7781px - 0.1866vw, -1.45px). */
+  }
+
+  }

@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "tokens": "node build-tokens.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",
@@ -27,6 +28,10 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@figma/code-connect": "^2.2.0"
+    "@figma/code-connect": "^2.2.0",
+    "style-dictionary": "^5.8.0"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }

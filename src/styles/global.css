@@ -1,1 +1,174 @@
 @import "tailwindcss";
+@import "./tokens.css";
+
+/* Mappatura dei Design Tokens di Figma nelle utility di Tailwind v4 */
+@theme {
+  /* =========================================================
+     1. COLORI SEMANTICI
+     Uso: bg-surface-primary, text-text-muted, border-border-subtle
+     ========================================================= */
+  --color-surface-canvas: var(--color-surface-canvas-base);
+  --color-surface-primary: var(--color-surface-primary-base);
+  --color-surface-secondary: var(--color-surface-secondary-base);
+  --color-surface-tinted: var(--color-surface-tinted-base);
+  --color-surface-feature: var(--color-surface-feature-base);
+  --color-surface-accent: var(--color-surface-accent-base);
+  --color-surface-logo: var(--color-surface-logo-base);
+
+  --color-border-canvas: var(--color-border-canvas-base);
+  --color-border-placeholder: var(--color-border-placeholder-base);
+  --color-border-subtle: var(--color-border-subtle-base);
+
+  --color-text-primary: var(--color-text-primary-foreground);
+  --color-text-secondary: var(--color-text-secondary-foreground);
+  --color-text-supporting: var(--color-text-supporting-foreground);
+  --color-text-muted: var(--color-text-muted-foreground);
+  --color-text-accent: var(--color-text-accent-foreground);
+  --color-text-inverse: var(--color-text-inverse-foreground);
+  --color-text-badge: var(--color-text-badge-foreground);
+  --color-text-guidance: var(--color-text-guidance-foreground);
+  --color-text-on-feature: var(--color-text-on_feature-foreground);
+
+  --color-action-primary: var(--color-action-primary-base);
+  --color-action-inverse: var(--color-action-inverse-base);
+
+  --color-badge-primary: var(--color-badge-primary-base);
+  --color-badge-secondary: var(--color-badge-secondary-base);
+
+  --color-media-primary: var(--color-media-primary-base);
+  --color-media-secondary: var(--color-media-secondary-base);
+  --color-media-neutral: var(--color-media-neutral-base);
+  --color-media-embed: var(--color-media-embed-base);
+
+  --color-icon-primary: var(--color-icon-primary-base);
+
+  /* =========================================================
+     2. TIPOGRAFIA (Font Family, Sizes, Line-Height, Tracking)
+     ========================================================= */
+  --font-sans: var(--type-font-family), ui-sans-serif, system-ui, sans-serif;
+
+  /* Fluid / Responsive Font Sizes (es. text-display, text-section) */
+  --text-display: var(--type-display);
+  --text-display--line-height: var(--leading-display-72);
+  --text-display--letter-spacing: var(--tracking-display);
+
+  --text-page-title: var(--type-page-title);
+  --text-page-title--line-height: var(--leading-page-title-48);
+  --text-page-title--letter-spacing: var(
+    --type-heading_page_tracking-default-4xl
+  );
+
+  --text-cta: var(--type-cta);
+  --text-cta--line-height: var(--leading-cta-60);
+  --text-cta--letter-spacing: var(--type-heading_cta_tracking-primary-5xl);
+
+  --text-featured: var(--type-featured);
+  --text-featured--line-height: var(--leading-featured-40);
+  --text-featured--letter-spacing: var(
+    --type-heading_section_tracking-featured-xxxl
+  );
+
+  --text-section: var(--type-section);
+  --text-section--line-height: var(--leading-section-36);
+  --text-section--letter-spacing: var(
+    --type-heading_section_tracking-primary-xxl
+  );
+
+  --text-subsection: var(--type-subsection);
+  --text-subsection--line-height: var(--leading-subsection-32);
+  --text-subsection--letter-spacing: var(
+    --type-heading_section_tracking-secondary-xl
+  );
+
+  --text-navigation: var(--type-navigation);
+  --text-navigation--line-height: var(--leading-navigation);
+
+  /* Semantic Body & Card Sizes */
+  --text-body-intro: var(--type-body_size-intro-l);
+  --text-body-intro--line-height: var(--type-body_leading-intro-l);
+
+  --text-body-lead: var(--type-body_size-lead-m);
+  --text-body-lead--line-height: var(--type-body_leading-lead-m);
+
+  --text-body: var(--type-body_size-primary-s);
+  --text-body--line-height: var(--type-body_leading-primary-s);
+
+  --text-body-compact: var(--type-body_size-compact-xs);
+  --text-body-compact--line-height: var(--type-body_leading-compact-xs);
+
+  --text-card-title: var(--type-heading_card_size-default-l);
+  --text-card-title--line-height: var(--type-heading_card_leading-default-l);
+  --text-card-title--letter-spacing: var(
+    --type-heading_card_tracking-default-l
+  );
+
+  --text-badge: var(--type-label_size-badge-xs);
+  --text-badge--line-height: var(--type-label_leading-badge-xs);
+
+  /* =========================================================
+     3. SPAZIATURE (Inset / Padding & Gap Responsive)
+     Uso: px-page-gutter, py-section-96, gap-cards-32
+     ========================================================= */
+  --spacing-page-gutter: var(--inset-page-gutter-20-40);
+  --spacing-nav-inset: var(--inset-navigation-8-20);
+  --spacing-nav-gap: var(--gap-navigation-12-32);
+
+  /* Section Vertical Padding */
+  --spacing-section-48: var(--inset-section-40-48);
+  --spacing-section-64: var(--inset-section-40-64);
+  --spacing-section-80: var(--inset-section-40-80);
+  --spacing-section-96: var(--inset-section-40-96);
+  --spacing-section-112: var(--inset-section-40-112);
+  --spacing-section-144: var(--inset-section-40-144);
+  --spacing-section-176: var(--inset-section-40-176);
+  --spacing-section-224: var(--inset-section-40-224);
+
+  /* Card & Panel Insets */
+  --spacing-card-32: var(--inset-card-16-32);
+  --spacing-card-18: var(--inset-card-16-18);
+  --spacing-panel-24: var(--inset-panel-16-24);
+  --spacing-cta-68: var(--inset-cta-32-68);
+  --spacing-cta-36: var(--inset-cta-32-36);
+
+  /* Layout Gaps */
+  --spacing-stack-108: var(--gap-stack-24-108);
+  --spacing-stack-96: var(--gap-stack-24-96);
+  --spacing-stack-104: var(--gap-stack-24-104);
+  --spacing-section-gap-48: var(--gap-section-24-48);
+  --spacing-section-gap-40: var(--gap-section-24-40);
+  --spacing-section-gap-36: var(--gap-section-24-36);
+  --spacing-section-gap-32: var(--gap-section-24-32);
+  --spacing-cards-58: var(--gap-cards-20-58);
+  --spacing-cards-40: var(--gap-cards-20-40);
+  --spacing-cards-32: var(--gap-cards-20-32);
+  --spacing-cards-20: var(--gap-cards-20-20);
+}
+
+/* =========================================================
+   4. STILI BASE & RESET PULITO (Compatibile HTML-to-Framer)
+   ========================================================= */
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-surface-canvas);
+    color: var(--color-text-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Contenitore standard allineato alla griglia Figma 1512px */
+  .container-report {
+    width: 100%;
+    max-width: 1512px;
+    margin-inline: auto;
+    padding-inline: var(--spacing-page-gutter);
+  }
+}

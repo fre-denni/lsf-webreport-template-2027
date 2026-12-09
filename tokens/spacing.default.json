@@ -1,0 +1,945 @@
+{
+  "Primitives": {
+    "m": {
+      "space-scale-12-m": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:381",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-14-m": {
+        "$type": "number",
+        "$value": 14,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:746",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "s": {
+      "space-scale-8-s": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:383",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-10-s": {
+        "$type": "number",
+        "$value": 10,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:448",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xl": {
+      "space-scale-22-xl": {
+        "$type": "number",
+        "$value": 22,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:399",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-24-xl": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:559",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-28-xl": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:724",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xxs": {
+      "space-scale-2-xxs": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:417",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xs": {
+      "space-scale-5-xs": {
+        "$type": "number",
+        "$value": 5,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:456",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-6-xs": {
+        "$type": "number",
+        "$value": 6,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:561",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "l": {
+      "space-scale-16-l": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:487",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-18-l": {
+        "$type": "number",
+        "$value": 18,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:520",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-20-l": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:608",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-15p5-l": {
+        "$type": "number",
+        "$value": 15.5,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:712",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xxl": {
+      "space-scale-32-xxl": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:540",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-36-xxl": {
+        "$type": "number",
+        "$value": 36,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:681",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-31p5-xxl": {
+        "$type": "number",
+        "$value": 31.5,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:720",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xxxl": {
+      "space-scale-40-xxxl": {
+        "$type": "number",
+        "$value": 40,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:606",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "7xl": {
+      "space-scale-80-7xl": {
+        "$type": "number",
+        "$value": 80,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:610",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "6xl": {
+      "space-scale-64-6xl": {
+        "$type": "number",
+        "$value": 64,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:628",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-68-6xl": {
+        "$type": "number",
+        "$value": 68,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:667",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "8xl": {
+      "space-scale-96-8xl": {
+        "$type": "number",
+        "$value": 96,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:640",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-104-8xl": {
+        "$type": "number",
+        "$value": 104,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:698",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "9xl": {
+      "space-scale-108-9xl": {
+        "$type": "number",
+        "$value": 108,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:642",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-112-9xl": {
+        "$type": "number",
+        "$value": 112,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:663",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "4xl": {
+      "space-scale-48-4xl": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:654",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "5xl": {
+      "space-scale-58-5xl": {
+        "$type": "number",
+        "$value": 58,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:708",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-56-5xl": {
+        "$type": "number",
+        "$value": 56,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:718",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "10xl": {
+      "space-scale-144-10xl": {
+        "$type": "number",
+        "$value": 144,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:710",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "11xl": {
+      "space-scale-176-11xl": {
+        "$type": "number",
+        "$value": 176,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:714",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-scale-172-11xl": {
+        "$type": "number",
+        "$value": 172,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:722",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "12xl": {
+      "space-scale-224-12xl": {
+        "$type": "number",
+        "$value": 224,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:716",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    }
+  },
+  "Semantic": {
+    "m": {
+      "space-inset-default-m": {
+        "$type": "number",
+        "$value": "{Primitives.m.space-scale-12-m}",
+        "$description": "Existing inset for medium layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:382",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-default-m": {
+        "$type": "number",
+        "$value": "{Primitives.m.space-scale-12-m}",
+        "$description": "Existing gap for medium layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:522",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-panel_content-m": {
+        "$type": "number",
+        "$value": "{Primitives.m.space-scale-14-m}",
+        "$description": "Existing gap for panel content layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:747",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "s": {
+      "space-inset-default-s": {
+        "$type": "number",
+        "$value": "{Primitives.s.space-scale-8-s}",
+        "$description": "Existing inset for small layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:384",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-compact_card-s": {
+        "$type": "number",
+        "$value": "{Primitives.s.space-scale-10-s}",
+        "$description": "Existing gap for compact card layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:449",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-default-s": {
+        "$type": "number",
+        "$value": "{Primitives.s.space-scale-8-s}",
+        "$description": "Existing gap for small layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:506",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xl": {
+      "space-inset-button_inline-xl": {
+        "$type": "number",
+        "$value": "{Primitives.xl.space-scale-22-xl}",
+        "$description": "Existing inset for button inline layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:400",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-default-xl": {
+        "$type": "number",
+        "$value": "{Primitives.xl.space-scale-24-xl}",
+        "$description": "Existing gap for extra large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:560",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-default-xl": {
+        "$type": "number",
+        "$value": "{Primitives.xl.space-scale-24-xl}",
+        "$description": "Existing inset for extra large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:582",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-reference_group-xl": {
+        "$type": "number",
+        "$value": "{Primitives.xl.space-scale-28-xl}",
+        "$description": "Existing gap for reference group layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:725",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xxs": {
+      "space-inset-default-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.xxs.space-scale-2-xxs}",
+        "$description": "Existing inset for extra small layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:418",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xs": {
+      "space-gap-media_caption-xs": {
+        "$type": "number",
+        "$value": "{Primitives.xs.space-scale-5-xs}",
+        "$description": "Existing gap for media caption layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:457",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-compact-xs": {
+        "$type": "number",
+        "$value": "{Primitives.xs.space-scale-6-xs}",
+        "$description": "Existing gap for compact layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:562",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "l": {
+      "space-gap-default-l": {
+        "$type": "number",
+        "$value": "{Primitives.l.space-scale-16-l}",
+        "$description": "Existing gap for large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:488",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-media_card-l": {
+        "$type": "number",
+        "$value": "{Primitives.l.space-scale-18-l}",
+        "$description": "Existing inset for media card layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:521",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-default-l": {
+        "$type": "number",
+        "$value": "{Primitives.l.space-scale-16-l}",
+        "$description": "Existing inset for large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:523",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-header_block-l": {
+        "$type": "number",
+        "$value": "{Primitives.l.space-scale-20-l}",
+        "$description": "Existing inset for header block layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:609",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-hero_copy-l": {
+        "$type": "number",
+        "$value": "{Primitives.l.space-scale-20-l}",
+        "$description": "Existing gap for hero copy layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:644",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-text_card_row-l": {
+        "$type": "number",
+        "$value": "{Primitives.l.space-scale-15p5-l}",
+        "$description": "Existing gap for text card row layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:713",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-feature_copy-l": {
+        "$type": "number",
+        "$value": "{Primitives.l.space-scale-18-l}",
+        "$description": "Existing gap for feature copy layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:745",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xxl": {
+      "space-inset-card-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.xxl.space-scale-32-xxl}",
+        "$description": "Existing inset for card layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:541",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-section-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.xxl.space-scale-32-xxl}",
+        "$description": "Existing gap for section small layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:569",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-cta_compact-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.xxl.space-scale-36-xxl}",
+        "$description": "Existing inset for cta compact layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:682",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-section_36-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.xxl.space-scale-36-xxl}",
+        "$description": "Existing gap for section medium layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:697",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-profile_row-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.xxl.space-scale-31p5-xxl}",
+        "$description": "Existing gap for profile row layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:721",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xxxl": {
+      "space-inset-header_inline-xxxl": {
+        "$type": "number",
+        "$value": "{Primitives.xxxl.space-scale-40-xxxl}",
+        "$description": "Existing inset for header inline layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:607",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-section-xxxl": {
+        "$type": "number",
+        "$value": "{Primitives.xxxl.space-scale-40-xxxl}",
+        "$description": "Existing gap for section large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:689",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "7xl": {
+      "space-inset-section-7xl": {
+        "$type": "number",
+        "$value": "{Primitives.7xl.space-scale-80-7xl}",
+        "$description": "Existing inset for section medium layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:611",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "6xl": {
+      "space-inset-section-6xl": {
+        "$type": "number",
+        "$value": "{Primitives.6xl.space-scale-64-6xl}",
+        "$description": "Existing inset for section small layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:629",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-cta_wide-6xl": {
+        "$type": "number",
+        "$value": "{Primitives.6xl.space-scale-68-6xl}",
+        "$description": "Existing inset for cta wide layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:668",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "8xl": {
+      "space-inset-section-8xl": {
+        "$type": "number",
+        "$value": "{Primitives.8xl.space-scale-96-8xl}",
+        "$description": "Existing inset for section large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:641",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-technology_columns-8xl": {
+        "$type": "number",
+        "$value": "{Primitives.8xl.space-scale-104-8xl}",
+        "$description": "Existing gap for technology columns layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:699",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-feature_columns-8xl": {
+        "$type": "number",
+        "$value": "{Primitives.8xl.space-scale-96-8xl}",
+        "$description": "Existing gap for feature columns layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:744",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "9xl": {
+      "space-gap-hero_columns-9xl": {
+        "$type": "number",
+        "$value": "{Primitives.9xl.space-scale-108-9xl}",
+        "$description": "Existing gap for hero columns layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:643",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-section-9xl": {
+        "$type": "number",
+        "$value": "{Primitives.9xl.space-scale-112-9xl}",
+        "$description": "Existing inset for section extra large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:664",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "4xl": {
+      "space-gap-section-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.4xl.space-scale-48-4xl}",
+        "$description": "Existing gap for section extra large layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:655",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-section_compact-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.4xl.space-scale-48-4xl}",
+        "$description": "Existing inset for section compact layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:680",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "5xl": {
+      "space-gap-app_screens-5xl": {
+        "$type": "number",
+        "$value": "{Primitives.5xl.space-scale-58-5xl}",
+        "$description": "Existing gap for app screens layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:709",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-gap-profile_rows-5xl": {
+        "$type": "number",
+        "$value": "{Primitives.5xl.space-scale-56-5xl}",
+        "$description": "Existing gap for profile rows layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:719",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "10xl": {
+      "space-inset-section_ergonomics-10xl": {
+        "$type": "number",
+        "$value": "{Primitives.10xl.space-scale-144-10xl}",
+        "$description": "Existing inset for section ergonomics layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:711",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-top_layer-10xl": {
+        "$type": "number",
+        "$value": "{Primitives.10xl.space-scale-144-10xl}",
+        "$description": "Top-layer inset for page title openings: 144 points total, adding 80 points to the standard 64-point top inset.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4:948",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "11xl": {
+      "space-inset-section_detail-11xl": {
+        "$type": "number",
+        "$value": "{Primitives.11xl.space-scale-176-11xl}",
+        "$description": "Existing inset for section detail layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:715",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      },
+      "space-inset-section_references-11xl": {
+        "$type": "number",
+        "$value": "{Primitives.11xl.space-scale-172-11xl}",
+        "$description": "Existing inset for section references layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:723",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "12xl": {
+      "space-inset-section_feedback-12xl": {
+        "$type": "number",
+        "$value": "{Primitives.12xl.space-scale-224-12xl}",
+        "$description": "Existing inset for section feedback layouts.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:717",
+          "com.figma.scopes": [
+            "GAP"
+          ]
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Default"
+  }
+}

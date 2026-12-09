@@ -1,0 +1,2395 @@
+{
+  "Primitives": {
+    "Font-family": {
+      "type-font-family": {
+        "$type": "string",
+        "$value": "Inter",
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:368",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      }
+    },
+    "Font-style": {
+      "type-weight-bold": {
+        "$type": "string",
+        "$value": "Bold",
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:370",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-weight-regular": {
+        "$type": "string",
+        "$value": "Regular",
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:387",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-weight-medium": {
+        "$type": "string",
+        "$value": "Medium",
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:403",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-weight-semi_bold": {
+        "$type": "string",
+        "$value": "Semi Bold",
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:421",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      }
+    },
+    "Size": {
+      "type-size-21-l": {
+        "$type": "number",
+        "$value": 21,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:372",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-12-xxs": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:423",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-16-s": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:389",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-14-xs": {
+        "$type": "number",
+        "$value": 14,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:434",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-17-s": {
+        "$type": "number",
+        "$value": 17,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:461",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-18-m": {
+        "$type": "number",
+        "$value": 18,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:510",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-20-l": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:545",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-24-xl": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:527",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-30-xxl": {
+        "$type": "number",
+        "$value": 30,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:492",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-48-4xl": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:586",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-72-6xl": {
+        "$type": "number",
+        "$value": 72,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:648",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-54-5xl": {
+        "$type": "number",
+        "$value": 54,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:672",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-size-36-xxxl": {
+        "$type": "number",
+        "$value": 36,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:703",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      }
+    },
+    "Line-height": {
+      "type-leading-24-xl": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:374",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-20-l": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:425",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-22-l": {
+        "$type": "number",
+        "$value": 22,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:445",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-18-m": {
+        "$type": "number",
+        "$value": 18,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:472",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-36-xxxl": {
+        "$type": "number",
+        "$value": 36,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:494",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-28-xxl": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:512",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-32-xxl": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:529",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-26-xl": {
+        "$type": "number",
+        "$value": 26,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:556",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-58-5xl": {
+        "$type": "number",
+        "$value": 58,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:588",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-40-xxxl": {
+        "$type": "number",
+        "$value": 40,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:603",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-16-s": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:625",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-48-4xl": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:634",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-72-6xl": {
+        "$type": "number",
+        "$value": 72,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:650",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-leading-60-5xl": {
+        "$type": "number",
+        "$value": 60,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:674",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      }
+    },
+    "Tracking": {
+      "type-tracking-0-body_labels_captions_brand_kit_and_group_titles": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:376",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-tracking-neg0p45-content_headings": {
+        "$type": "number",
+        "$value": -0.44999998807907104,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:496",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-tracking-neg1p2-page_titles": {
+        "$type": "number",
+        "$value": -1.2000000476837158,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:636",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-tracking-neg3p6-display_titles": {
+        "$type": "number",
+        "$value": -3.5999999046325684,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:652",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-tracking-neg0p75-primary_section_titles": {
+        "$type": "number",
+        "$value": -0.75,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:661",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-tracking-neg1-cta_titles": {
+        "$type": "number",
+        "$value": -1,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:676",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-tracking-neg0p6-secondary_section_titles": {
+        "$type": "number",
+        "$value": -0.6000000238418579,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:695",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-tracking-neg0p9-featured_section_titles": {
+        "$type": "number",
+        "$value": -0.8999999761581421,
+        "$description": "Source value. Apply its semantic alias to designs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:706",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      }
+    }
+  },
+  "Semantic": {
+    "Font-family": {
+      "type-brand_family-primary-l": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for brand primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:369",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_family-navigation-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for label navigation.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:386",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_family-primary-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:402",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_family-compact-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for label compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:420",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_family-badge-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for label badge.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:432",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_family-secondary-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for body secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:442",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-media_label_family-primary-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for media label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:459",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-media_caption_family-secondary-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for media caption secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:469",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_feature_family-default-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading feature.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:490",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_family-primary-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for body primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:501",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_family-lead-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for body lead.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:508",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_panel_family-default-xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading panel.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:525",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_family-compact-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for body compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:533",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_card_family-default-l": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading card.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:543",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_family-relaxed-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for body relaxed.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:553",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_card_family-compact-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading card compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:564",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_family-emphasis-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for caption emphasis.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:571",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_info_family-default-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading info.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:577",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_kit_family-default-4xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading kit.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:584",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_family-intro-l": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for body intro.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:592",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_kit_section_family-default-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading kit section.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:600",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_footer_family-primary-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for caption footer primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:613",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_footer_family-secondary-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for caption footer secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:622",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_page_family-default-4xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading page.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:631",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-display_family-primary-6xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for display primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:646",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_section_family-primary-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading section primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:657",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_cta_family-primary-5xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading cta primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:670",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_cta_family-secondary-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading cta secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:684",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_section_family-secondary-xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading section secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:691",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_section_family-featured-xxxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading section featured.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:701",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_group_family-default-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for heading group.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:727",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_family-reference-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for label reference.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:733",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_family-primary-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-family.type-font-family}",
+        "$description": "family for caption primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:739",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      }
+    },
+    "Font-style": {
+      "type-brand_weight-primary-l": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for brand primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:371",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_weight-navigation-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for label navigation.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:388",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_weight-primary-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-medium}",
+        "$description": "weight for label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:404",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_weight-compact-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for label compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:422",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_weight-badge-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for label badge.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:433",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_weight-secondary-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for body secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:443",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-media_label_weight-primary-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for media label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:460",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-media_caption_weight-secondary-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for media caption secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:470",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_feature_weight-default-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for heading feature.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:491",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_weight-primary-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for body primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:502",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_weight-lead-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for body lead.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:509",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_panel_weight-default-xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for heading panel.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:526",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_weight-compact-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for body compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:534",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_card_weight-default-l": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for heading card.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:544",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_weight-relaxed-s": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for body relaxed.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:554",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_card_weight-compact-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for heading card compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:565",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_weight-emphasis-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for caption emphasis.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:572",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_info_weight-default-m": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for heading info.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:578",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_kit_weight-default-4xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for heading kit.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:585",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-body_weight-intro-l": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for body intro.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:593",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_kit_section_weight-default-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for heading kit section.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:601",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_footer_weight-primary-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for caption footer primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:614",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_footer_weight-secondary-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for caption footer secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:623",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_page_weight-default-4xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for heading page.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:632",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-display_weight-primary-6xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for display primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:647",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_section_weight-primary-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for heading section primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:658",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_cta_weight-primary-5xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for heading cta primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:671",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_cta_weight-secondary-xxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for heading cta secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:685",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_section_weight-secondary-xl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for heading section secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:692",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_section_weight-featured-xxxl": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-bold}",
+        "$description": "weight for heading section featured.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:702",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-heading_group_weight-default-xs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-semi_bold}",
+        "$description": "weight for heading group.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:728",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-label_weight-reference-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for label reference.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:734",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "type-caption_weight-primary-xxs": {
+        "$type": "string",
+        "$value": "{Primitives.Font-style.type-weight-regular}",
+        "$description": "weight for caption primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:740",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ],
+          "com.figma.type": "string"
+        }
+      }
+    },
+    "Size": {
+      "type-brand_size-primary-l": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-21-l}",
+        "$description": "size for brand primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:373",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-label_size-navigation-s": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-16-s}",
+        "$description": "size for label navigation.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:390",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-label_size-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-16-s}",
+        "$description": "size for label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:405",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-label_size-compact-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-12-xxs}",
+        "$description": "size for label compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:424",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-label_size-badge-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-14-xs}",
+        "$description": "size for label badge.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:435",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-body_size-secondary-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-14-xs}",
+        "$description": "size for body secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:444",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-media_label_size-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-17-s}",
+        "$description": "size for media label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:462",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-media_caption_size-secondary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-12-xxs}",
+        "$description": "size for media caption secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:471",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_feature_size-default-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-30-xxl}",
+        "$description": "size for heading feature.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:493",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-body_size-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-16-s}",
+        "$description": "size for body primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:503",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-body_size-lead-m": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-18-m}",
+        "$description": "size for body lead.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:511",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_panel_size-default-xl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-24-xl}",
+        "$description": "size for heading panel.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:528",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-body_size-compact-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-14-xs}",
+        "$description": "size for body compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:535",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_card_size-default-l": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-20-l}",
+        "$description": "size for heading card.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:546",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-body_size-relaxed-s": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-16-s}",
+        "$description": "size for body relaxed.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:555",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_card_size-compact-m": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-18-m}",
+        "$description": "size for heading card compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:566",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-caption_size-emphasis-m": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-18-m}",
+        "$description": "size for caption emphasis.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:573",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_info_size-default-m": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-18-m}",
+        "$description": "size for heading info.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:579",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_kit_size-default-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-48-4xl}",
+        "$description": "size for heading kit.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:587",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-body_size-intro-l": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-20-l}",
+        "$description": "size for body intro.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:594",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_kit_section_size-default-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-30-xxl}",
+        "$description": "size for heading kit section.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:602",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-caption_footer_size-primary-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-14-xs}",
+        "$description": "size for caption footer primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:615",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-caption_footer_size-secondary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-12-xxs}",
+        "$description": "size for caption footer secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:624",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_page_size-default-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-48-4xl}",
+        "$description": "size for heading page.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:633",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-display_size-primary-6xl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-72-6xl}",
+        "$description": "size for display primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:649",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_section_size-primary-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-30-xxl}",
+        "$description": "size for heading section primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:659",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_cta_size-primary-5xl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-54-5xl}",
+        "$description": "size for heading cta primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:673",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_cta_size-secondary-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-30-xxl}",
+        "$description": "size for heading cta secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:686",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_section_size-secondary-xl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-24-xl}",
+        "$description": "size for heading section secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:693",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_section_size-featured-xxxl": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-36-xxxl}",
+        "$description": "size for heading section featured.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:704",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-heading_group_size-default-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-14-xs}",
+        "$description": "size for heading group.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:729",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-label_size-reference-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-12-xxs}",
+        "$description": "size for label reference.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:735",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "type-caption_size-primary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Size.type-size-12-xxs}",
+        "$description": "size for caption primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:741",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      }
+    },
+    "Line-height": {
+      "type-brand_leading-primary-l": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-24-xl}",
+        "$description": "leading for brand primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:375",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-label_leading-navigation-s": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-24-xl}",
+        "$description": "leading for label navigation.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:391",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-label_leading-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-24-xl}",
+        "$description": "leading for label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:406",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-label_leading-compact-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-20-l}",
+        "$description": "leading for label compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:426",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-label_leading-badge-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-20-l}",
+        "$description": "leading for label badge.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:436",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-body_leading-secondary-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-22-l}",
+        "$description": "leading for body secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:446",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-media_label_leading-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-22-l}",
+        "$description": "leading for media label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:463",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-media_caption_leading-secondary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-18-m}",
+        "$description": "leading for media caption secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:473",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_feature_leading-default-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-36-xxxl}",
+        "$description": "leading for heading feature.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:495",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-body_leading-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-24-xl}",
+        "$description": "leading for body primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:504",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-body_leading-lead-m": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-28-xxl}",
+        "$description": "leading for body lead.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:513",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_panel_leading-default-xl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-32-xxl}",
+        "$description": "leading for heading panel.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:530",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-body_leading-compact-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-20-l}",
+        "$description": "leading for body compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:536",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_card_leading-default-l": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-28-xxl}",
+        "$description": "leading for heading card.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:547",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-body_leading-relaxed-s": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-26-xl}",
+        "$description": "leading for body relaxed.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:557",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_card_leading-compact-m": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-26-xl}",
+        "$description": "leading for heading card compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:567",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-caption_leading-emphasis-m": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-28-xxl}",
+        "$description": "leading for caption emphasis.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:574",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_info_leading-default-m": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-28-xxl}",
+        "$description": "leading for heading info.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:580",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_kit_leading-default-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-58-5xl}",
+        "$description": "leading for heading kit.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:589",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-body_leading-intro-l": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-28-xxl}",
+        "$description": "leading for body intro.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:595",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_kit_section_leading-default-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-40-xxxl}",
+        "$description": "leading for heading kit section.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:604",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-caption_footer_leading-primary-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-20-l}",
+        "$description": "leading for caption footer primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:616",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-caption_footer_leading-secondary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-16-s}",
+        "$description": "leading for caption footer secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:626",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_page_leading-default-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-48-4xl}",
+        "$description": "leading for heading page.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:635",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-display_leading-primary-6xl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-72-6xl}",
+        "$description": "leading for display primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:651",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_section_leading-primary-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-36-xxxl}",
+        "$description": "leading for heading section primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:660",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_cta_leading-primary-5xl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-60-5xl}",
+        "$description": "leading for heading cta primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:675",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_cta_leading-secondary-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-36-xxxl}",
+        "$description": "leading for heading cta secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:687",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_section_leading-secondary-xl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-32-xxl}",
+        "$description": "leading for heading section secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:694",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_section_leading-featured-xxxl": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-40-xxxl}",
+        "$description": "leading for heading section featured.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:705",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-heading_group_leading-default-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-20-l}",
+        "$description": "leading for heading group.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:730",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-label_leading-reference-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-18-m}",
+        "$description": "leading for label reference.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:736",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "type-caption_leading-primary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Line-height.type-leading-18-m}",
+        "$description": "leading for caption primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:742",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      }
+    },
+    "Tracking": {
+      "type-brand_tracking-primary-l": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for brand primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:377",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-label_tracking-navigation-s": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for label navigation.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:392",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-label_tracking-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:407",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-label_tracking-compact-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for label compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:427",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-label_tracking-badge-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for label badge.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:437",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-body_tracking-secondary-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for body secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:447",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-media_label_tracking-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for media label primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:464",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-media_caption_tracking-secondary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for media caption secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:474",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_feature_tracking-default-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p45-content_headings}",
+        "$description": "tracking for heading feature.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:497",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-body_tracking-primary-s": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for body primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:505",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-body_tracking-lead-m": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for body lead.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:514",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_panel_tracking-default-xl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p45-content_headings}",
+        "$description": "tracking for heading panel.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:531",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-body_tracking-compact-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for body compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:537",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_card_tracking-default-l": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p45-content_headings}",
+        "$description": "tracking for heading card.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:548",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-body_tracking-relaxed-s": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for body relaxed.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:558",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_card_tracking-compact-m": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p45-content_headings}",
+        "$description": "tracking for heading card compact.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:568",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-caption_tracking-emphasis-m": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for caption emphasis.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:575",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_info_tracking-default-m": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p45-content_headings}",
+        "$description": "tracking for heading info.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:581",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_kit_tracking-default-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for heading kit.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:590",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-body_tracking-intro-l": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for body intro.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:596",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_kit_section_tracking-default-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for heading kit section.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:605",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-caption_footer_tracking-primary-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for caption footer primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:617",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-caption_footer_tracking-secondary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for caption footer secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:627",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_page_tracking-default-4xl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg1p2-page_titles}",
+        "$description": "tracking for heading page.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:637",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-display_tracking-primary-6xl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg3p6-display_titles}",
+        "$description": "tracking for display primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:653",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_section_tracking-primary-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p75-primary_section_titles}",
+        "$description": "tracking for heading section primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:662",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_cta_tracking-primary-5xl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg1-cta_titles}",
+        "$description": "tracking for heading cta primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:677",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_cta_tracking-secondary-xxl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg1-cta_titles}",
+        "$description": "tracking for heading cta secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:688",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_section_tracking-secondary-xl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p6-secondary_section_titles}",
+        "$description": "tracking for heading section secondary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:696",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_section_tracking-featured-xxxl": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-neg0p9-featured_section_titles}",
+        "$description": "tracking for heading section featured.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:707",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-heading_group_tracking-default-xs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for heading group.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:731",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-label_tracking-reference-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for label reference.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:737",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      },
+      "type-caption_tracking-primary-xxs": {
+        "$type": "number",
+        "$value": "{Primitives.Tracking.type-tracking-0-body_labels_captions_brand_kit_and_group_titles}",
+        "$description": "tracking for caption primary.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:3:743",
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Default"
+  }
+}
