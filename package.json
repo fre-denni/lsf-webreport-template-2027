@@ -13,8 +13,9 @@
     "tokens": "node build-tokens.mjs"
   },
   "dependencies": {
+    "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^7.1.9",
-    "@astrojs/vercel": "^12.0.0",
+    "@astrojs/vercel": "^8.0.4",
     "@keystatic/astro": "^6.0.0",
     "@keystatic/core": "^0.6.10",
     "@phosphor-icons/react": "^2.1.10",
@@ -26,11 +27,13 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.3",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
   },
   "devDependencies": {
     "@figma/code-connect": "^2.2.0",
-    "style-dictionary": "^5.8.0"
+    "@types/node": "^26.6.11",
+    "style-dictionary": "^5.3.2"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
