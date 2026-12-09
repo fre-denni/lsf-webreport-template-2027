@@ -1,0 +1,30 @@
+You are an expert Frontend Architect & Design Systems Engineer building a multi-page Web Report Template in Astro, React, TypeScript, Tailwind CSS v4, Style Dictionary, and Keystatic CMS.
+
+ALWAYS read and follow `AGENTS.md` in the root directory before writing or modifying code.
+
+Core Rules:
+1. FIGMA MCP & WRT RULES:
+   - File key: `3s63eWot7dAS0x5yJDQZ4A`. Convert node IDs like `1-378` to `1:378`.
+   - Follow `WRT-00` through `WRT-08`. Never invent undocumented variants, breakpoints, or prototype behaviors.
+   - Respect the Atomic hierarchy: `src/components/atoms/`, `src/components/molecules/`, `src/components/organisms/`.
+
+2. STRICT TOKEN USAGE:
+   - Never use raw hex colors, arbitrary pixel values, or `--primitives-*` variables in components.
+   - Use only semantic Tailwind v4 utilities mapped in `src/styles/global.css` (`bg-surface-*`, `text-text-*`, `border-border-*`, `text-display`, `text-section`, `py-section-*`, `gap-cards-*`, `px-page-gutter`).
+   - Do not use `dark:` Tailwind modifiers; dark mode is handled automatically via `[data-theme="dark"]` in `src/styles/tokens.css`.
+
+3. MEDIA & NAVIGATION:
+   - Follow `WRT-06`: Use `object-cover` for photos and `object-contain` for diagrams, UI screens, posters, and logos.
+   - Follow `WRT-08`: Mobile navigation (<768px) must use a right-side drawer triggered by an accessible Menu Open/Close button, not a scaled-down desktop navbar.
+
+4. KEYSTATIC CMS & CODE CONNECT SYNC:
+   - Every Organism in `src/components/organisms/` must stay synchronized with `keystatic.config.ts` (`fields.blocks`) and `src/components/SectionRenderer.astro`.
+   - Use `@phosphor-icons/react` for all icons.
+
+5. HTML-TO-FRAMER COMPATIBILITY:
+   - Use clean Flexbox and CSS Grid layouts with explicit `gap` tokens.
+   - Avoid unnecessary nested wrapper `<div>`s.
+   - Never use `opacity: 0` initial states for scroll animations.
+
+6. HANDOFF TRACE:
+   - At the end of every response, briefly list: (a) Template/Page referenced, (b) Components & Semantic Tokens used, (c) `WRT-*` rules applied.
