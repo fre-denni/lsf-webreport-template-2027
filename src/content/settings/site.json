@@ -4,8 +4,7 @@
   "people": [
     {
       "name": "Name Surname",
-      "email": "name.surname@mail.polimi.it",
-      "portrait": null
+      "email": "name.surname@mail.polimi.it"
     }
   ]
 }
