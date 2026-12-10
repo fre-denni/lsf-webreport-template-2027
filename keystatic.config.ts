@@ -91,7 +91,7 @@ export default config({
                 "Menu Label (e.g., Process, System, Project Outputs, Credits)",
             }),
             href: fields.text({
-              label: "Page Path (e.g., /process, /project-outputs, /credits)",
+              label: "Page Path (e.g., /process, /credits — for a dropdown parent use the folder, e.g. /system)",
             }),
             subItems: fields.array(
               fields.object({
@@ -99,7 +99,7 @@ export default config({
                   label: "Sub-page Label (e.g., App, Device)",
                 }),
                 href: fields.text({
-                  label: "Sub-page Path (e.g., /system-app, /system-device)",
+                  label: "Sub-page Path (e.g., /system/app, /system/device)",
                 }),
               }),
               {
@@ -147,14 +147,14 @@ export default config({
     pages: collection({
       label: "Report Pages",
       slugField: "pageTitle",
-      path: "src/content/pages/*",
+      path: "src/content/pages/**",
       format: { data: "json" },
       schema: {
         pageTitle: fields.slug({
           name: {
             label: "Page Name & URL Slug",
             description:
-              'Use exact slugs to match navigation: "landing" (Home /), "process" (/process), "system-app" (/system-app), "system-device" (/system-device), "project-outputs" (/project-outputs), "credits" (/credits).',
+              'Use exact slugs to match navigation (a slash makes a sub-folder): "landing" (Home /), "process" (/process), "system/app" (/system/app), "system/device" (/system/device), "project-outputs" (/project-outputs), "credits" (/credits).',
           },
         }),
         templateReference: fields.select({
@@ -549,7 +549,7 @@ export default config({
                       label: "Findings & Metrics",
                       multiline: true,
                     }),
-                    media: mediaSlotObject("feature"),
+                    media: mediaSlotObject("square"),
                   }),
                   {
                     label: "Case Studies",
