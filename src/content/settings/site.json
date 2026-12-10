@@ -1,0 +1,24 @@
+{
+  "wordmark": "WRT26",
+  "themeMode": "light",
+  "accentColorOverride": "",
+  "navigation": [
+    { "label": "Process", "href": "/process", "subItems": [] },
+    {
+      "label": "System",
+      "href": "",
+      "subItems": [
+        { "label": "App", "href": "/system-app" },
+        { "label": "Device", "href": "/system-device" }
+      ]
+    },
+    { "label": "Project Outputs", "href": "/project-outputs", "subItems": [] },
+    { "label": "Credits", "href": "/credits", "subItems": [] }
+  ],
+  "footer": {
+    "line1": "Project Name — Final Design Studio",
+    "line2": "School of Design · Politecnico di Milano",
+    "line3": "Academic Year 2026 / 2027",
+    "line4": "All rights reserved · Student Project Report"
+  }
+}

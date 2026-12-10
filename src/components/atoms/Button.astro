@@ -1,0 +1,29 @@
+---
+/**
+ * Button — 01 · Atoms · Actions
+ * Figma: Button / Dark (1:13) — primary action on light surfaces
+ *        Button / Light (1:15) — contrasting action on dark or accent surfaces
+ * 22px inline · 12px block padding, 4px radius, label 16/24 medium.
+ * Renders an <a> when `href` is set, otherwise a <button>.
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  label: string;
+  href?: string;
+  variant?: "dark" | "light";
+  type?: "button" | "submit";
+  class?: string;
+}
+
+const { label, href, variant = "dark", type = "button", class: className } = Astro.props;
+
+const classes = cn(
+  "inline-flex items-center justify-center rounded-sm px-button-inline py-inset-m text-label font-medium whitespace-nowrap",
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-accent",
+  variant === "dark" ? "bg-action-primary text-text-inverse" : "bg-action-inverse text-text-secondary",
+  className,
+);
+---
+
+{href ? <a href={href} class={classes}>{label}</a> : <button type={type} class={classes}>{label}</button>}

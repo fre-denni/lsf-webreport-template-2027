@@ -1,0 +1,108 @@
+---
+/**
+ * MediaSlot — 01 · Atoms · Media (WRT-06)
+ * Figma: Atoms / Media / * (1:23 … 1:78)
+ *
+ * Locked-ratio media atom. Replace the slot content without changing the ratio:
+ * - Photos (hero-circle, feature, scenario, square, portrait) → Fill/Crop (object-cover)
+ * - Diagrams, screens, posters, logos, embeds → Fit (object-contain)
+ * - No image → dashed placeholder (media label + "Add media · ratio"), never
+ *   presented as a final deliverable.
+ *
+ * Only Hero circle and Portrait clip the atom itself (circular). The other
+ * atoms are rectangular; their rounded corners belong to the placeholder only.
+ * The <img> carries the ratio itself (flat DOM for HTML-to-Framer); a <figure>
+ * is emitted only when a caption is present.
+ */
+import type { MediaPreset, MediaSlotData } from "../../types/report";
+import { cn } from "../../lib/utils";
+
+interface Props extends Partial<MediaSlotData> {
+  preset?: MediaPreset;
+  class?: string;
+  /** Load eagerly (above-the-fold media). */
+  eager?: boolean;
+}
+
+type PresetSpec = {
+  /** Figma placeholder "Media type" text */
+  label: string;
+  /** Figma placeholder "Replacement hint" ratio text */
+  hint: string;
+  aspect: string;
+  fit: "cover" | "contain";
+  /** Placeholder surface (Figma media color binding) */
+  surface: string;
+  /** Placeholder corner radius (Figma raw radius) */
+  radius: string;
+  /** Atom-level clip shape (applies to the image too) */
+  shape?: string;
+};
+
+// Class strings are written in full so Tailwind can detect them.
+// Ratios = keystatic.config.ts presets; label/surface/radius = Figma UI Kit atoms.
+const PRESETS: Record<MediaPreset, PresetSpec> = {
+  "hero-circle": { label: "Hero image", hint: "1:1", aspect: "aspect-hero-circle", fit: "cover", surface: "bg-media-primary", radius: "rounded-full", shape: "rounded-full" },
+  feature: { label: "Feature image", hint: "14:11", aspect: "aspect-feature", fit: "cover", surface: "bg-media-neutral", radius: "rounded-lg" },
+  scenario: { label: "Scenario image", hint: "≈16:9", aspect: "aspect-scenario", fit: "cover", surface: "bg-media-secondary", radius: "rounded-md" },
+  square: { label: "Image", hint: "1:1", aspect: "aspect-square", fit: "cover", surface: "bg-media-primary", radius: "rounded-lg" },
+  portrait: { label: "Portrait", hint: "1:1", aspect: "aspect-portrait", fit: "cover", surface: "bg-media-primary", radius: "rounded-full", shape: "rounded-full" },
+  poster: { label: "Poster", hint: "A-series", aspect: "aspect-poster", fit: "contain", surface: "bg-media-primary", radius: "rounded-sm" },
+  "wide-diagram": { label: "Diagram", hint: "≈16:9", aspect: "aspect-wide-diagram", fit: "contain", surface: "bg-media-neutral", radius: "rounded-lg" },
+  "tall-screen": { label: "Diagram", hint: "6:13", aspect: "aspect-tall-screen", fit: "contain", surface: "bg-media-primary", radius: "rounded-lg" },
+  phone: { label: "App screen", hint: "65:141", aspect: "aspect-phone", fit: "contain", surface: "bg-media-primary", radius: "rounded-device" },
+  // Figma "Embeds / Embed" (1080×720 · 3:2)
+  embed: { label: "Video or embed", hint: "3:2", aspect: "aspect-embed", fit: "contain", surface: "bg-media-embed", radius: "rounded-lg" },
+  // Figma "Embeds / Presentation" (704×398 · 352:199)
+  presentation: { label: "Presentation", hint: "≈16:9", aspect: "aspect-presentation", fit: "contain", surface: "bg-media-embed", radius: "rounded-lg" },
+  "institution-logo": { label: "Logo", hint: "163:120", aspect: "aspect-institution-logo", fit: "contain", surface: "bg-media-neutral", radius: "rounded-lg" },
+};
+
+const {
+  image,
+  alt = "",
+  preset = "feature",
+  caption,
+  class: className,
+  eager = false,
+} = Astro.props;
+
+const spec = PRESETS[preset] ?? PRESETS.feature;
+
+const imgClass = cn(
+  "block w-full",
+  spec.aspect,
+  spec.shape,
+  spec.fit === "cover" ? "object-cover" : cn("object-contain", spec.surface),
+);
+
+const placeholderClass = cn(
+  "flex w-full flex-col items-center justify-center gap-gap-media-caption overflow-hidden border border-dashed border-border-placeholder p-inset-s text-center",
+  spec.aspect,
+  spec.surface,
+  spec.radius,
+);
+
+const placeholderName = alt || `${spec.label} placeholder`;
+---
+
+{caption ? (
+  <figure class={cn("flex w-full flex-col gap-gap-compact-card", className)}>
+    {image ? (
+      <img src={image} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" class={imgClass} data-preset={preset} />
+    ) : (
+      <div role="img" aria-label={placeholderName} class={placeholderClass} data-preset={preset}>
+        <span class="text-media-label font-semibold text-text-secondary">{spec.label}</span>
+        <span class="text-caption text-text-secondary">Add media · {spec.hint}</span>
+      </div>
+    )}
+    <figcaption class="text-caption text-text-muted">{caption}</figcaption>
+  </figure>
+) : image ? (
+  <img src={image} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" class={cn(imgClass, className)} data-preset={preset} />
+) : (
+  <div role="img" aria-label={placeholderName} class={cn(placeholderClass, className)} data-preset={preset}>
+    <span class="text-media-label font-semibold text-text-secondary">{spec.label}</span>
+    <span class="text-caption text-text-secondary">Add media · {spec.hint}</span>
+  </div>
+)}

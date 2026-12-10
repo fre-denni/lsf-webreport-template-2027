@@ -1,0 +1,92 @@
+---
+/**
+ * HeroSection — 03 · Organisms · Page openings · Hero
+ * Figma: Hero (1:137, desktop) · 360 px full-bleed example (21:2251)
+ *
+ * Landing opening with an edge-to-edge "Hero background" image behind live
+ * headline, body and optional action (WRT-06 exception: no locked ratio).
+ * - Background: Fill/Crop (object-cover), never stretched; focal point is
+ *   configurable so the subject stays clear of the copy.
+ * - Theme-aware readability scrim (`hero-scrim`) between image and copy:
+ *   horizontal on desktop (copy left), vertical on mobile (copy bottom).
+ * - Desktop: the site header overlays the top 80px, covered by the 96px top inset.
+ */
+import Button from "../atoms/Button.astro";
+import { cn } from "../../lib/utils";
+
+export type HeroFocalPoint = "auto" | "center" | "top" | "bottom" | "left" | "right";
+
+export interface Props {
+  headline: string;
+  body?: string;
+  showButton?: boolean;
+  buttonLabel?: string;
+  buttonHref?: string;
+  background?: {
+    image?: string | null;
+    alt?: string;
+    focalPoint?: HeroFocalPoint;
+  };
+}
+
+const {
+  headline,
+  body,
+  showButton = true,
+  buttonLabel = "",
+  buttonHref = "",
+  background = {},
+} = Astro.props;
+
+// auto = subject above the copy on mobile, to the right of the copy on desktop
+const FOCAL: Record<HeroFocalPoint, string> = {
+  auto: "object-top md:object-right",
+  center: "object-center",
+  top: "object-top",
+  bottom: "object-bottom",
+  left: "object-left",
+  right: "object-right",
+};
+const focal = FOCAL[background.focalPoint ?? "auto"] ?? FOCAL.auto;
+const hasAction = showButton && buttonLabel.trim().length > 0;
+---
+
+<section
+  class="relative isolate flex min-h-hero-mobile w-full flex-col items-center justify-end overflow-hidden bg-surface-feature px-page-gutter pt-section-8xl pb-hero-bottom md:min-h-0 md:justify-center md:py-section-8xl"
+>
+  {/* Hero background slot */}
+  {background.image ? (
+    <img
+      src={background.image}
+      alt={background.alt ?? ""}
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class={cn("absolute inset-0 -z-20 size-full object-cover", focal)}
+    />
+  ) : (
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 -z-20 flex flex-col items-center justify-start gap-gap-media-caption bg-media-primary px-page-gutter pt-section-8xl text-center md:items-end md:justify-center md:pt-0 md:text-right"
+    >
+      <span class="text-media-label font-semibold text-text-secondary">Hero background</span>
+      <span class="text-caption text-text-secondary">Replace with an image · Fill / Crop</span>
+    </div>
+  )}
+
+  {/* Readability scrim (theme-aware) */}
+  <div aria-hidden="true" class="hero-scrim absolute inset-0 -z-10"></div>
+
+  {/* Hero content */}
+  <div class="flex w-full max-w-hero flex-col gap-stack-108 md:min-h-hero-content md:flex-row md:items-center">
+    <div class="flex w-full flex-col gap-gap-hero-copy md:max-w-hero-copy">
+      <h1 class="text-display font-bold whitespace-pre-line text-text-primary">{headline}</h1>
+      {body && <p class="text-body-lead whitespace-pre-line text-text-supporting">{body}</p>}
+      {hasAction && (
+        <div class="flex flex-col items-start pt-header-block">
+          <Button label={buttonLabel} href={buttonHref || undefined} variant="dark" />
+        </div>
+      )}
+    </div>
+  </div>
+</section>

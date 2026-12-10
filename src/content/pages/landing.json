@@ -1,0 +1,22 @@
+{
+  "pageTitle": "Landing",
+  "templateReference": "landing",
+  "themeOverride": "inherit",
+  "sections": [
+    {
+      "discriminant": "hero",
+      "value": {
+        "headline": "Lorem ipsum\ndolor sit amet.",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "showButton": true,
+        "buttonLabel": "Explore Process",
+        "buttonHref": "/process",
+        "background": {
+          "image": null,
+          "alt": "",
+          "focalPoint": "auto"
+        }
+      }
+    }
+  ]
+}

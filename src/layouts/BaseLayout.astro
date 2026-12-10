@@ -1,3 +1,53 @@
 ---
-import '../styles/global.css';
+/**
+ * BaseLayout — page shell shared by every report page.
+ * - data-theme on <html> drives Light/Dark semantic tokens (WRT-01 / WRT-02)
+ * - accentColorOverride (Site Settings) re-points the accent semantic tokens
+ * - SiteHeader → <main><slot /></main> → SiteFooter
+ */
+import "../styles/global.css";
+import type { SiteSettings } from "../types/report";
+import SiteHeader from "../components/organisms/SiteHeader.astro";
+import SiteFooter from "../components/organisms/SiteFooter.astro";
+
+interface Props {
+  settings: SiteSettings;
+  theme?: "light" | "dark";
+  title?: string;
+  description?: string;
+}
+
+const { settings, theme = settings.themeMode ?? "light", title, description } = Astro.props;
+
+const pageTitle = title ? `${title} · ${settings.wordmark}` : settings.wordmark;
+
+// Only accept plain hex colors so CMS input can never inject arbitrary CSS.
+const HEX = /^#(?:[0-9a-f]{3}|[0-9a-f]{4}|[0-9a-f]{6}|[0-9a-f]{8})$/i;
+const accent = settings.accentColorOverride?.trim();
+const accentStyle =
+  accent && HEX.test(accent)
+    ? [
+        `--color-surface-accent-base: ${accent}`,
+        `--color-text-accent-foreground: ${accent}`,
+        `--color-badge-primary-base: ${accent}`,
+      ].join("; ")
+    : undefined;
 ---
+
+<!doctype html>
+<html lang="en" data-theme={theme} style={accentStyle}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content={theme} />
+    {description && <meta name="description" content={description} />}
+    <title>{pageTitle}</title>
+  </head>
+  <body class="relative bg-surface-canvas text-text-primary">
+    <SiteHeader wordmark={settings.wordmark} navigation={settings.navigation ?? []} />
+    <main class="flex w-full flex-1 flex-col">
+      <slot />
+    </main>
+    <SiteFooter footer={settings.footer} />
+  </body>
+</html>

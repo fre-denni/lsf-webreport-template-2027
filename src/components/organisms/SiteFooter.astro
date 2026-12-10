@@ -1,0 +1,26 @@
+---
+/**
+ * SiteFooter — 03 · Organisms · Site chrome · Site footer (Figma 1:130)
+ * Centered 4-line stack on surface-primary: line 1 = caption-footer-primary
+ * (14/20), lines 2–4 = caption-footer-secondary (12/16), all text-muted,
+ * 12px gap, 80px block padding (40px on mobile via section token).
+ * Empty lines are skipped; line breaks inside a line are preserved.
+ */
+import type { SiteSettings } from "../../types/report";
+import { cn } from "../../lib/utils";
+
+interface Props {
+  footer: SiteSettings["footer"];
+}
+
+const { footer } = Astro.props;
+const lines = [footer.line1, footer.line2, footer.line3, footer.line4].filter(
+  (line): line is string => !!line && line.trim().length > 0,
+);
+---
+
+<footer class="mt-auto flex w-full flex-col items-center gap-gap-m bg-surface-primary px-page-gutter py-section-80 text-center text-text-muted">
+  {lines.map((line, i) => (
+    <p class={cn("w-full whitespace-pre-line", i === 0 ? "text-footer" : "text-footer-secondary")}>{line}</p>
+  ))}
+</footer>
