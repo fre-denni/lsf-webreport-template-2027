@@ -1,14 +1,5 @@
 {
-  "pageTitle": "Project Outputs",
-  "templateReference": "outputs",
-  "themeOverride": "inherit",
   "sections": [
-    {
-      "discriminant": "pageOpening",
-      "value": {
-        "heading": "Project Outputs"
-      }
-    },
     {
       "discriminant": "postersSection",
       "value": {

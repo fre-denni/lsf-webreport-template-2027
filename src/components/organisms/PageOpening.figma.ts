@@ -2,7 +2,7 @@
 // source=src/components/organisms/PageOpening.astro
 // component=PageOpening
 // Figma: Organisms / Page openings / Page title (1:135)
-// Keystatic block: pageOpening.
+// Not a Keystatic block: added automatically at the top of every page except Landing, from the page name.
 import figma from "figma";
 const instance = figma.selectedInstance;
 const heading = instance.getString("Heading");

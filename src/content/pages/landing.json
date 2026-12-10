@@ -1,7 +1,4 @@
 {
-  "pageTitle": "Landing",
-  "templateReference": "landing",
-  "themeOverride": "inherit",
   "sections": [
     {
       "discriminant": "hero",

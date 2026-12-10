@@ -2,7 +2,7 @@
 // source=src/components/organisms/AcknowledgementsSection.astro
 // component=AcknowledgementsSection
 // Figma: Organisms / Credits and references / Acknowledgements (1:247)
-// Keystatic block: acknowledgementsSection. Each “Acknowledgement” text layer becomes one name line.
+// Fixed on Credits pages: TEACHING_TEAM in src/config/site.ts (defaults when no props are passed).
 import figma from "figma";
 const instance = figma.selectedInstance;
 const heading = instance.getString("Heading");

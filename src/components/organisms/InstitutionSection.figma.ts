@@ -2,13 +2,13 @@
 // source=src/components/organisms/InstitutionSection.astro
 // component=InstitutionSection
 // Figma: Organisms / Credits and references / Institution credits (1:309)
-// Keystatic block: institutionSection. Logo media slot (163:120 · Fit) → logo.
+// Fixed on Credits pages (INSTITUTION in src/config/site.ts); logo defaults to the PoliMi logo (1:355).
 import figma from "figma";
 const instance = figma.selectedInstance;
 const creditText = instance.getString("Credit");
 
 export default {
-  example: figma.code`<InstitutionSection logo="/images/brand/your-logo.svg" creditText={${JSON.stringify(creditText)}} />`,
+  example: figma.code`<InstitutionSection creditText={${JSON.stringify(creditText)}} />`,
   imports: ['import InstitutionSection from "../components/organisms/InstitutionSection.astro";'],
   id: "institution-section",
   metadata: { nestable: false },

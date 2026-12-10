@@ -1,15 +1,20 @@
 ---
 /**
  * AcknowledgementsSection — 03 · Organisms · Credits and references ·
- * Acknowledgements (1:247)
- * Centred list of names (body 16/24, 6 px apart). Each Keystatic item adds an
- * optional role/group label above its names (one name per line).
+ * Acknowledgements (1:247 · Credits template instance 1:421)
+ * Centred list of names (body 16/24, 6 px apart). Each item adds an optional
+ * role/group label above its names (one name per line).
+ * Not a CMS block: on Credits pages it shows the fixed Teaching team
+ * (TEACHING_TEAM in src/config/site.ts).
  */
-import type { SectionProps } from "../../types/sections";
+import { TEACHING_TEAM } from "../../config/site";
 
-type Props = SectionProps<"acknowledgementsSection">;
+interface Props {
+  heading?: string;
+  items?: ReadonlyArray<{ roleOrGroup: string; names: string }>;
+}
 
-const { heading, items } = Astro.props;
+const { heading = TEACHING_TEAM.heading, items = TEACHING_TEAM.items } = Astro.props;
 ---
 
 <section class="flex w-full flex-col items-center gap-section-gap-24 bg-surface-primary px-page-gutter pt-section-112 text-center">

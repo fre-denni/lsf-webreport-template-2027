@@ -1,38 +1,92 @@
 ---
+/**
+ * Report page route.
+ * - The six report pages are fixed Keystatic singletons (REPORT_PAGES in
+ *   src/config/site.ts): name, URL and template cannot change.
+ * - New Pages (Keystatic list, drag to reorder) live at /<page-name-slug> (header menu)
+ *   or /system/<page-name-slug> (inside the System dropdown).
+ * - The Page title is always first (from the page name), except on Landing.
+ * - Credits templates add the fixed Teaching team and Institution credits.
+ * - Light/Dark always follows the visitor's device (BaseLayout).
+ */
 import process from 'node:process';
 import { createReader } from '@keystatic/core/reader';
 import keystaticConfig from '../../keystatic.config';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionRenderer from '../components/SectionRenderer.astro';
-import { NAVIGATION } from '../config/site';
+import CreditsRenderer from '../components/CreditsRenderer.astro';
+import PageOpening from '../components/organisms/PageOpening.astro';
+import { REPORT_PAGES, type PageTemplate } from '../config/site';
+import { buildNavigation, listExtraPages } from '../lib/pages';
+import type { CreditsContent, Section } from '../types/sections';
+import type { SiteSettings } from '../types/report';
 
 const reader = createReader(process.cwd(), keystaticConfig);
 
-// If URL is "/", upload the sluf "landing", otherwise use that slug URL
-const slugParam = Astro.params.slug;
-const pageSlug = !slugParam || slugParam === '' ? 'landing' : slugParam;
+// "/" → Landing; "/landing" is an alias of the home page.
+const pageSlug = (Astro.params.slug ?? '').replace(/^\/|\/$/g, '');
+if (pageSlug === 'landing') return Astro.redirect('/');
 
-const settings = (await reader.singletons.siteSettings.read()) ?? {
+const settings: SiteSettings = (await reader.singletons.siteSettings.read()) ?? {
   wordmark: 'REPORT',
   people: [],
 };
 
-const page = await reader.collections.pages.read(pageSlug);
+const extraPages = await listExtraPages();
+const navigation = buildNavigation(extraPages);
+
+type ResolvedPage = {
+  title: string;
+  template: PageTemplate;
+  sections?: ReadonlyArray<Section>;
+  credits?: CreditsContent;
+};
+
+async function resolvePage(slug: string): Promise<ResolvedPage | null> {
+  // 1. Fixed report pages
+  const fixed = REPORT_PAGES.find((page) => page.slug === slug);
+  if (fixed) {
+    const base = { title: fixed.title, template: fixed.template };
+    if (fixed.key === 'credits') {
+      const credits = await reader.singletons.credits.read();
+      return credits ? { ...base, credits } : null;
+    }
+    const entry = await reader.singletons[fixed.key].read();
+    return entry ? { ...base, sections: entry.sections } : null;
+  }
+
+  // 2. New Pages (Keystatic list): the URL is the slug of the page name
+  const extra = extraPages.find((page) => page.path === slug);
+  if (extra) {
+    const { discriminant, value } = extra.template;
+    return discriminant === 'credits'
+      ? { title: extra.name, template: discriminant, credits: value }
+      : { title: extra.name, template: discriminant, sections: value.sections };
+  }
+  return null;
+}
+
+const page = await resolvePage(pageSlug);
 
 if (!page) {
   // A dropdown parent (e.g. "/system") is a folder, not a page: send it to
   // its first sub-page (e.g. "/system/app") as listed in the navigation.
-  const parent = NAVIGATION.find(
+  const parent = navigation.find(
     (item) => item.href.replace(/^\/|\/$/g, '') === pageSlug && (item.subItems?.length ?? 0) > 0,
   );
   const firstSubPage = parent?.subItems?.find((sub) => sub.href)?.href;
   return Astro.redirect(firstSubPage ?? '/404');
 }
 
-// "inherit" → follow the visitor's device preference (no forced theme).
-const forcedTheme = page.themeOverride === 'inherit' ? undefined : page.themeOverride;
+// Only the home page opens with the Hero; every other page (New Pages too) starts with its Page title.
+const isLanding = pageSlug === '';
 ---
 
-<BaseLayout settings={settings} theme={forcedTheme}>
-  <SectionRenderer sections={page.sections ?? []} />
+<BaseLayout settings={settings} navigation={navigation} title={pageSlug === '' ? undefined : page.title}>
+  {!isLanding && <PageOpening heading={page.title} />}
+  {page.credits ? (
+    <CreditsRenderer {...page.credits} people={settings.people} />
+  ) : (
+    <SectionRenderer sections={page.sections ?? []} />
+  )}
 </BaseLayout>

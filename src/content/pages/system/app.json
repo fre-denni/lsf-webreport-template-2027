@@ -1,14 +1,5 @@
 {
-  "pageTitle": "System App",
-  "templateReference": "application",
-  "themeOverride": "inherit",
   "sections": [
-    {
-      "discriminant": "pageOpening",
-      "value": {
-        "heading": "App"
-      }
-    },
     {
       "discriminant": "featureSection",
       "value": {

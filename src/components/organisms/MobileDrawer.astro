@@ -3,9 +3,11 @@
  * MobileDrawer — 03 · Organisms · Site chrome · Mobile side menu (WRT-08)
  * Figma: Mobile side menu (23:2167) inside Mobile navigation overlay (23:2189).
  *
- * Right-aligned 288px drawer: "Menu" heading + 48px Menu button (Close),
- * a subtle divider, then 48px Nav link rows; System's sub-pages (App / Device)
- * are indented 16px. Native modal <dialog> gives focus trap + Esc.
+ * Right-aligned 288px drawer: 48px Menu button (Close) on the left (no "Menu"
+ * heading — intentional change from Figma), a subtle divider, then 48px Nav
+ * link rows; System's sub-pages are indented 16px. A shadow and a left
+ * border separate it from the page; the page behind is blurred (::backdrop).
+ * Native modal <dialog> gives focus trap + Esc.
  * Prototype interactions (verified): backdrop click → close overlay,
  * Close button → close overlay.
  */
@@ -29,13 +31,12 @@ const isCurrent = (href?: string) => !!href && normalize(href) === normalize(cur
 
 <dialog
   id={id}
-  aria-labelledby={`${id}-title`}
-  class="fixed inset-y-0 right-0 left-auto m-0 flex h-dvh max-h-dvh w-72 max-w-full flex-col bg-surface-primary p-0 not-open:hidden backdrop:bg-transparent md:hidden"
+  aria-label="Menu"
+  class="fixed inset-y-0 right-0 left-auto m-0 flex h-dvh max-h-dvh w-72 max-w-full flex-col border-l border-border-subtle bg-surface-primary p-0 shadow-2xl not-open:hidden backdrop:bg-transparent backdrop:backdrop-blur-sm md:hidden"
   data-mobile-drawer
 >
-  {/* Drawer heading */}
-  <div class="flex w-full items-center justify-between border-b border-border-subtle px-page-gutter py-inset-s">
-    <p id={`${id}-title`} class="text-card-title font-semibold whitespace-nowrap text-text-primary">Menu</p>
+  {/* Drawer heading · Menu button (Close) on the left */}
+  <div class="flex w-full items-center justify-start border-b border-border-subtle px-page-gutter py-inset-s">
     {/* Atoms / Navigation / Menu button · Close (23:2147) */}
     <MenuButton action="close" />
   </div>

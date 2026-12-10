@@ -2,57 +2,74 @@
 /**
  * BaseLayout — page shell shared by every report page.
  * - Light/Dark semantic tokens are driven by data-theme on <html> (WRT-01 / WRT-02).
- *   By default the theme follows the visitor's device preference
+ *   The theme always follows the visitor's device preference
  *   (prefers-color-scheme), set before first paint and kept in sync.
- *   A page can force "light" or "dark" (Keystatic · Page Theme Override).
  * - Colours come only from the Figma token exports (/tokens → npm run tokens).
- * - Menu and footer are fixed (src/config/site.ts).
+ * - Menu: fixed items (src/config/site.ts) + New Pages placed in the header
+ *   or inside System. Footer is fixed (src/config/site.ts); the footer's
+ *   {currentYear} / {projectName} / {students} come from Project Details.
  * - SiteHeader → <main><slot /></main> → SiteFooter
  */
 import "../styles/global.css";
-import type { SiteSettings } from "../types/report";
-import { FOOTER, NAVIGATION } from "../config/site";
+import type { NavItem, SiteSettings } from "../types/report";
+import { FOOTER_DEFAULTS, NAVIGATION } from "../config/site";
 import SiteHeader from "../components/organisms/SiteHeader.astro";
 import SiteFooter from "../components/organisms/SiteFooter.astro";
 
 interface Props {
   settings: SiteSettings;
-  /** Forced theme; omit to follow the visitor's device preference. */
-  theme?: "light" | "dark";
+  /** Menu: fixed items + New Pages (src/lib/pages.ts). Defaults to the fixed menu. */
+  navigation?: ReadonlyArray<NavItem>;
   title?: string;
   description?: string;
 }
 
-const { settings, theme, title, description } = Astro.props;
+const { settings, navigation = NAVIGATION, title, description } = Astro.props;
 
 const pageTitle = title ? `${title} · ${settings.wordmark}` : settings.wordmark;
+
+// Footer placeholders. A line that needs {students} is hidden while the
+// people list is empty (no dangling "Designed by").
+const students = new Intl.ListFormat("en", { style: "long", type: "conjunction" }).format(
+  settings.people.map((person) => person.name.trim()).filter(Boolean),
+);
+const fillFooterLine = (line: string | undefined) => {
+  if (!line || (line.includes("{students}") && !students)) return "";
+  return line
+    .replaceAll("{currentYear}", String(new Date().getFullYear()))
+    .replaceAll("{projectName}", settings.wordmark)
+    .replaceAll("{students}", students);
+};
+const footer = {
+  line1: fillFooterLine(FOOTER_DEFAULTS.line1),
+  line2: fillFooterLine(FOOTER_DEFAULTS.line2),
+  line3: fillFooterLine(FOOTER_DEFAULTS.line3),
+};
 ---
 
 <!doctype html>
-<html lang="en" data-theme={theme ?? "light"} data-theme-forced={theme ? "" : undefined}>
+<html lang="en" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content={theme ?? "light dark"} />
-    {!theme && (
-      <script is:inline>
-        (() => {
-          const root = document.documentElement;
-          const query = window.matchMedia("(prefers-color-scheme: dark)");
-          const apply = () => (root.dataset.theme = query.matches ? "dark" : "light");
-          apply();
-          query.addEventListener("change", apply);
-        })();
-      </script>
-    )}
+    <meta name="color-scheme" content="light dark" />
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+        const query = window.matchMedia("(prefers-color-scheme: dark)");
+        const apply = () => (root.dataset.theme = query.matches ? "dark" : "light");
+        apply();
+        query.addEventListener("change", apply);
+      })();
+    </script>
     {description && <meta name="description" content={description} />}
     <title>{pageTitle}</title>
   </head>
   <body class="relative bg-surface-canvas text-text-primary">
-    <SiteHeader wordmark={settings.wordmark} navigation={NAVIGATION} />
+    <SiteHeader wordmark={settings.wordmark} navigation={navigation} />
     <main class="flex w-full flex-1 flex-col">
       <slot />
     </main>
-    <SiteFooter footer={FOOTER} />
+    <SiteFooter footer={footer} />
   </body>
 </html>

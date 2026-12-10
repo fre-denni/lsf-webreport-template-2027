@@ -1,18 +1,39 @@
 ---
 /**
  * InstitutionSection — 03 · Organisms · Credits and references ·
- * Institution credits (1:309)
- * Institution logo (163:120 · Fit, logo surface) + centred credit text.
+ * Institution credits (1:309 · Credits template instance 1:423)
+ * Logo frame 163:120 on surface-logo (Atoms / Media / Branding / Logo 1:78)
+ * holding the PoliMi brand logo (1:355) at its own 105×38 size, centred, then
+ * the centred credit text.
+ * The logo SVG is inlined with fill="currentColor" so it follows the
+ * Figma-bound icon-primary token: black in Light, #EBEBEB in Dark (WRT-01/02).
+ * A custom `logo` path (Code Connect) is shown as a fitted image instead.
+ * Not a CMS block: on Credits pages it shows the fixed INSTITUTION credits
+ * (src/config/site.ts).
  */
-import MediaSlot from "../atoms/MediaSlot.astro";
-import type { SectionProps } from "../../types/sections";
+import { INSTITUTION } from "../../config/site";
+import polimiLogoSvg from "../../assets/brand/polimi-logo.svg?raw";
 
-type Props = SectionProps<"institutionSection">;
+interface Props {
+  /** Custom logo path; omit for the PoliMi logo. */
+  logo?: string | null;
+  creditText?: string;
+}
 
-const { logo, creditText } = Astro.props;
+const { logo, creditText = INSTITUTION.creditText } = Astro.props;
+
+// Recolour the single black fill and label the artwork for screen readers.
+const polimiLogo = polimiLogoSvg
+  .replace(/\s*style="display: block;"/, "")
+  .replace('fill="black"', 'fill="currentColor"')
+  .replace("<svg ", `<svg role="img" aria-label="${INSTITUTION.logo.alt}" `);
 ---
 
 <section class="flex w-full flex-col items-center gap-gap-l bg-surface-primary px-page-gutter pt-section-96 text-center">
-  <MediaSlot image={logo} alt="Institution logo" preset="institution-logo" class="max-w-logo bg-surface-logo" />
+  {logo ? (
+    <img src={logo} alt="Institution logo" loading="lazy" decoding="async" class="aspect-institution-logo h-auto w-full max-w-logo bg-surface-logo object-scale-down" />
+  ) : (
+    <div class="flex aspect-institution-logo w-full max-w-logo items-center justify-center bg-surface-logo text-icon-primary" set:html={polimiLogo} />
+  )}
   {creditText && <p class="w-full max-w-copy text-body whitespace-pre-line text-text-secondary">{creditText}</p>}
 </section>

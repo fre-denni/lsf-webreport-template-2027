@@ -1,14 +1,5 @@
 {
-  "pageTitle": "Process",
-  "templateReference": "overview",
-  "themeOverride": "inherit",
   "sections": [
-    {
-      "discriminant": "pageOpening",
-      "value": {
-        "heading": "Process"
-      }
-    },
     {
       "discriminant": "scenariosSection",
       "value": {

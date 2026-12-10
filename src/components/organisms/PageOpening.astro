@@ -4,10 +4,12 @@
  * Figma: 1:135 (UI Kit) · template instances 1:388 (desktop) / 21:1591 (360 px)
  * Centred page title for internal pages. The top inset (28 → 144) clears the
  * desktop header that overlays the first section (WRT-07).
+ * Not a CMS block: always first on every page except Landing, using the
+ * page name (src/pages/[...slug].astro).
  */
-import type { SectionProps } from "../../types/sections";
-
-type Props = SectionProps<"pageOpening">;
+interface Props {
+  heading: string;
+}
 
 const { heading } = Astro.props;
 ---

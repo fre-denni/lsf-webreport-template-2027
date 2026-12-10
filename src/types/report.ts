@@ -33,12 +33,14 @@ export interface FooterLines {
   line1: string;
   line2: string;
   line3: string;
-  line4: string;
+  /** Not used by the site footer (3 lines); kept for the Figma 4-line component. */
+  line4?: string;
 }
 
 export interface ProjectPerson {
   name: string;
   email: string;
+  portrait?: string | null;
 }
 
 /** Keystatic "Global variables" singleton (src/content/settings/site.json). */

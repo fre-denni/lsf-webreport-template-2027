@@ -1,14 +1,5 @@
 {
-  "pageTitle": "System Device",
-  "templateReference": "device",
-  "themeOverride": "inherit",
   "sections": [
-    {
-      "discriminant": "pageOpening",
-      "value": {
-        "heading": "Device"
-      }
-    },
     {
       "discriminant": "textCardsSection",
       "value": {
