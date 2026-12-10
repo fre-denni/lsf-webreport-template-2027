@@ -1,5 +1,5 @@
 {
-  "name": "receptive-ring",
+  "name": "lsf-webreport-template-2027",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^4.4.2",
     "@astrojs/vercel": "^8.0.4",
     "@keystatic/astro": "^6.0.0",
     "@keystatic/core": "^0.6.10",

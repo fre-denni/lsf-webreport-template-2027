@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run tokens)",
+      "Bash(npx astro check)",
+      "Bash(npx astro sync)",
+      "Bash(npx figma connect *)",
+      "mcp__figma__*"
+    ]
+  }
+}
