@@ -7,7 +7,36 @@ dark mode.
 
 ---
 
-## 1. Quick start
+## 1. Overview and architecture
+
+Three pieces work together:
+
+```
+Figma UI Kit + templates  ──tokens/*.json──▶  Astro + Tailwind v4  ◀──content──  Keystatic CMS
+ (design, WRT-00 → 08)        (variables)      (the website code)               (your text & images)
+```
+
+- **Figma** is the source of truth. The **UI Kit** page holds the components
+  (01 · Atoms → 02 · Molecules → 03 · Organisms) and the rules **WRT-00 →
+  WRT-08**: colour and type tokens (WRT-01 → 04), responsive layout (WRT-05),
+  media frames (WRT-06), page openings (WRT-07) and navigation (WRT-08). The
+  **Template** page shows the six report pages in Light and Dark, on desktop
+  (1512 px) and mobile (360 px).
+- **Astro + Tailwind v4** turn that design into the website. Figma variables
+  are exported to `tokens/` and compiled into CSS variables
+  (`npm run tokens`). Components only use **semantic** names such as
+  `bg-surface-primary` or `text-text-secondary`, never raw colours. That is
+  how one set of components works in both Light and Dark.
+- **Keystatic** is the editor you use to fill in the report. Each section you
+  add in Keystatic is one Figma organism, and **Code Connect** links every
+  Figma component to its code, so Dev Mode shows the matching snippet.
+
+You only need Keystatic to write your report. The rest is there so the site
+always matches the design.
+
+---
+
+## 2. Quick start
 
 You need **Node.js 22** or newer ([nodejs.org](https://nodejs.org)).
 
@@ -30,12 +59,12 @@ To stop the site, press `Ctrl + C` in the terminal.
 
 ---
 
-## 2. Writing your report in Keystatic
+## 3. Editing content and media
 
 Open **<http://localhost:4321/keystatic>**. The dashboard has two groups:
 
-- **Global variables → Project Details**: the project name and the people
-  responsible for the project (see section 3).
+- **Global variables → Project Details**: the project name, the people
+  responsible for the project and your Figma file link (see below).
 - **Pages**: the six report pages, in menu order, then **New Pages**.
 
 ### The six pages
@@ -59,17 +88,39 @@ to the first sub-page (App).
   References → **Institution credits**. You edit Conclusions and References.
   The **Team** shows one profile (portrait, name, email) for each person in
   **Project Details → People Responsible for the Project**, so add each
-  student's portrait there. The Teaching team and the Institution credits (Politecnico di
-  Milano logo, "Final Synthesis Lab · Interaction Design Bachelor ·
-  Politecnico di Milano") are the same for every report and appear by
-  themselves.
+  student's portrait there. The Teaching team and the Institution credits
+  (Politecnico di Milano logo, "Final Synthesis Lab · Interaction Design
+  Bachelor · Politecnico di Milano") are the same for every report and appear
+  by themselves.
 
-### Figma links
+### Project Details
 
-Every page and every section in Keystatic starts with **Figma** links
-(Dev Mode). They open the matching template or component in the Figma file,
-so you can compare your content with the design. Cards and panels inside a
-section link to their own Figma component too.
+Open **Keystatic → Global variables → Project Details**.
+
+| Setting | What it does |
+|---|---|
+| **Your Figma File URL** (optional) | The link of your own copy of the Figma template. All "Figma ↗" links in Keystatic then open your file (see below). |
+| **Project Name** | The name in the top-left corner of every page, and in the footer |
+| **People Responsible for the Project** | Each student, with their personal email (must be a valid address) and portrait photo. Each person becomes one profile in the Team on Credits and is listed in the footer ("Designed by …"). |
+
+### Figma links (and your own Figma copy)
+
+Every page and every section in Keystatic starts with **Figma ↗** links
+(Dev Mode). They open the matching template or component, so you can compare
+your content with the design. Cards and panels inside a section link to their
+own Figma component too.
+
+By default the links open the course template. To open **your own copy**
+instead:
+
+1. In Figma, open the template and choose **Duplicate** (or "Open in Figma"
+   from the Community page). Your copy keeps the same component IDs.
+2. Copy your file's link from the browser (it looks like
+   `https://www.figma.com/design/AbC123…/My-report`).
+3. Paste it into **Project Details → Your Figma File URL**, click **Save**,
+   then reload Keystatic.
+
+Leave the field empty to go back to the template file.
 
 ### New pages
 
@@ -149,34 +200,28 @@ Tips:
 
 ---
 
-## 3. Project details, colours and theme
+## 4. Theme and colours
 
-Open **Keystatic → Global variables → Project Details**.
-
-| Setting | What it does |
-|---|---|
-| **Project Name** | The name in the top-left corner of every page |
-| **People Responsible for the Project** | Each person responsible for the project, with their personal email (must be a valid address) and portrait photo. Each person becomes one profile in the Team on Credits. |
-
-
-Some things are **fixed by the template** and are not edited in Keystatic:
-
-- **Menu, page names, credits and footer.** The menu (Process · System → App
-  / Device · Project Outputs · Credits), the six pages, the Teaching team, the
-  Institution credits and the footer are the same for every report. They live
-  in `src/config/site.ts`. The footer fills itself in: "Copyright © (this
-  year) (Project Name). All rights reserved", "Politecnico di Milano",
-  "Designed by (the people above)".
-- **Colours.** All colours come from the design tokens exported from Figma.
-  To change them, export the variables from Figma as JSON, replace the files
-  in the `tokens/` folder, and run `npm run tokens`.
 - **Light / Dark.** The report follows each visitor's device setting: people
-  whose phone or computer is in dark mode see the dark theme. Pages can't
-  override it.
+  whose phone or computer is in dark mode see the dark theme, and it switches
+  live if they change it. Pages can't override it.
+- **Colours come from Figma, not from Keystatic.** There is no colour picker:
+  every colour is a Figma variable. To change the palette (for example the
+  accent colour):
+  1. Edit the variables in your Figma copy (Light and Dark modes).
+  2. Export them as JSON and replace the files in the `tokens/` folder.
+  3. Run `npm run tokens`. The site picks up the new colours everywhere, in
+     both themes, without editing any CSS.
+- **Fixed by the template.** The menu (Process · System → App / Device ·
+  Project Outputs · Credits, plus your New Pages), the six pages, the Teaching
+  team, the Institution credits and the footer are the same for every report
+  (`src/config/site.ts`). The footer fills itself in: "Copyright © (this
+  year) (Project Name). All rights reserved", "Politecnico di Milano",
+  "Designed by (the people in Project Details)".
 
 ---
 
-## 4. Putting the report online (Vercel or Netlify)
+## 5. Deploying online (Vercel or Netlify + GitHub mode)
 
 While you work on your computer, Keystatic saves into local files
 (`storage: { kind: "local" }`). Online, there is no local disk to save to, so
@@ -253,14 +298,14 @@ change to GitHub and the site rebuilds automatically within a minute or two.
 
 ---
 
-## 5. Importing the site into Framer
+## 6. Exporting to Framer
 
 The pages are built so that the **HTML to Framer** Chrome extension can turn
 them into editable Framer layers: real stacks and grids, with no hidden
 animations.
 
 1. Install **HTML to Framer** from the Chrome Web Store.
-2. Open the page you want in Chrome: your live site (section 4) or
+2. Open the page you want in Chrome: your live site (section 5) or
    <http://localhost:4321> while `npm run dev` is running.
 3. Set the browser window to the layout you want: **desktop (about 1512 px
    wide)**, or **mobile (360 px)** using Chrome DevTools' device toolbar.
@@ -294,7 +339,10 @@ Good to know:
 | Token → Tailwind mapping (semantic utilities only) | `src/styles/global.css` |
 | CMS schema (sections and fields) | `keystatic.config.ts` |
 | Section → component mapping | `src/components/SectionRenderer.astro` |
-| Figma Code Connect templates | `src/components/**/*.figma.ts` · check with `npx figma connect parse` · publish with `npx figma connect publish` (needs `FIGMA_ACCESS_TOKEN`, and the Figma components must be published to a team library) |
+| Fixed pages, menu, Teaching team, Institution credits, footer | `src/config/site.ts` |
+| Page routing · New Pages (URL, menu placement) | `src/pages/[...slug].astro` · `src/lib/pages.ts` |
+| Keystatic "Figma ↗" links (`figmaDevLink()`, uses Project Details → Your Figma File URL) | `src/keystatic/figma-link.ts` |
+| Figma Code Connect templates | `src/components/**/*.figma.ts` · check with `npx figma connect parse` · publish with `npx figma connect publish` (needs `FIGMA_ACCESS_TOKEN`, and the Figma components must be published to a team library). Their `// url=` lines point to the course template file, not to a student copy. |
 
 Architecture, design-token rules (WRT-01 → WRT-08) and the Figma workflow are
 documented in [`AGENTS.md`](AGENTS.md).
