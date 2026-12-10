@@ -1,49 +1,27 @@
 // keystatic.config.ts
 import { collection, config, fields, singleton } from "@keystatic/core";
+import type { MediaPreset } from "./src/types/report";
 
 // =========================================================
-// REUSABLE MEDIA SLOT PRESET (WRT-06 · Exact UI Kit Ratios)
+// REUSABLE MEDIA SLOT PRESETS (WRT-06 · Figma UI Kit media atoms)
+// Values must match MediaPreset in src/types/report.ts.
 // =========================================================
-const mediaPresetField = fields.select({
-  label: "Media Frame Preset",
-  description:
-    "Choose the frame shape and fit behavior matching the Figma UI Kit. Photos crop to fill; diagrams, UI screens, and posters fit completely inside.",
-  options: [
-    {
-      label: "Hero Circle — 1:1 (620×620 · Circular Photo)",
-      value: "hero-circle",
-    },
-    { label: "Feature Photo — 14:11 (560×440 · Fill/Crop)", value: "feature" },
-    { label: "Scenario Photo — 369:208 (Fill/Crop)", value: "scenario" },
-    { label: "Square Media — 1:1 (384×384 · Fill/Crop)", value: "square" },
-    { label: "Team Portrait — 1:1 (160×160 · Fill/Crop)", value: "portrait" },
-    { label: "Poster / Sheet — 420:593 (Fit Entirely)", value: "poster" },
-    {
-      label: "Wide Diagram / Architecture — 1000:563 (Fit Entirely)",
-      value: "wide-diagram",
-    },
-    {
-      label: "Tall Screen / Flow — 6:13 (480×1040 · Fit Entirely)",
-      value: "tall-screen",
-    },
-    { label: "Phone Screen — 65:141 (260×564 · Fit Entirely)", value: "phone" },
-    {
-      label: "Presentation Slide — 3:2 (1080×720 · Fit Entirely)",
-      value: "presentation",
-    },
-    {
-      label: "Demo / Video Frame — 352:199 (704×398 · Fit Entirely)",
-      value: "video-embed",
-    },
-    {
-      label: "Institution Logo — 163:120 (Fit Entirely)",
-      value: "institution-logo",
-    },
-  ],
-  defaultValue: "feature",
-});
+const MEDIA_PRESET_OPTIONS = [
+  { label: "Circle — 1:1 (620×620 · Fill/Crop · standalone, not the Hero)", value: "hero-circle" },
+  { label: "Feature Photo — 14:11 (560×440 · Fill/Crop)", value: "feature" },
+  { label: "Scenario Photo — 369:208 (Fill/Crop)", value: "scenario" },
+  { label: "Square Media — 1:1 (384×384 · Fill/Crop)", value: "square" },
+  { label: "Team Portrait — 1:1 circle (160×160 · Fill/Crop)", value: "portrait" },
+  { label: "Poster / Sheet — 420:593 (Fit Entirely)", value: "poster" },
+  { label: "Wide Diagram / Architecture — 1000:563 (Fit Entirely)", value: "wide-diagram" },
+  { label: "Tall Diagram / Flow — 6:13 (480×1040 · Fit Entirely)", value: "tall-screen" },
+  { label: "Phone Screen — 65:141 (260×564 · Fit Entirely)", value: "phone" },
+  { label: "Video or Embed — 3:2 (1080×720 · Fit Entirely)", value: "embed" },
+  { label: "Presentation — 352:199 (704×398 · Fit Entirely)", value: "presentation" },
+  { label: "Institution Logo — 163:120 (Fit Entirely)", value: "institution-logo" },
+] as const satisfies ReadonlyArray<{ label: string; value: MediaPreset }>;
 
-const mediaSlotObject = (defaultPreset: string = "feature") =>
+const mediaSlotObject = (defaultPreset: MediaPreset = "feature") =>
   fields.object({
     image: fields.image({
       label: "Image File",
@@ -59,48 +37,8 @@ const mediaSlotObject = (defaultPreset: string = "feature") =>
       label: "Media Frame Preset",
       description:
         "Automatically sets the exact aspect ratio and Fit vs. Crop behavior.",
-      options: [
-        {
-          label: "Hero Circle — 1:1 (620×620 · Circular Photo)",
-          value: "hero-circle",
-        },
-        {
-          label: "Feature Photo — 14:11 (560×440 · Fill/Crop)",
-          value: "feature",
-        },
-        { label: "Scenario Photo — 369:208 (Fill/Crop)", value: "scenario" },
-        { label: "Square Media — 1:1 (384×384 · Fill/Crop)", value: "square" },
-        {
-          label: "Team Portrait — 1:1 (160×160 · Fill/Crop)",
-          value: "portrait",
-        },
-        { label: "Poster / Sheet — 420:593 (Fit Entirely)", value: "poster" },
-        {
-          label: "Wide Diagram / Architecture — 1000:563 (Fit Entirely)",
-          value: "wide-diagram",
-        },
-        {
-          label: "Tall Screen / Flow — 6:13 (480×1040 · Fit Entirely)",
-          value: "tall-screen",
-        },
-        {
-          label: "Phone Screen — 65:141 (260×564 · Fit Entirely)",
-          value: "phone",
-        },
-        {
-          label: "Presentation Slide — 3:2 (1080×720 · Fit Entirely)",
-          value: "presentation",
-        },
-        {
-          label: "Demo / Video Frame — 352:199 (704×398 · Fit Entirely)",
-          value: "video-embed",
-        },
-        {
-          label: "Institution Logo — 163:120 (Fit Entirely)",
-          value: "institution-logo",
-        },
-      ],
-      defaultValue: defaultPreset as any,
+      options: MEDIA_PRESET_OPTIONS,
+      defaultValue: defaultPreset,
     }),
     caption: fields.text({
       label: "Caption (Optional)",
@@ -248,11 +186,15 @@ export default config({
         // =========================================================
         sections: fields.blocks(
           {
-            // 1. HERO SECTION (Landing)
+            // 1. HERO SECTION (Landing · Figma Hero 1:137 / 21:2251)
             hero: {
-              label: "Hero Section (Landing Page)",
+              label: "Hero Section (Landing · Full-bleed Background)",
               schema: fields.object({
-                headline: fields.text({ label: "Headline (Display Title)" }),
+                headline: fields.text({
+                  label: "Headline (Display Title)",
+                  description: "Line breaks are kept (e.g. two short lines).",
+                  multiline: true,
+                }),
                 body: fields.text({
                   label: "Body (Introductory Summary)",
                   multiline: true,
@@ -269,7 +211,37 @@ export default config({
                   label: "Button Link",
                   defaultValue: "/process",
                 }),
-                media: mediaSlotObject("hero-circle"),
+                background: fields.object(
+                  {
+                    image: fields.image({
+                      label: "Background Image (full-bleed · Fill/Crop)",
+                      description:
+                        "Covers the whole Hero behind the text; no fixed ratio. A readability scrim is applied automatically.",
+                      directory: "public/images/hero",
+                      publicPath: "/images/hero/",
+                    }),
+                    alt: fields.text({
+                      label: "Image Description (Alt Text)",
+                      description:
+                        "Leave empty only if the image is purely decorative.",
+                    }),
+                    focalPoint: fields.select({
+                      label: "Focal Point",
+                      description:
+                        "Keep the subject clear of the text. Auto = top on mobile (text below), right on desktop (text left).",
+                      options: [
+                        { label: "Auto (recommended)", value: "auto" },
+                        { label: "Center", value: "center" },
+                        { label: "Top", value: "top" },
+                        { label: "Bottom", value: "bottom" },
+                        { label: "Left", value: "left" },
+                        { label: "Right", value: "right" },
+                      ],
+                      defaultValue: "auto",
+                    }),
+                  },
+                  { label: "Hero Background" },
+                ),
               }),
             },
 

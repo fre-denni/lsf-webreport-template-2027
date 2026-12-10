@@ -9,8 +9,8 @@ export type MediaPreset =
   | "wide-diagram"
   | "tall-screen"
   | "phone"
+  | "embed"
   | "presentation"
-  | "video-embed"
   | "institution-logo";
 
 export interface MediaSlotData {
@@ -23,9 +23,9 @@ export interface MediaSlotData {
 export interface NavItem {
   label: string;
   href: string;
-  subItems?: Array<{
-    label: string;
-    href: string;
+  subItems?: ReadonlyArray<{
+    readonly label: string;
+    readonly href: string;
   }>;
 }
 
@@ -33,7 +33,7 @@ export interface SiteSettings {
   wordmark: string;
   themeMode: "light" | "dark";
   accentColorOverride?: string;
-  navigation: NavItem[];
+  navigation: ReadonlyArray<NavItem>;
   footer: {
     line1: string;
     line2: string;
