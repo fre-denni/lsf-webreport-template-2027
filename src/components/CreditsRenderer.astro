@@ -1,0 +1,34 @@
+---
+/**
+ * CreditsRenderer — Credits template (Figma 1:417), fixed order:
+ * Conclusions → Team → Teaching team (fixed) → References → Institution
+ * credits (fixed). The fixed sections come from src/config/site.ts.
+ * Team: one profile per person in Project Details (people), so the number of
+ * portraits always matches the students entered in the CMS.
+ */
+import type { CreditsContent } from "../types/sections";
+import type { ProjectPerson } from "../types/report";
+import ConclusionsSection from "./organisms/ConclusionsSection.astro";
+import TeamSection from "./organisms/TeamSection.astro";
+import AcknowledgementsSection from "./organisms/AcknowledgementsSection.astro";
+import ReferencesSection from "./organisms/ReferencesSection.astro";
+import InstitutionSection from "./organisms/InstitutionSection.astro";
+
+type Props = CreditsContent & {
+  people: ReadonlyArray<ProjectPerson>;
+};
+
+const { conclusions, team, references, people } = Astro.props;
+
+const members = people.map((person) => ({
+  name: person.name,
+  supportingText: person.email,
+  portrait: person.portrait ?? null,
+}));
+---
+
+<ConclusionsSection {...conclusions} />
+<TeamSection heading={team.heading} members={members} />
+<AcknowledgementsSection />
+<ReferencesSection {...references} />
+<InstitutionSection />
