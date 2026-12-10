@@ -36,22 +36,61 @@ Open **<http://localhost:4321/keystatic>**. The dashboard has two groups:
 
 - **Global variables → Project Details**: the project name and the people
   responsible for the project (see section 3).
-- **Pages → Report Pages**: one entry per page of your report.
+- **Pages**: the six report pages, in menu order, then **New Pages**.
 
 ### The six pages
 
-| Page | Address | Keystatic slug | What goes there |
-|---|---|---|---|
-| Landing | `/` | `landing` | Hero, key features, summary cards, a call to action |
-| Process | `/process` | `process` | Scenarios, architecture diagram, technology, demo video |
-| System · App | `/system/app` | `system/app` | Brand introduction, app screens, user testing |
-| System · Device | `/system/device` | `system/device` | Ergonomics, visual details, user feedback |
-| Project Outputs | `/project-outputs` | `project-outputs` | Posters, presentation, prototype video |
-| Credits | `/credits` | `credits` | Conclusions, team, acknowledgements, references, institution |
+| Page | Address | What goes there |
+|---|---|---|
+| Landing | `/` | Hero, key features, summary cards, a call to action |
+| Process | `/process` | Scenarios, architecture diagram, technology, demo video |
+| System · App | `/system/app` | Brand introduction, app screens, user testing |
+| System · Device | `/system/device` | Ergonomics, visual details, user feedback |
+| Project Outputs | `/project-outputs` | Posters, presentation, prototype video |
+| Credits | `/credits` | Conclusions, team, references (+ fixed teaching team and institution) |
 
-**The slug decides the web address.** A slash creates a sub-page, so
-`system/app` is shown at `/system/app`, under **System** in the menu. Opening
-`/system` on its own takes visitors to the first sub-page (App).
+These pages are **fixed**: their name, address and template can't be changed,
+and you only edit their content. Opening `/system` on its own takes visitors
+to the first sub-page (App).
+
+- **Page title.** Every page except Landing starts with its name as the title
+  ("Process", "App", …). It is added automatically and always comes first.
+- **Credits.** The order is fixed: Conclusions → Team → **Teaching team** →
+  References → **Institution credits**. You edit Conclusions and References.
+  The **Team** shows one profile (portrait, name, email) for each person in
+  **Project Details → People Responsible for the Project**, so add each
+  student's portrait there. The Teaching team and the Institution credits (Politecnico di
+  Milano logo, "Final Synthesis Lab · Interaction Design Bachelor ·
+  Politecnico di Milano") are the same for every report and appear by
+  themselves.
+
+### Figma links
+
+Every page and every section in Keystatic starts with **Figma** links
+(Dev Mode). They open the matching template or component in the Figma file,
+so you can compare your content with the design. Cards and panels inside a
+section link to their own Figma component too.
+
+### New pages
+
+Need an extra page? Open **Pages → New Pages**. It is one list:
+
+- **Add** a page with **Add**, then fill in:
+  1. **Page Name**: shown as the page title and as the menu link. The
+     address is created from it automatically: "Field Research" →
+     `/field-research`. The names of the six report pages are reserved, and
+     each name must be unique.
+  2. **Where in the Menu**: **Header menu** (a top-level link before
+     Credits, at `/field-research`) or **Inside System** (an item in the
+     System dropdown after App and Device, at `/system/field-research`).
+  3. **Based on Template** (choose once, when you create the page).
+     Credits adds the fixed Teaching team and Institution credits.
+- **Reorder** pages by dragging them: the menu follows the list order.
+- **Delete** a page from its item menu in the list.
+- Click **Save** after any change.
+
+New pages always start with their Page title: the full-width Hero
+background is only available on Landing.
 
 ### Sections
 
@@ -117,20 +156,23 @@ Open **Keystatic → Global variables → Project Details**.
 | Setting | What it does |
 |---|---|
 | **Project Name** | The name in the top-left corner of every page |
-| **People Responsible for the Project** | Each person responsible for the project, with their personal email. The email must be a valid address. |
+| **People Responsible for the Project** | Each person responsible for the project, with their personal email (must be a valid address) and portrait photo. Each person becomes one profile in the Team on Credits. |
+
 
 Some things are **fixed by the template** and are not edited in Keystatic:
 
-- **Menu and footer.** The menu (Process · System → App / Device · Project
-  Outputs · Credits) and the four footer lines are the same for every report.
-  They live in `src/config/site.ts`.
+- **Menu, page names, credits and footer.** The menu (Process · System → App
+  / Device · Project Outputs · Credits), the six pages, the Teaching team, the
+  Institution credits and the footer are the same for every report. They live
+  in `src/config/site.ts`. The footer fills itself in: "Copyright © (this
+  year) (Project Name). All rights reserved", "Politecnico di Milano",
+  "Designed by (the people above)".
 - **Colours.** All colours come from the design tokens exported from Figma.
   To change them, export the variables from Figma as JSON, replace the files
   in the `tokens/` folder, and run `npm run tokens`.
 - **Light / Dark.** The report follows each visitor's device setting: people
-  whose phone or computer is in dark mode see the dark theme. To force one
-  theme on a single page, use that page's **Page Theme Override**
-  ("Force Light Mode" or "Force Dark Mode").
+  whose phone or computer is in dark mode see the dark theme. Pages can't
+  override it.
 
 ---
 
@@ -233,9 +275,10 @@ Good to know:
   breakpoints in Framer.
 - Pick the **theme first**: Framer receives the colours as they appear in the
   browser, which follows your computer's Light / Dark setting. Switch your
-  system setting, or force a theme with the page's Page Theme Override.
-- Interactive parts, such as the **System dropdown** and the **mobile menu
-  drawer**, are captured closed. Rebuild their interactions in Framer if you
+  system setting before importing.
+- The header is captured in its resting state (transparent with a blur).
+  Interactive parts, such as the **System dropdown**, the header fill on
+  hover and the **mobile menu drawer**, are captured closed. Rebuild their interactions in Framer if you
   need them.
 - Replace every image placeholder in Keystatic **before** importing.
 
