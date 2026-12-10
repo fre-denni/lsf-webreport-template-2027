@@ -4,6 +4,7 @@ import { createReader } from '@keystatic/core/reader';
 import keystaticConfig from '../../keystatic.config';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionRenderer from '../components/SectionRenderer.astro';
+import { NAVIGATION } from '../config/site';
 
 const reader = createReader(process.cwd(), keystaticConfig);
 
@@ -13,9 +14,7 @@ const pageSlug = !slugParam || slugParam === '' ? 'landing' : slugParam;
 
 const settings = (await reader.singletons.siteSettings.read()) ?? {
   wordmark: 'REPORT',
-  themeMode: 'light' as const,
-  navigation: [],
-  footer: { line1: '', line2: '', line3: '', line4: '' },
+  people: [],
 };
 
 const page = await reader.collections.pages.read(pageSlug);
@@ -23,17 +22,17 @@ const page = await reader.collections.pages.read(pageSlug);
 if (!page) {
   // A dropdown parent (e.g. "/system") is a folder, not a page: send it to
   // its first sub-page (e.g. "/system/app") as listed in the navigation.
-  const parent = settings.navigation.find(
-    (item) => item.href.replace(/^\/|\/$/g, '') === pageSlug && item.subItems.length > 0,
+  const parent = NAVIGATION.find(
+    (item) => item.href.replace(/^\/|\/$/g, '') === pageSlug && (item.subItems?.length ?? 0) > 0,
   );
-  const firstSubPage = parent?.subItems.find((sub) => sub.href)?.href;
+  const firstSubPage = parent?.subItems?.find((sub) => sub.href)?.href;
   return Astro.redirect(firstSubPage ?? '/404');
 }
 
-const activeTheme =
-  page.themeOverride === 'inherit' ? settings.themeMode : page.themeOverride;
+// "inherit" → follow the visitor's device preference (no forced theme).
+const forcedTheme = page.themeOverride === 'inherit' ? undefined : page.themeOverride;
 ---
 
-<BaseLayout settings={settings} theme={activeTheme}>
+<BaseLayout settings={settings} theme={forcedTheme}>
   <SectionRenderer sections={page.sections ?? []} />
 </BaseLayout>

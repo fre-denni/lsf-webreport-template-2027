@@ -51,14 +51,22 @@ export default config({
   },
   ui: {
     brand: { name: "Web Report Template" },
+    // Sidebar / dashboard groups
+    navigation: {
+      "Global variables": ["siteSettings"],
+      Pages: ["pages"],
+    },
   },
 
   // =========================================================
-  // 1. GLOBAL SITE SETTINGS (Header, Footer, Theme Tokens)
+  // 1. GLOBAL VARIABLES (project name & people)
+  // Menu, footer and colours are fixed: menu/footer in src/config/site.ts,
+  // colours from the Figma token exports in /tokens (npm run tokens).
+  // Light/Dark follows the visitor's device preference.
   // =========================================================
   singletons: {
     siteSettings: singleton({
-      label: "Site Settings (Header, Footer & Theme)",
+      label: "Project Details",
       path: "src/content/settings/site",
       format: { data: "json" },
       schema: {
@@ -68,72 +76,28 @@ export default config({
             "Displayed as text in the top-left of the Desktop and Mobile headers.",
           defaultValue: "WRT26",
         }),
-        themeMode: fields.select({
-          label: "Default Color Theme",
-          description:
-            "Applies Light or Dark semantic color tokens across the entire report.",
-          options: [
-            { label: "Light Mode (Default)", value: "light" },
-            { label: "Dark Mode", value: "dark" },
-          ],
-          defaultValue: "light",
-        }),
-        accentColorOverride: fields.text({
-          label: "Custom Accent Color",
-          description:
-            "Leave blank to use the default Figma Indigo token (#4F46E5). Example: #E11D48",
-          defaultValue: "",
-        }),
-        navigation: fields.array(
+        people: fields.array(
           fields.object({
-            label: fields.text({
-              label:
-                "Menu Label (e.g., Process, System, Project Outputs, Credits)",
+            name: fields.text({
+              label: "Full Name",
+              validation: { isRequired: true },
             }),
-            href: fields.text({
-              label: "Page Path (e.g., /process, /credits — for a dropdown parent use the folder, e.g. /system)",
-            }),
-            subItems: fields.array(
-              fields.object({
-                label: fields.text({
-                  label: "Sub-page Label (e.g., App, Device)",
-                }),
-                href: fields.text({
-                  label: "Sub-page Path (e.g., /system/app, /system/device)",
-                }),
-              }),
-              {
-                label: "Nested Sub-pages",
-                itemLabel: (props) => props.fields.label.value || "Sub-item",
+            email: fields.text({
+              label: "Personal Email",
+              description: "e.g. name.surname@mail.polimi.it",
+              validation: {
+                isRequired: true,
+                pattern: {
+                  regex: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
+                  message: "Enter a valid email address, e.g. name.surname@mail.polimi.it",
+                },
               },
-            ),
+            }),
           }),
           {
-            label: "Navigation Links",
-            itemLabel: (props) => props.fields.label.value || "Nav Link",
-          },
-        ),
-        footer: fields.object(
-          {
-            line1: fields.text({
-              label: "Footer Credits 1",
-              defaultValue: "Project Name — Final Design Studio",
-            }),
-            line2: fields.text({
-              label: "Footer Credits 2",
-              defaultValue: "School of Design · Politecnico di Milano",
-            }),
-            line3: fields.text({
-              label: "Footer Credits 3",
-              defaultValue: "Academic Year 2026 / 2027",
-            }),
-            line4: fields.text({
-              label: "Footer Credits 4",
-              defaultValue: "All rights reserved · Student Project Report",
-            }),
-          },
-          {
-            label: "Site Footer (4-Line Vertical Stack)",
+            label: "People Responsible for the Project",
+            description: "Each person responsible for the project, with their personal email.",
+            itemLabel: (props) => props.fields.name.value || "Person",
           },
         ),
       },
@@ -174,7 +138,7 @@ export default config({
         themeOverride: fields.select({
           label: "Page Theme Override",
           options: [
-            { label: "Inherit Global Site Theme", value: "inherit" },
+            { label: "Follow the visitor's device (Light / Dark)", value: "inherit" },
             { label: "Force Light Mode", value: "light" },
             { label: "Force Dark Mode", value: "dark" },
           ],

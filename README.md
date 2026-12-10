@@ -32,10 +32,11 @@ To stop the site, press `Ctrl + C` in the terminal.
 
 ## 2. Writing your report in Keystatic
 
-Open **<http://localhost:4321/keystatic>**. You will see two areas:
+Open **<http://localhost:4321/keystatic>**. The dashboard has two groups:
 
-- **Site Settings**: the project name, menu, footer, colour and theme (see section 3).
-- **Report Pages**: one entry per page of your report.
+- **Global variables → Project Details**: the project name and the people
+  responsible for the project (see section 3).
+- **Pages → Report Pages**: one entry per page of your report.
 
 ### The six pages
 
@@ -109,24 +110,27 @@ Tips:
 
 ---
 
-## 3. Colour and Light / Dark theme (no code needed)
+## 3. Project details, colours and theme
 
-Open **Keystatic → Site Settings**.
+Open **Keystatic → Global variables → Project Details**.
 
 | Setting | What it does |
 |---|---|
 | **Project Name** | The name in the top-left corner of every page |
-| **Default Color Theme** | **Light** or **Dark** for the whole report |
-| **Custom Accent Color** | Your project's brand colour as a hex code, e.g. `#E11D48`. It changes the call-to-action panels, the project name and the tags. Leave it empty to keep the default indigo. |
-| **Navigation Links** | The menu. Each link can have **sub-pages** (like System → App / Device), which then open as a dropdown. |
-| **Site Footer** | The four lines at the bottom of every page |
+| **People Responsible for the Project** | Each person responsible for the project, with their personal email. The email must be a valid address. |
 
-Every page also has a **Page Theme Override** ("Inherit", "Force Light" or
-"Force Dark"), so you can, for example, show only the Process page in dark mode.
+Some things are **fixed by the template** and are not edited in Keystatic:
 
-> Check that your accent colour has enough contrast with white text: dark or
-> saturated colours work best. You can test it at
-> [webaim.org/resources/contrastchecker](https://webaim.org/resources/contrastchecker/).
+- **Menu and footer.** The menu (Process · System → App / Device · Project
+  Outputs · Credits) and the four footer lines are the same for every report.
+  They live in `src/config/site.ts`.
+- **Colours.** All colours come from the design tokens exported from Figma.
+  To change them, export the variables from Figma as JSON, replace the files
+  in the `tokens/` folder, and run `npm run tokens`.
+- **Light / Dark.** The report follows each visitor's device setting: people
+  whose phone or computer is in dark mode see the dark theme. To force one
+  theme on a single page, use that page's **Page Theme Override**
+  ("Force Light Mode" or "Force Dark Mode").
 
 ---
 
@@ -227,8 +231,9 @@ Good to know:
 
 - Import each page **once per layout** (desktop and mobile), then link them as
   breakpoints in Framer.
-- Pick the **theme first** (Site Settings or Page Theme Override): Framer
-  receives the colours as they appear in the browser.
+- Pick the **theme first**: Framer receives the colours as they appear in the
+  browser, which follows your computer's Light / Dark setting. Switch your
+  system setting, or force a theme with the page's Page Theme Override.
 - Interactive parts, such as the **System dropdown** and the **mobile menu
   drawer**, are captured closed. Rebuild their interactions in Framer if you
   need them.

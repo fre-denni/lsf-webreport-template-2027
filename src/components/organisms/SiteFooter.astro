@@ -6,11 +6,11 @@
  * 12px gap, 80px block padding (40px on mobile via section token).
  * Empty lines are skipped; line breaks inside a line are preserved.
  */
-import type { SiteSettings } from "../../types/report";
+import type { FooterLines } from "../../types/report";
 import { cn } from "../../lib/utils";
 
 interface Props {
-  footer: SiteSettings["footer"];
+  footer: FooterLines;
 }
 
 const { footer } = Astro.props;

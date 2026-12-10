@@ -29,15 +29,20 @@ export interface NavItem {
   }>;
 }
 
+export interface FooterLines {
+  line1: string;
+  line2: string;
+  line3: string;
+  line4: string;
+}
+
+export interface ProjectPerson {
+  name: string;
+  email: string;
+}
+
+/** Keystatic "Global variables" singleton (src/content/settings/site.json). */
 export interface SiteSettings {
   wordmark: string;
-  themeMode: "light" | "dark";
-  accentColorOverride?: string;
-  navigation: ReadonlyArray<NavItem>;
-  footer: {
-    line1: string;
-    line2: string;
-    line3: string;
-    line4: string;
-  };
+  people: ReadonlyArray<ProjectPerson>;
 }

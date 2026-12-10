@@ -11,8 +11,8 @@ const wordmark = instance.findText("Wordmark", { traverseInstances: true });
 const wordmarkText = wordmark && wordmark.type === "TEXT" ? wordmark.textContent : "";
 
 export default {
-  example: figma.code`<SiteHeader wordmark="${wordmarkText}" navigation={settings.navigation} />`,
-  imports: ['import SiteHeader from "../components/organisms/SiteHeader.astro";'],
+  example: figma.code`<SiteHeader wordmark="${wordmarkText}" navigation={NAVIGATION} />`,
+  imports: ['import { NAVIGATION } from "../config/site";', 'import SiteHeader from "../components/organisms/SiteHeader.astro";'],
   id: "site-header-mobile",
   metadata: { nestable: false },
 };

@@ -2,6 +2,7 @@
 // source=src/components/organisms/SiteFooter.astro
 // component=SiteFooter
 // Figma: Organisms / Site chrome / Site footer (1:130).
+// In pages the lines are fixed: src/config/site.ts (FOOTER).
 import figma from "figma";
 const instance = figma.selectedInstance;
 
