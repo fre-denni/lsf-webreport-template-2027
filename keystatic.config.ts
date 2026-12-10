@@ -611,9 +611,20 @@ const pageSingleton = (
   });
 
 export default config({
-  storage: {
-    kind: "local", // Switch to 'github' before deploying to Netlify/Vercel
-  },
+  // Automatic storage — no code change needed to deploy:
+  // · `npm run dev` → local files (src/content, public/images).
+  // · Deployed build (PROD) and `npm run setup:github` → the GitHub repository
+  //   named by PUBLIC_GITHUB_REPO_OWNER / PUBLIC_GITHUB_REPO_NAME (see .env.example).
+  storage:
+    import.meta.env.PROD || import.meta.env.MODE === "github"
+      ? {
+          kind: "github",
+          repo: {
+            owner: import.meta.env.PUBLIC_GITHUB_REPO_OWNER || "",
+            name: import.meta.env.PUBLIC_GITHUB_REPO_NAME || "",
+          },
+        }
+      : { kind: "local" },
   ui: {
     brand: { name: "Web Report Template" },
     // Sidebar / dashboard groups

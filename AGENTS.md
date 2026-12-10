@@ -146,6 +146,15 @@ There are no per-page `.astro` files. One catch-all route resolves every URL, in
 
 **Theme:** always follows `prefers-color-scheme`. An inline script in `BaseLayout` sets `data-theme` before first paint. There is no per-page override and no accent override; colours come only from `/tokens` → `npm run tokens`.
 
+### Storage & deployment
+
+- **Storage switches automatically** in `keystatic.config.ts`; never hard-code it:
+  - `npm run dev` → `{ kind: "local" }`.
+  - Production build (`import.meta.env.PROD`) and `npm run setup:github` (`astro dev --mode github`) → `{ kind: "github", repo: { owner, name } }` from `PUBLIC_GITHUB_REPO_OWNER` / `PUBLIC_GITHUB_REPO_NAME`.
+- **Env schema:** all variables are optional `envField`s in `astro.config.mjs` and documented in `.env.example`. `PUBLIC_*` values are inlined at build time, so a change needs a redeploy.
+- **GitHub App creation:** Keystatic only allows it in development (`npm run setup:github`), never on the deployed site.
+- **Content files:** the route reads `src/content/**/*.json` at request time via `createReader(process.cwd())`. The adapter must ship them: `vercel({ includeFiles: contentFiles })` (Netlify: `netlify({ includeFiles })`).
+
 ### Keystatic schema (`keystatic.config.ts`)
 
 - **Sidebar:** "Global variables" (`siteSettings`), then "Pages" (the six singletons in menu order, then `newPages`).

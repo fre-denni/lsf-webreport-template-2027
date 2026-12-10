@@ -223,78 +223,89 @@ Tips:
 
 ## 5. Deploying online (Vercel or Netlify + GitHub mode)
 
-While you work on your computer, Keystatic saves into local files
-(`storage: { kind: "local" }`). Online, there is no local disk to save to, so
-Keystatic must save into your **GitHub repository** instead.
+You don't change any code to go online. Keystatic picks its storage by
+itself:
 
-### Step 1: Put the project on GitHub
+| Where | Command | Keystatic saves to |
+|---|---|---|
+| Your computer | `npm run dev` | Local files (`src/content/`, `public/images/`) |
+| Online (Vercel / Netlify) | automatic | Your **GitHub repository**: each Save is a commit, and the site rebuilds |
+| Your computer, one-time setup | `npm run setup:github` | Your GitHub repository (used to create the GitHub App) |
 
-Create a new repository on [github.com](https://github.com) and push this
-project to it.
+Online, `/keystatic` is protected by **GitHub sign-in**: only people with
+write access to your repository (you and the collaborators you invite) can
+log in and publish edits. Everyone else only sees the report.
 
-### Step 2: Switch Keystatic to GitHub storage
+All variables are listed, with comments, in [`.env.example`](.env.example).
 
-In `keystatic.config.ts`, replace
+### Step 1: Create your repository
 
-```ts
-storage: {
-  kind: "local",
-},
+On the template's GitHub page click **Use this template → Create a new
+repository**, give it a name, then clone it to your computer and run
+`npm install`. Commit your report content as usual.
+
+### Step 2: Tell Keystatic your repository
+
+Copy `.env.example` to a new file named `.env` and fill in the first two
+lines. For `https://github.com/anna-rossi/my-report`:
+
+```bash
+PUBLIC_GITHUB_REPO_OWNER=anna-rossi
+PUBLIC_GITHUB_REPO_NAME=my-report
 ```
 
-with (using your own GitHub user and repository name):
+### Step 3: Create the Keystatic GitHub App (once, on your computer)
 
-```ts
-storage: {
-  kind: "github",
-  repo: "your-github-user/your-repo-name",
-},
-```
+Keystatic only creates the GitHub App from your computer, never from the
+live site.
 
-Run `npm run dev` again and open <http://localhost:4321/keystatic>.
-Keystatic will guide you through creating a **GitHub App** and write its keys
-to a `.env` file:
-
-- `KEYSTATIC_GITHUB_CLIENT_ID`
-- `KEYSTATIC_GITHUB_CLIENT_SECRET`
-- `KEYSTATIC_SECRET`
-- `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`
+1. Run `npm run setup:github` and open <http://localhost:4321/keystatic>.
+2. Click **Log in with GitHub**. The **Keystatic Setup** page opens: click
+   **Create GitHub App**, confirm on GitHub, and install the app on your
+   repository.
+3. Keystatic writes four keys into your `.env`:
+   `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`,
+   `KEYSTATIC_SECRET` and `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`.
+4. Stop the server (`Ctrl + C`). Go back to `npm run dev` for everyday local
+   work.
 
 > **Never commit `.env`** or share these keys: they give access to your
-> repository.
+> repository. `.env` is already in `.gitignore`.
 
-Commit and push the `keystatic.config.ts` change.
+### Step 4a: Deploy on Vercel (already set up)
 
-### Step 3a: Deploy on Vercel (already set up)
-
-The project already uses the Vercel adapter (`@astrojs/vercel`).
-
-1. Go to [vercel.com](https://vercel.com) → **Add New → Project** and import
-   your GitHub repository. The defaults are correct (`npm run build`).
-2. In **Settings → Environment Variables**, add the four `KEYSTATIC_…` values
-   from your `.env`.
+1. On [vercel.com](https://vercel.com) → **Add New → Project**, import your
+   repository. The defaults are correct (`npm run build`).
+2. Before deploying, open **Environment Variables** and add **all six**
+   variables from your `.env`.
 3. Deploy. Your report is live, and the editor is at
-   `https://your-site.vercel.app/keystatic`.
+   `https://<your-site>.vercel.app/keystatic`.
 4. In your GitHub App settings (github.com → Settings → Developer settings →
-   GitHub Apps), add your live address to the **Callback URL** list:
-   `https://your-site.vercel.app/api/keystatic/github/oauth/callback`.
+   GitHub Apps → your app), add the live address to **Callback URL**:
+   `https://<your-site>.vercel.app/api/keystatic/github/oauth/callback`.
 
-### Step 3b: Deploy on Netlify instead
+If you add or change a variable later, **redeploy**: the `PUBLIC_…` values
+are built into the site.
+
+### Step 4b: Deploy on Netlify instead
 
 1. Swap the adapter:
    ```bash
    npm uninstall @astrojs/vercel
    npx astro add netlify
    ```
-   Then make sure `astro.config.mjs` uses `adapter: netlify()` (the command
-   usually does this for you) and that the `vercel` import is gone.
+   In `astro.config.mjs`, remove the `vercel` import and use
+   `adapter: netlify({ includeFiles: contentFiles })`. Keep `includeFiles`:
+   the pages read your content files on the server.
 2. On [netlify.com](https://netlify.com) → **Add new site → Import an existing
-   project**, choose your repository and keep the build command `npm run build`.
-3. Add the four `KEYSTATIC_…` environment variables, deploy, and add the
-   callback URL to your GitHub App as in Step 3a (with your Netlify address).
+   project**, choose your repository and keep the build command
+   `npm run build`.
+3. Add the six environment variables, deploy, and add the callback URL to
+   your GitHub App as in Step 4a, with your Netlify address.
 
-From now on, every time you **Save** in the online editor, Keystatic commits the
-change to GitHub and the site rebuilds automatically within a minute or two.
+From now on, every **Save** in the online editor commits to GitHub and the
+site rebuilds within a minute or two. Pull (`git pull`) before you edit on
+your computer again, so you have the latest content.
 
 ---
 
