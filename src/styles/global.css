@@ -27,7 +27,7 @@
   --color-text-inverse: var(--color-text-inverse-foreground);
   --color-text-badge: var(--color-text-badge-foreground);
   --color-text-guidance: var(--color-text-guidance-foreground);
-  --color-text-on-feature: var(--color-text-on_feature-foreground);
+  --color-text-on-feature: var(--color-text-on-feature-foreground);
 
   --color-action-primary: var(--color-action-primary-base);
   --color-action-inverse: var(--color-action-inverse-base);
@@ -55,55 +55,83 @@
   --text-page-title: var(--type-page-title);
   --text-page-title--line-height: var(--leading-page-title-48);
   --text-page-title--letter-spacing: var(
-    --type-heading_page_tracking-default-4xl
+    --type-heading-page-tracking-default-4xl
   );
 
   --text-cta: var(--type-cta);
   --text-cta--line-height: var(--leading-cta-60);
-  --text-cta--letter-spacing: var(--type-heading_cta_tracking-primary-5xl);
+  --text-cta--letter-spacing: var(--type-heading-cta-tracking-primary-5xl);
 
   --text-featured: var(--type-featured);
   --text-featured--line-height: var(--leading-featured-40);
   --text-featured--letter-spacing: var(
-    --type-heading_section_tracking-featured-xxxl
+    --type-heading-section-tracking-featured-xxxl
   );
 
   --text-section: var(--type-section);
   --text-section--line-height: var(--leading-section-36);
   --text-section--letter-spacing: var(
-    --type-heading_section_tracking-primary-xxl
+    --type-heading-section-tracking-primary-xxl
   );
 
   --text-subsection: var(--type-subsection);
   --text-subsection--line-height: var(--leading-subsection-32);
   --text-subsection--letter-spacing: var(
-    --type-heading_section_tracking-secondary-xl
+    --type-heading-section-tracking-secondary-xl
   );
 
   --text-navigation: var(--type-navigation);
   --text-navigation--line-height: var(--leading-navigation);
 
   /* Semantic Body & Card Sizes */
-  --text-body-intro: var(--type-body_size-intro-l);
-  --text-body-intro--line-height: var(--type-body_leading-intro-l);
+  --text-body-intro: var(--type-body-size-intro-l);
+  --text-body-intro--line-height: var(--type-body-leading-intro-l);
 
-  --text-body-lead: var(--type-body_size-lead-m);
-  --text-body-lead--line-height: var(--type-body_leading-lead-m);
+  --text-body-lead: var(--type-body-size-lead-m);
+  --text-body-lead--line-height: var(--type-body-leading-lead-m);
 
-  --text-body: var(--type-body_size-primary-s);
-  --text-body--line-height: var(--type-body_leading-primary-s);
+  --text-body: var(--type-body-size-primary-s);
+  --text-body--line-height: var(--type-body-leading-primary-s);
 
-  --text-body-compact: var(--type-body_size-compact-xs);
-  --text-body-compact--line-height: var(--type-body_leading-compact-xs);
+  --text-body-compact: var(--type-body-size-compact-xs);
+  --text-body-compact--line-height: var(--type-body-leading-compact-xs);
 
-  --text-card-title: var(--type-heading_card_size-default-l);
-  --text-card-title--line-height: var(--type-heading_card_leading-default-l);
+  --text-card-title: var(--type-heading-card-size-default-l);
+  --text-card-title--line-height: var(--type-heading-card-leading-default-l);
   --text-card-title--letter-spacing: var(
-    --type-heading_card_tracking-default-l
+    --type-heading-card-tracking-default-l
   );
 
-  --text-badge: var(--type-label_size-badge-xs);
-  --text-badge--line-height: var(--type-label_leading-badge-xs);
+  --text-badge: var(--type-label-size-badge-xs);
+  --text-badge--line-height: var(--type-label-leading-badge-xs);
+
+  /* Brand wordmark (header / drawer) & media captions */
+  --text-brand: var(--type-brand-size-primary-l);
+  --text-brand--line-height: var(--type-brand-leading-primary-l);
+
+  --text-caption: var(--type-media-caption-size-secondary-xxs);
+  --text-caption--line-height: var(--type-media-caption-leading-secondary-xxs);
+
+  /* Nav link atom (Figma: type-label-navigation · fixed 16/24, used by the
+     desktop Nav link row and the Mobile side menu rows) */
+  --text-nav-link: var(--type-label-size-navigation-s);
+  --text-nav-link--line-height: var(--type-label-leading-navigation-s);
+
+  /* Button label (Figma: type-label-primary · 16/24 medium) */
+  --text-label: var(--type-label-size-primary-s);
+  --text-label--line-height: var(--type-label-leading-primary-s);
+
+  /* Media placeholder label (Figma: type-media-label-primary) */
+  --text-media-label: var(--type-media-label-size-primary-s);
+  --text-media-label--line-height: var(--type-media-label-leading-primary-s);
+
+  /* Site footer captions (Figma: type-caption-footer-primary / -secondary) */
+  --text-footer: var(--type-caption-footer-size-primary-xs);
+  --text-footer--line-height: var(--type-caption-footer-leading-primary-xs);
+  --text-footer-secondary: var(--type-caption-footer-size-secondary-xxs);
+  --text-footer-secondary--line-height: var(
+    --type-caption-footer-leading-secondary-xxs
+  );
 
   /* =========================================================
      3. SPAZIATURE (Inset / Padding & Gap Responsive)
@@ -142,6 +170,51 @@
   --spacing-cards-40: var(--gap-cards-20-40);
   --spacing-cards-32: var(--gap-cards-20-32);
   --spacing-cards-20: var(--gap-cards-20-20);
+
+  /* Component-level insets & gaps (Figma Semantic/s·m·l bindings) */
+  --spacing-inset-s: var(--space-inset-default-s); /* 8 */
+  --spacing-inset-m: var(--space-inset-default-m); /* 12 */
+  --spacing-inset-l: var(--space-inset-default-l); /* 16 */
+  --spacing-gap-m: var(--space-gap-default-m); /* 12 */
+  --spacing-gap-compact-card: var(--space-gap-compact-card-s); /* 10 */
+  --spacing-gap-media-caption: var(--space-gap-media-caption-xs); /* 5 */
+  --spacing-header-block: var(--space-inset-header-block-l); /* 20 */
+  --spacing-touch: var(--space-scale-48-4xl); /* 48 · Menu button & drawer rows */
+  --spacing-button-inline: var(--space-inset-button-inline-xl); /* 22 */
+
+  /* Hero (Figma 1:137 desktop · 21:2251 mobile) */
+  --spacing-section-8xl: var(--space-inset-section-8xl); /* 96 fixed (hero top) */
+  --spacing-hero-bottom: var(--inset-section-36-96); /* 36 → 96 */
+  --spacing-gap-hero-copy: var(--space-gap-hero-copy-l); /* 20 */
+  /* Raw Figma sizes, not variable-bound: */
+  --container-hero: 1176px; /* Hero content max width */
+  --container-hero-copy: 448px; /* Hero text max width */
+  --spacing-hero-content: 620px; /* desktop Hero content min height (812 total) */
+  --spacing-hero-mobile: 784px; /* 360 px example frame height */
+
+  /* Media placeholder device radius — Figma radii are NOT variable-bound
+     (raw 4 / 6 / 8 / 28 px); 4/6/8 use Tailwind's rounded-sm/md/lg. */
+  --radius-device: 1.75rem;
+
+  /* Desktop header backdrop blur (Figma: background blur 3px, unbound) */
+  --blur-header: 3px;
+
+  /* =========================================================
+     3b. MEDIA SLOT RATIOS (WRT-06 · UI Kit presets)
+     Uso: aspect-feature, aspect-poster, aspect-phone …
+     ========================================================= */
+  --aspect-hero-circle: 1 / 1;
+  --aspect-feature: 14 / 11;
+  --aspect-scenario: 369 / 208;
+  --aspect-square: 1 / 1;
+  --aspect-portrait: 1 / 1;
+  --aspect-poster: 420 / 593;
+  --aspect-wide-diagram: 1000 / 563;
+  --aspect-tall-screen: 6 / 13;
+  --aspect-phone: 65 / 141;
+  --aspect-embed: 3 / 2; /* Figma Embeds / Embed 1080×720 */
+  --aspect-presentation: 352 / 199; /* Figma Embeds / Presentation 704×398 */
+  --aspect-institution-logo: 163 / 120;
 }
 
 /* =========================================================
@@ -170,5 +243,32 @@
     max-width: 1512px;
     margin-inline: auto;
     padding-inline: var(--spacing-page-gutter);
+  }
+}
+
+/* =========================================================
+   5. HERO READABILITY SCRIM (Figma 75:2124 / 75:2143)
+   Theme-aware: fades surface-canvas over the Hero background.
+   Mobile = vertical (copy at the bottom), desktop = horizontal (copy left).
+   Stop opacities copied from the Figma mask gradients.
+   ========================================================= */
+@utility hero-scrim {
+  background-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    transparent 24%,
+    color-mix(in oklab, var(--color-surface-canvas) 91%, transparent) 52%,
+    color-mix(in oklab, var(--color-surface-canvas) 96%, transparent) 68%,
+    color-mix(in oklab, var(--color-surface-canvas) 98%, transparent) 100%
+  );
+
+  @media (width >= 48rem) {
+    background-image: linear-gradient(
+      to right,
+      color-mix(in oklab, var(--color-surface-canvas) 97%, transparent) 0%,
+      color-mix(in oklab, var(--color-surface-canvas) 92%, transparent) 41%,
+      color-mix(in oklab, var(--color-surface-canvas) 52%, transparent) 66%,
+      transparent 100%
+    );
   }
 }
