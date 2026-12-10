@@ -3,7 +3,7 @@
   "include": [".astro/types.d.ts", "**/*"],
   "exclude": ["dist"],
   "compilerOptions": {
-    "types": ["node"],
+    "types": ["node", "@figma/code-connect/figma-types"],
     "jsx": "react-jsx",
     "jsxImportSource": "react"
   }
