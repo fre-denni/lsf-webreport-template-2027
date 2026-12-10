@@ -1,0 +1,135 @@
+{
+  "pageTitle": "Process",
+  "templateReference": "overview",
+  "themeOverride": "inherit",
+  "sections": [
+    {
+      "discriminant": "pageOpening",
+      "value": {
+        "heading": "Process"
+      }
+    },
+    {
+      "discriminant": "scenariosSection",
+      "value": {
+        "heading": "Lorem ipsum dolor",
+        "rows": [
+          {
+            "title": "Lorem ipsum sit amet",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "scenario",
+              "caption": ""
+            }
+          },
+          {
+            "title": "Dolor sit amet dolor",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "scenario",
+              "caption": ""
+            }
+          },
+          {
+            "title": "Consectetur sit amet",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "scenario",
+              "caption": ""
+            }
+          },
+          {
+            "title": "Adipiscing elit dolor",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "scenario",
+              "caption": ""
+            }
+          },
+          {
+            "title": "Eiusmod tempor sit amet",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "scenario",
+              "caption": ""
+            }
+          },
+          {
+            "title": "Magna aliqua dolor",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "scenario",
+              "caption": ""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "mediaSection",
+      "value": {
+        "heading": "Architecture",
+        "media": {
+          "image": null,
+          "alt": "",
+          "preset": "wide-diagram",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "discriminant": "technologySection",
+      "value": {
+        "heading": "Technology",
+        "panels": [
+          {
+            "mediaPosition": "right",
+            "title": "Lorem ipsum dolor",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "square",
+              "caption": ""
+            }
+          },
+          {
+            "mediaPosition": "left",
+            "title": "Dolor sit amet",
+            "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "media": {
+              "image": null,
+              "alt": "",
+              "preset": "square",
+              "caption": ""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "mediaSection",
+      "value": {
+        "heading": "Demo",
+        "media": {
+          "image": null,
+          "alt": "",
+          "preset": "embed",
+          "caption": ""
+        }
+      }
+    }
+  ]
+}

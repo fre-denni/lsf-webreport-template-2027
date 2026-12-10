@@ -21,7 +21,13 @@ const settings = (await reader.singletons.siteSettings.read()) ?? {
 const page = await reader.collections.pages.read(pageSlug);
 
 if (!page) {
-  return Astro.redirect('/404');
+  // A dropdown parent (e.g. "/system") is a folder, not a page: send it to
+  // its first sub-page (e.g. "/system/app") as listed in the navigation.
+  const parent = settings.navigation.find(
+    (item) => item.href.replace(/^\/|\/$/g, '') === pageSlug && item.subItems.length > 0,
+  );
+  const firstSubPage = parent?.subItems.find((sub) => sub.href)?.href;
+  return Astro.redirect(firstSubPage ?? '/404');
 }
 
 const activeTheme =

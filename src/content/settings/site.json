@@ -6,10 +6,10 @@
     { "label": "Process", "href": "/process", "subItems": [] },
     {
       "label": "System",
-      "href": "",
+      "href": "/system",
       "subItems": [
-        { "label": "App", "href": "/system-app" },
-        { "label": "Device", "href": "/system-device" }
+        { "label": "App", "href": "/system/app" },
+        { "label": "Device", "href": "/system/device" }
       ]
     },
     { "label": "Project Outputs", "href": "/project-outputs", "subItems": [] },

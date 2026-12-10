@@ -1,0 +1,94 @@
+{
+  "pageTitle": "Credits",
+  "templateReference": "credits",
+  "themeOverride": "inherit",
+  "sections": [
+    {
+      "discriminant": "pageOpening",
+      "value": {
+        "heading": "Credits"
+      }
+    },
+    {
+      "discriminant": "conclusionsSection",
+      "value": {
+        "heading": "Conclusion",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      }
+    },
+    {
+      "discriminant": "teamSection",
+      "value": {
+        "heading": "The team",
+        "members": [
+          {
+            "name": "Name Surname",
+            "supportingText": "name.surname@mail.polimi.it",
+            "portrait": null
+          },
+          {
+            "name": "Name Surname",
+            "supportingText": "name.surname@mail.polimi.it",
+            "portrait": null
+          },
+          {
+            "name": "Name Surname",
+            "supportingText": "name.surname@mail.polimi.it",
+            "portrait": null
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "acknowledgementsSection",
+      "value": {
+        "heading": "Teaching team",
+        "items": [
+          {
+            "roleOrGroup": "",
+            "names": "Name Surname\nName Surname\nName Surname"
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "referencesSection",
+      "value": {
+        "heading": "References",
+        "groups": [
+          {
+            "groupTitle": "Lorem ipsum",
+            "citations": [
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            ]
+          },
+          {
+            "groupTitle": "Dolor sit amet",
+            "citations": [
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            ]
+          },
+          {
+            "groupTitle": "Consectetur",
+            "citations": [
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "institutionSection",
+      "value": {
+        "logo": null,
+        "creditText": "Final Synthesis Lab\nInteraction Design Bachelor\nPolitecnico di Milano"
+      }
+    }
+  ]
+}

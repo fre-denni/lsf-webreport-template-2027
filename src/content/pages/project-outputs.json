@@ -1,0 +1,55 @@
+{
+  "pageTitle": "Project Outputs",
+  "templateReference": "outputs",
+  "themeOverride": "inherit",
+  "sections": [
+    {
+      "discriminant": "pageOpening",
+      "value": {
+        "heading": "Project Outputs"
+      }
+    },
+    {
+      "discriminant": "postersSection",
+      "value": {
+        "heading": "Posters",
+        "posters": [
+          {
+            "title": "Poster 1",
+            "caption": "",
+            "image": null
+          },
+          {
+            "title": "Poster 2",
+            "caption": "",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "mediaSection",
+      "value": {
+        "heading": "Presentation",
+        "media": {
+          "image": null,
+          "alt": "",
+          "preset": "presentation",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "discriminant": "mediaSection",
+      "value": {
+        "heading": "Prototype",
+        "media": {
+          "image": null,
+          "alt": "",
+          "preset": "embed",
+          "caption": ""
+        }
+      }
+    }
+  ]
+}
