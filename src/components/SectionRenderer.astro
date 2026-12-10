@@ -3,35 +3,88 @@
  * SectionRenderer — maps Keystatic `sections` blocks (fields.blocks
  * discriminants in keystatic.config.ts) to Organism components.
  *
- * Types are derived from the Keystatic schema, so a schema change that breaks
- * an organism's props fails `npx astro check`.
- * Blocks without an organism yet render a visible notice in dev only.
+ * Types come from the Keystatic schema (src/types/sections.ts), so a schema
+ * change that breaks an organism's props fails `npx astro check`, and the
+ * exhaustive `never` check fails when a new block has no organism yet.
  */
-import type { Entry } from "@keystatic/core/reader";
-import type keystaticConfig from "../../keystatic.config";
+import type { Section } from "../types/sections";
 import HeroSection from "./organisms/HeroSection.astro";
+import PageOpening from "./organisms/PageOpening.astro";
+import FeatureSection from "./organisms/FeatureSection.astro";
+import WideCtaSection from "./organisms/WideCtaSection.astro";
+import CompactCtaSection from "./organisms/CompactCtaSection.astro";
+import ScenariosSection from "./organisms/ScenariosSection.astro";
+import SummaryCardsSection from "./organisms/SummaryCardsSection.astro";
+import DetailCardsSection from "./organisms/DetailCardsSection.astro";
+import TextCardsSection from "./organisms/TextCardsSection.astro";
+import PostersSection from "./organisms/PostersSection.astro";
+import AppScreensSection from "./organisms/AppScreensSection.astro";
+import MediaSection from "./organisms/MediaSection.astro";
+import TechnologySection from "./organisms/TechnologySection.astro";
+import FeedbackSection from "./organisms/FeedbackSection.astro";
+import TestingSection from "./organisms/TestingSection.astro";
+import ConclusionsSection from "./organisms/ConclusionsSection.astro";
+import TeamSection from "./organisms/TeamSection.astro";
+import AcknowledgementsSection from "./organisms/AcknowledgementsSection.astro";
+import ReferencesSection from "./organisms/ReferencesSection.astro";
+import InstitutionSection from "./organisms/InstitutionSection.astro";
 
-type Page = Entry<(typeof keystaticConfig)["collections"]["pages"]>;
-export type Section = Page["sections"][number];
+export type { Section };
 
 interface Props {
   sections: ReadonlyArray<Section>;
 }
 
 const { sections } = Astro.props;
-const isDev = import.meta.env.DEV;
+
+function assertNever(value: never): never {
+  throw new Error(`Unhandled section block: ${JSON.stringify(value)}`);
+}
 ---
 
 {sections.map((section) => {
   switch (section.discriminant) {
     case "hero":
       return <HeroSection {...section.value} />;
+    case "pageOpening":
+      return <PageOpening {...section.value} />;
+    case "featureSection":
+      return <FeatureSection {...section.value} />;
+    case "wideCta":
+      return <WideCtaSection {...section.value} />;
+    case "compactCta":
+      return <CompactCtaSection {...section.value} />;
+    case "scenariosSection":
+      return <ScenariosSection {...section.value} />;
+    case "summaryCardsSection":
+      return <SummaryCardsSection {...section.value} />;
+    case "detailCardsSection":
+      return <DetailCardsSection {...section.value} />;
+    case "textCardsSection":
+      return <TextCardsSection {...section.value} />;
+    case "postersSection":
+      return <PostersSection {...section.value} />;
+    case "appScreensSection":
+      return <AppScreensSection {...section.value} />;
+    case "mediaSection":
+      return <MediaSection {...section.value} />;
+    case "technologySection":
+      return <TechnologySection {...section.value} />;
+    case "feedbackSection":
+      return <FeedbackSection {...section.value} />;
+    case "testingSection":
+      return <TestingSection {...section.value} />;
+    case "conclusionsSection":
+      return <ConclusionsSection {...section.value} />;
+    case "teamSection":
+      return <TeamSection {...section.value} />;
+    case "acknowledgementsSection":
+      return <AcknowledgementsSection {...section.value} />;
+    case "referencesSection":
+      return <ReferencesSection {...section.value} />;
+    case "institutionSection":
+      return <InstitutionSection {...section.value} />;
     default:
-      return isDev ? (
-        <section class="flex w-full flex-col items-center gap-gap-media-caption border border-dashed border-border-placeholder bg-media-neutral px-page-gutter py-section-48 text-center">
-          <span class="text-media-label font-semibold text-text-secondary">{section.discriminant}</span>
-          <span class="text-caption text-text-secondary">Organism not implemented yet · SectionRenderer.astro</span>
-        </section>
-      ) : null;
+      return assertNever(section);
   }
 })}

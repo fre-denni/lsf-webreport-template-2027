@@ -1,0 +1,23 @@
+---
+/**
+ * ProfileCard — 02 · Molecules · People · Profile (Figma 1:111)
+ * Circular portrait (1:1 · Fill/Crop, 160 px) + name + supporting text.
+ */
+import MediaSlot from "../atoms/MediaSlot.astro";
+import { cn } from "../../lib/utils";
+
+interface Props {
+  name: string;
+  supportingText?: string;
+  portrait?: string | null;
+  class?: string;
+}
+
+const { name, supportingText, portrait, class: className } = Astro.props;
+---
+
+<article class={cn("flex w-full flex-col items-center gap-gap-l text-center", className)}>
+  <MediaSlot image={portrait} alt={name ? `Portrait of ${name}` : ""} preset="portrait" class="max-w-portrait" />
+  <h3 class="w-full text-info-title font-semibold text-text-primary">{name}</h3>
+  {supportingText && <p class="w-full text-body-compact break-words text-text-secondary">{supportingText}</p>}
+</article>

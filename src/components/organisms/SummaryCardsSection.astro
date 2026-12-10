@@ -1,0 +1,29 @@
+---
+/**
+ * SummaryCardsSection — 03 · Organisms · Card collections
+ * Figma: Abstract card grid (1:145) layout — centred heading, 1024 px grid of
+ * two columns. A card without an image is a Figma Abstract card (1:98), as in
+ * the Landing template; a card with an image is a Numbered media card (1:89).
+ * The badge is optional (shown only when filled).
+ */
+import AbstractCard from "../molecules/AbstractCard.astro";
+import MediaCard from "../molecules/MediaCard.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"summaryCardsSection">;
+
+const { heading, cards } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-48 bg-surface-primary px-page-gutter pt-section-96">
+  {heading && <h2 class="w-full text-center text-section font-bold text-text-primary">{heading}</h2>}
+  <div class="grid w-full max-w-cards grid-cols-1 items-start gap-gap-l md:grid-cols-2">
+    {cards.map((card) =>
+      card.media.image ? (
+        <MediaCard variant="numbered" badge={card.badge || undefined} title={card.title} body={card.body} media={card.media} />
+      ) : (
+        <AbstractCard badge={card.badge || undefined} title={card.title} body={card.body} />
+      ),
+    )}
+  </div>
+</section>

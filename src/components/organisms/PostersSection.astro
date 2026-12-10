@@ -1,0 +1,27 @@
+---
+/**
+ * PostersSection — 03 · Organisms · Media · Poster gallery (1:230)
+ * Posters at 420:593 with Fit (object-contain) so nothing is cropped (WRT-06).
+ * Two per row on desktop, one on mobile.
+ */
+import MediaSlot from "../atoms/MediaSlot.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"postersSection">;
+
+const { heading, posters } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-40 bg-surface-primary px-page-gutter pt-section-64">
+  {heading && <h2 class="w-full text-center text-subsection font-bold text-text-primary">{heading}</h2>}
+  <div class="grid w-full max-w-posters grid-cols-1 items-start gap-cards-32 md:grid-cols-2">
+    {posters.map((poster) => (
+      <MediaSlot
+        image={poster.image}
+        alt={poster.title}
+        preset="poster"
+        caption={[poster.title, poster.caption].filter(Boolean).join(" · ")}
+      />
+    ))}
+  </div>
+</section>

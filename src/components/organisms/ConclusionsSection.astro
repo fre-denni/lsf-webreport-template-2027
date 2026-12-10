@@ -1,0 +1,15 @@
+---
+/**
+ * ConclusionsSection — 03 · Organisms · Content sections · Conclusions (1:236)
+ */
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"conclusionsSection">;
+
+const { heading, body } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-32 bg-surface-primary px-page-gutter pt-section-48 text-center">
+  {heading && <h2 class="w-full text-subsection font-bold text-text-primary">{heading}</h2>}
+  {body && <p class="w-full max-w-copy text-body whitespace-pre-line text-text-secondary">{body}</p>}
+</section>

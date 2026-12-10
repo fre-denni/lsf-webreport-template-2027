@@ -1,0 +1,19 @@
+---
+/**
+ * TeamSection — 03 · Organisms · People · Team profiles (1:240)
+ * Profile cards (circular 1:1 portrait) in rows of three; one column on mobile.
+ */
+import ProfileCard from "../molecules/ProfileCard.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"teamSection">;
+
+const { heading, members } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-48 bg-surface-primary px-page-gutter pt-section-80">
+  {heading && <h2 class="w-full text-center text-subsection font-bold text-text-primary">{heading}</h2>}
+  <div class="grid w-full max-w-team grid-cols-1 items-start gap-cards-32 md:grid-cols-3">
+    {members.map((member) => <ProfileCard name={member.name} supportingText={member.supportingText} portrait={member.portrait} />)}
+  </div>
+</section>

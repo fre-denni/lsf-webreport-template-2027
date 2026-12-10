@@ -1,0 +1,20 @@
+---
+/**
+ * TextCard — 02 · Molecules · Cards · Text card (Figma 1:95)
+ * A short point that stands on its own without an image (tinted surface).
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  title: string;
+  body?: string;
+  class?: string;
+}
+
+const { title, body, class: className } = Astro.props;
+---
+
+<article class={cn("flex w-full flex-col items-start gap-gap-compact-card rounded-md bg-surface-tinted p-card-32", className)}>
+  <h3 class="w-full text-card-title font-semibold text-text-primary">{title}</h3>
+  {body && <p class="w-full text-body-secondary whitespace-pre-line text-text-secondary">{body}</p>}
+</article>

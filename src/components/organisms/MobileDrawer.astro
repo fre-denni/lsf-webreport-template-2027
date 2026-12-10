@@ -9,9 +9,10 @@
  * Prototype interactions (verified): backdrop click → close overlay,
  * Close button → close overlay.
  */
-import { XIcon } from "@phosphor-icons/react/dist/ssr";
+import { CaretDownIcon } from "@phosphor-icons/react/dist/ssr";
+import MenuButton from "../atoms/MenuButton.astro";
+import NavLink from "../atoms/NavLink.astro";
 import type { NavItem } from "../../types/report";
-import { cn } from "../../lib/utils";
 
 interface Props {
   id?: string;
@@ -24,13 +25,6 @@ const { id = "mobile-drawer", navigation, currentPath } = Astro.props;
 const normalize = (p: string) => (p.length > 1 ? p.replace(/\/$/, "") : p);
 const isCurrent = (href?: string) => !!href && normalize(href) === normalize(currentPath);
 
-const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-accent";
-// Nav link atom in a 48px drawer row
-const rowLink = cn(
-  "flex h-touch w-full items-center py-inset-s text-nav-link text-text-supporting",
-  focusRing,
-);
 ---
 
 <dialog
@@ -43,14 +37,7 @@ const rowLink = cn(
   <div class="flex w-full items-center justify-between border-b border-border-subtle px-page-gutter py-inset-s">
     <p id={`${id}-title`} class="text-card-title font-semibold whitespace-nowrap text-text-primary">Menu</p>
     {/* Atoms / Navigation / Menu button · Close (23:2147) */}
-    <button
-      type="button"
-      class={cn("flex size-touch items-center justify-center text-text-supporting", focusRing)}
-      aria-label="Close menu"
-      data-drawer-close
-    >
-      <XIcon size={24} weight="bold" aria-hidden="true" />
-    </button>
+    <MenuButton action="close" />
   </div>
 
   {/* Navigation links */}
@@ -60,20 +47,20 @@ const rowLink = cn(
         const hasSub = !!item.subItems && item.subItems.length > 0;
         return (
           <li class="flex w-full flex-col">
-            {item.href ? (
-              <a href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined} class={rowLink}>
-                {item.label}
-              </a>
-            ) : (
-              <span class="flex h-touch w-full items-center py-inset-s text-nav-link text-text-supporting">{item.label}</span>
-            )}
+            {/* A dropdown parent is a group label: its sub-pages are always listed below */}
+            <NavLink
+              variant="row"
+              label={item.label}
+              href={hasSub ? undefined : item.href || undefined}
+              current={isCurrent(item.href) ? "page" : undefined}
+            >
+              {hasSub && <CaretDownIcon size={16} weight="bold" aria-hidden="true" className="shrink-0" />}
+            </NavLink>
             {hasSub && (
               <ul class="flex w-full flex-col pl-inset-l" aria-label={`${item.label} sub-pages`}>
                 {item.subItems!.map((sub) => (
                   <li class="flex w-full">
-                    <a href={sub.href} aria-current={isCurrent(sub.href) ? "page" : undefined} class={rowLink}>
-                      {sub.label}
-                    </a>
+                    <NavLink variant="row" label={sub.label} href={sub.href} current={isCurrent(sub.href) ? "page" : undefined} />
                   </li>
                 ))}
               </ul>
@@ -102,9 +89,19 @@ const rowLink = cn(
       }),
     );
 
+    // Every close path syncs aria-expanded and returns focus to the Menu
+    // button right away (idempotent), not only via the async "close" event.
+    const closeDrawer = () => {
+      if (drawer.open) drawer.close();
+      if (openers[0]?.getAttribute("aria-expanded") === "true") {
+        setExpanded(false);
+        openers[0]?.focus();
+      }
+    };
+
     // Figma: Close menu → CLOSE_OVERLAY
     drawer.querySelectorAll("[data-drawer-close]").forEach((btn) =>
-      btn.addEventListener("click", () => drawer.close()),
+      btn.addEventListener("click", closeDrawer),
     );
 
     // Figma: Dismiss menu · backdrop → CLOSE_OVERLAY (click outside the panel)
@@ -112,21 +109,19 @@ const rowLink = cn(
       if (event.target !== drawer) return;
       const r = drawer.getBoundingClientRect();
       const { clientX: x, clientY: y } = event;
-      if (x < r.left || x > r.right || y < r.top || y > r.bottom) drawer.close();
+      if (x < r.left || x > r.right || y < r.top || y > r.bottom) closeDrawer();
     });
 
     // Following a link closes the drawer (covers same-page anchors).
-    drawer.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => drawer.close()));
+    drawer.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeDrawer));
 
-    // Esc / close(): sync state and return focus to the Menu button.
-    drawer.addEventListener("close", () => {
-      setExpanded(false);
-      openers[0]?.focus();
-    });
+    // Esc (native "cancel" → "close") and any other close(): same sync.
+    drawer.addEventListener("cancel", closeDrawer);
+    drawer.addEventListener("close", closeDrawer);
 
     // Resizing into the desktop layout closes the drawer.
     window.matchMedia(MOBILE_QUERY).addEventListener("change", (e) => {
-      if (!e.matches && drawer.open) drawer.close();
+      if (!e.matches && drawer.open) closeDrawer();
     });
   });
 </script>

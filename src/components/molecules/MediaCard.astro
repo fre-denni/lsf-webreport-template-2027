@@ -1,0 +1,46 @@
+---
+/**
+ * MediaCard — 02 · Molecules · Cards
+ * Figma: Cards / Numbered media card (1:89) · Cards / Captioned detail (1:103)
+ *
+ * - `numbered`: bordered card, media on top, optional step badge, title, body
+ *   (Scenario rows, Summary cards).
+ * - `detail`: frameless media with a centred caption that says what to notice
+ *   (Detail cards).
+ */
+import MediaSlot from "../atoms/MediaSlot.astro";
+import StepBadge from "../atoms/StepBadge.astro";
+import type { MediaSlotData } from "../../types/report";
+import { cn } from "../../lib/utils";
+
+interface Props {
+  title: string;
+  body?: string;
+  badge?: string;
+  media: Partial<MediaSlotData>;
+  variant?: "numbered" | "detail";
+  class?: string;
+}
+
+const { title, body, badge, media, variant = "numbered", class: className } = Astro.props;
+---
+
+{variant === "numbered" ? (
+  <article class={cn("flex w-full flex-col gap-gap-l rounded-lg border border-border-subtle bg-surface-primary p-inset-media-card", className)}>
+    <MediaSlot {...media} />
+    <div class="flex w-full flex-col items-start gap-gap-m p-inset-l">
+      {badge && <StepBadge label={badge} />}
+      <h3 class="text-panel-title font-semibold text-text-primary">{title}</h3>
+      {body && <p class="text-body-compact whitespace-pre-line text-text-secondary">{body}</p>}
+    </div>
+  </article>
+) : (
+  <article class={cn("flex w-full flex-col items-center gap-gap-xl", className)}>
+    <MediaSlot {...media} />
+    <div class="flex w-full max-w-caption flex-col items-center gap-gap-compact text-center">
+      {badge && <StepBadge label={badge} />}
+      <h3 class="text-card-title-compact font-semibold text-text-primary">{title}</h3>
+      {body && <p class="text-body-compact whitespace-pre-line text-text-secondary">{body}</p>}
+    </div>
+  </article>
+)}

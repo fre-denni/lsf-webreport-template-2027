@@ -1,0 +1,17 @@
+---
+/**
+ * ListItem — 01 · Atoms · Lists · List item (Figma 1:21)
+ * One supporting point in a panel list (body 14/22, secondary colour).
+ * Place inside a <ul> / <ol>.
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  text: string;
+  class?: string;
+}
+
+const { text, class: className } = Astro.props;
+---
+
+<li class={cn("w-full text-body-secondary text-text-secondary", className)}>{text}</li>

@@ -1,0 +1,21 @@
+---
+/**
+ * FeatureCopy — 02 · Molecules · Copy · Feature copy (Figma 1:86)
+ * Feature heading + lead body, typically beside media.
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  heading: string;
+  body?: string;
+  as?: "h2" | "h3";
+  class?: string;
+}
+
+const { heading, body, as: Heading = "h2", class: className } = Astro.props;
+---
+
+<div class={cn("flex w-full flex-col items-start gap-gap-s", className)}>
+  <Heading class="w-full text-feature-title font-semibold text-text-primary">{heading}</Heading>
+  {body && <p class="w-full text-body-lead whitespace-pre-line text-text-secondary">{body}</p>}
+</div>

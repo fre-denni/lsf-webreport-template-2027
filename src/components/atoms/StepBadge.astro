@@ -1,0 +1,16 @@
+---
+/**
+ * StepBadge — 01 · Atoms · Badges · Step badge (Figma 1:19)
+ * Marks the order of a step or the number of a scenario (28 × 28 circle).
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  label: string;
+  class?: string;
+}
+
+const { label, class: className } = Astro.props;
+---
+
+<span class={cn("inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-badge-secondary text-badge font-bold whitespace-nowrap text-text-badge", className)}>{label}</span>

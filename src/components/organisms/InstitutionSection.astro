@@ -1,0 +1,18 @@
+---
+/**
+ * InstitutionSection — 03 · Organisms · Credits and references ·
+ * Institution credits (1:309)
+ * Institution logo (163:120 · Fit, logo surface) + centred credit text.
+ */
+import MediaSlot from "../atoms/MediaSlot.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"institutionSection">;
+
+const { logo, creditText } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-gap-l bg-surface-primary px-page-gutter pt-section-96 text-center">
+  <MediaSlot image={logo} alt="Institution logo" preset="institution-logo" class="max-w-logo bg-surface-logo" />
+  {creditText && <p class="w-full max-w-copy text-body whitespace-pre-line text-text-secondary">{creditText}</p>}
+</section>

@@ -1,0 +1,19 @@
+---
+/**
+ * DetailCardsSection — 03 · Organisms · Card collections · Detail card row (1:217)
+ * Captioned detail cards (media + centred caption) in rows of three.
+ */
+import MediaCard from "../molecules/MediaCard.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"detailCardsSection">;
+
+const { heading, cards } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-32 bg-surface-primary px-page-gutter pt-section-176">
+  {heading && <h2 class="w-full text-center text-section font-bold text-text-primary">{heading}</h2>}
+  <div class="grid w-full max-w-details grid-cols-1 items-start gap-cards-40 md:grid-cols-3">
+    {cards.map((card) => <MediaCard variant="detail" title={card.title} body={card.body} media={card.media} />)}
+  </div>
+</section>

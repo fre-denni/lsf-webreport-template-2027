@@ -1,0 +1,22 @@
+---
+/**
+ * AppScreenFrame — 02 · Molecules · Media · App screen (Figma 1:108)
+ * Phone screen (65:141 · Fit) paired with a caption. No device bezel: the
+ * screen image itself is the deliverable (WRT-06).
+ */
+import MediaSlot from "../atoms/MediaSlot.astro";
+import { cn } from "../../lib/utils";
+
+interface Props {
+  image?: string | null;
+  caption?: string;
+  class?: string;
+}
+
+const { image, caption, class: className } = Astro.props;
+---
+
+<figure class={cn("flex w-full max-w-phone flex-col items-center gap-gap-section-32", className)}>
+  <MediaSlot image={image} alt={caption ?? ""} preset="phone" />
+  {caption && <figcaption class="w-full text-center text-caption-emphasis font-bold text-text-primary">{caption}</figcaption>}
+</figure>

@@ -1,0 +1,19 @@
+---
+/**
+ * TextCardsSection — 03 · Organisms · Card collections · Ergonomics card row (1:210)
+ * Text-only cards (tinted) in rows of three.
+ */
+import TextCard from "../molecules/TextCard.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"textCardsSection">;
+
+const { heading, cards } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-32 bg-surface-primary px-page-gutter pt-section-144">
+  {heading && <h2 class="w-full text-center text-section font-bold text-text-primary">{heading}</h2>}
+  <div class="grid w-full max-w-cards grid-cols-1 gap-gap-l md:grid-cols-3 md:gap-gap-text-card-row">
+    {cards.map((card) => <TextCard title={card.title} body={card.body} />)}
+  </div>
+</section>

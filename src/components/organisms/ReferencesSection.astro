@@ -1,0 +1,31 @@
+---
+/**
+ * ReferencesSection — 03 · Organisms · Credits and references · References (1:255)
+ * Grouped citations; numbering restarts in every group ("1.", "2.", …) and is
+ * generated from the order, so editors never type numbers.
+ */
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"referencesSection">;
+
+const { heading, groups } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-40 bg-surface-primary px-page-gutter pt-section-172">
+  {heading && <h2 class="w-full text-center text-subsection font-bold text-text-primary">{heading}</h2>}
+  <div class="flex w-full max-w-references flex-col gap-gap-reference-group">
+    {groups.map((group) => (
+      <div class="flex w-full flex-col gap-gap-s">
+        {group.groupTitle && <h3 class="w-full text-group-title font-semibold text-text-secondary">{group.groupTitle}</h3>}
+        <ol class="flex w-full flex-col gap-gap-s">
+          {group.citations.filter((citation) => citation.trim() !== "").map((citation, index) => (
+            <li class="flex w-full flex-row items-start gap-gap-s text-reference text-text-secondary">
+              <span class="shrink-0" aria-hidden="true">{index + 1}.</span>
+              <span class="flex-1 whitespace-pre-line">{citation}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    ))}
+  </div>
+</section>

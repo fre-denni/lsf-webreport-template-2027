@@ -1,0 +1,28 @@
+---
+/**
+ * ScenariosSection — 03 · Organisms · Card collections · Scenario card grid (1:164)
+ * Numbered media cards (369:208 scenario media) in rows of three; numbers are
+ * generated from the row order (01, 02, …). Mobile: one column.
+ */
+import MediaCard from "../molecules/MediaCard.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"scenariosSection">;
+
+const { heading, rows } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-32 bg-surface-primary px-page-gutter pt-section-80">
+  {heading && <h2 class="w-full text-center text-section font-bold text-text-primary">{heading}</h2>}
+  <div class="grid w-full max-w-scenarios grid-cols-1 items-start gap-gap-section-32 md:grid-cols-3">
+    {rows.map((row, index) => (
+      <MediaCard
+        variant="numbered"
+        badge={String(index + 1).padStart(2, "0")}
+        title={row.title}
+        body={row.body}
+        media={row.media}
+      />
+    ))}
+  </div>
+</section>

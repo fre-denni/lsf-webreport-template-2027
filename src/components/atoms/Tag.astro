@@ -1,0 +1,16 @@
+---
+/**
+ * Tag — 01 · Atoms · Badges · Tag (Figma 1:17)
+ * Short topic/category label: badge-primary surface, inverse label 12/20 semibold.
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  label: string;
+  class?: string;
+}
+
+const { label, class: className } = Astro.props;
+---
+
+<span class={cn("inline-flex items-center rounded-sm bg-badge-primary px-inset-s py-inset-xxs text-tag font-semibold whitespace-nowrap text-text-inverse", className)}>{label}</span>

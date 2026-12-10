@@ -4,12 +4,16 @@
  *
  * ≥ 768px · Figma "Site header" (1:122): translucent surface + backdrop blur,
  *   layered over the first section (Hero / Page title) as in every template.
- *   Wordmark left, Nav link row right. Sub-pages (System → App / Device) open
- *   in a hover / focus-within list — not specified in Figma (see handoff).
+ *   Wordmark left, Nav link row right. Sub-pages (System → /system/app,
+ *   /system/device) open in a hover / focus-within list with a caret that
+ *   flips while open — not specified in Figma (see handoff).
  * < 768px · Figma "Mobile site header" (23:2161): in page flow, wordmark +
  *   48px Menu button (Open) that opens the right-side MobileDrawer.
  */
-import { ListIcon } from "@phosphor-icons/react/dist/ssr";
+import { CaretDownIcon } from "@phosphor-icons/react/dist/ssr";
+import MenuButton from "../atoms/MenuButton.astro";
+import NavLink from "../atoms/NavLink.astro";
+import Wordmark from "../atoms/Wordmark.astro";
 import type { NavItem } from "../../types/report";
 import { cn } from "../../lib/utils";
 import MobileDrawer from "./MobileDrawer.astro";
@@ -25,21 +29,17 @@ const drawerId = "mobile-drawer";
 
 const normalize = (p: string) => (p.length > 1 ? p.replace(/\/$/, "") : p);
 const isCurrent = (href?: string) => !!href && normalize(href) === normalize(currentPath);
+// Parent of the current sub-page (e.g. "System" while on /system/app).
+const isSection = (href?: string) =>
+  !!href && href !== "/" && normalize(currentPath).startsWith(`${normalize(href)}/`);
 
-const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-accent";
-// Atoms / Navigation / Nav link (1:11)
-const navLink = cn(
-  "flex items-center px-inset-m py-inset-s text-nav-link whitespace-nowrap text-text-supporting",
-  focusRing,
-);
 ---
 
 <header
   class="z-20 flex w-full items-center justify-between bg-surface-primary px-page-gutter py-inset-s md:absolute md:inset-x-0 md:top-0 md:bg-surface-primary/30 md:py-header-block md:backdrop-blur-header"
 >
   {/* Atoms / Brand / Wordmark (1:9) */}
-  <a href="/" class={cn("text-brand font-bold whitespace-nowrap text-text-accent", focusRing)}>{wordmark}</a>
+  <Wordmark label={wordmark} />
 
   {/* Navigation links slot · Nav link row */}
   <nav aria-label="Main" class="hidden md:flex">
@@ -49,14 +49,21 @@ const navLink = cn(
         const parentHref = item.href || item.subItems?.[0]?.href;
         return (
           <li class={cn("relative flex", hasSub && "group")}>
-            <a
+            <NavLink
+              label={item.label}
               href={parentHref}
-              aria-current={isCurrent(item.href) ? "page" : undefined}
-              aria-haspopup={hasSub ? "true" : undefined}
-              class={navLink}
+              current={isCurrent(item.href) ? "page" : isSection(item.href) ? "true" : undefined}
+              hasPopup={hasSub}
             >
-              {item.label}
-            </a>
+              {hasSub && (
+                <CaretDownIcon
+                  size={16}
+                  weight="bold"
+                  aria-hidden="true"
+                  className="shrink-0 transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
+                />
+              )}
+            </NavLink>
             {hasSub && (
               <ul
                 class="absolute top-full left-0 hidden min-w-full flex-col bg-surface-primary py-inset-s group-hover:flex group-focus-within:flex"
@@ -64,9 +71,7 @@ const navLink = cn(
               >
                 {item.subItems!.map((sub) => (
                   <li class="flex">
-                    <a href={sub.href} aria-current={isCurrent(sub.href) ? "page" : undefined} class={navLink}>
-                      {sub.label}
-                    </a>
+                    <NavLink label={sub.label} href={sub.href} current={isCurrent(sub.href) ? "page" : undefined} />
                   </li>
                 ))}
               </ul>
@@ -78,17 +83,7 @@ const navLink = cn(
   </nav>
 
   {/* Atoms / Navigation / Menu button · Open (23:2144) */}
-  <button
-    type="button"
-    class={cn("flex size-touch items-center justify-center text-text-supporting md:hidden", focusRing)}
-    aria-label="Open menu"
-    aria-expanded="false"
-    aria-controls={drawerId}
-    aria-haspopup="dialog"
-    data-drawer-open
-  >
-    <ListIcon size={24} weight="bold" aria-hidden="true" />
-  </button>
+  <MenuButton action="open" controls={drawerId} class="md:hidden" />
 </header>
 
 <MobileDrawer id={drawerId} navigation={navigation} currentPath={currentPath} />

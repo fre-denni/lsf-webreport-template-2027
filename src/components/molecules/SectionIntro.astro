@@ -1,0 +1,21 @@
+---
+/**
+ * SectionIntro — 02 · Molecules · Copy · Section introduction (Figma 1:83)
+ * Centred heading + short introduction before the main content.
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  heading: string;
+  body?: string;
+  as?: "h2" | "h3";
+  class?: string;
+}
+
+const { heading, body, as: Heading = "h3", class: className } = Astro.props;
+---
+
+<div class={cn("flex w-full max-w-copy flex-col items-center gap-gap-l text-center", className)}>
+  <Heading class="w-full text-feature-title font-semibold text-text-primary">{heading}</Heading>
+  {body && <p class="w-full text-body whitespace-pre-line text-text-secondary">{body}</p>}
+</div>

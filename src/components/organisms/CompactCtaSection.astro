@@ -1,0 +1,21 @@
+---
+/**
+ * CompactCtaSection — 03 · Organisms · Actions · Call to action / Compact (1:159)
+ * Next step that needs less vertical space. `showBody` defaults to false in
+ * Keystatic.
+ */
+import Button from "../atoms/Button.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"compactCta">;
+
+const { heading, showBody, body, buttonLabel, buttonHref } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center bg-surface-primary px-page-gutter pt-section-48">
+  <div class="flex w-full max-w-copy flex-col items-center gap-gap-l rounded-md bg-surface-accent px-cta-24 py-cta-36 text-center">
+    <h2 class="w-full text-cta-compact font-normal whitespace-pre-line text-text-inverse">{heading}</h2>
+    {showBody && body && <p class="w-full text-body-lead whitespace-pre-line text-text-on-feature">{body}</p>}
+    {buttonLabel && <Button label={buttonLabel} href={buttonHref || undefined} variant="light" />}
+  </div>
+</section>

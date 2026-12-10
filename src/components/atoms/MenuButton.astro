@@ -1,0 +1,42 @@
+---
+/**
+ * MenuButton — 01 · Atoms · Navigation · Menu button (Figma 23:2150)
+ * Action = Open (23:2144) · List icon, opens the Mobile side menu.
+ * Action = Close (23:2147) · X icon, closes it.
+ * 48 × 48 touch target. Behaviour lives in MobileDrawer.astro's script,
+ * found through the data-drawer-open / data-drawer-close hooks.
+ */
+import { ListIcon, XIcon } from "@phosphor-icons/react/dist/ssr";
+import { cn } from "../../lib/utils";
+
+interface Props {
+  action: "open" | "close";
+  /** id of the drawer this button opens (Action = Open) */
+  controls?: string;
+  class?: string;
+}
+
+const { action, controls, class: className } = Astro.props;
+const classes = cn(
+  "flex size-touch items-center justify-center text-text-supporting focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-accent",
+  className,
+);
+---
+
+{action === "open" ? (
+  <button
+    type="button"
+    class={classes}
+    aria-label="Open menu"
+    aria-expanded="false"
+    aria-controls={controls}
+    aria-haspopup="dialog"
+    data-drawer-open
+  >
+    <ListIcon size={24} weight="bold" aria-hidden="true" />
+  </button>
+) : (
+  <button type="button" class={classes} aria-label="Close menu" data-drawer-close>
+    <XIcon size={24} weight="bold" aria-hidden="true" />
+  </button>
+)}

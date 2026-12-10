@@ -1,0 +1,34 @@
+---
+/**
+ * MediaSection — 03 · Organisms · Media
+ * Figma: Architecture diagram (1:175) · Demo media (1:178) ·
+ *        Presentation media (1:181) · Prototype media (1:184)
+ * One proportional MediaSlot; the preset picks ratio, Fit/Crop and the Figma
+ * width (diagram 1000 · embed 1080 · presentation 704).
+ */
+import MediaSlot from "../atoms/MediaSlot.astro";
+import type { MediaPreset } from "../../types/report";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"mediaSection">;
+
+const { heading, media } = Astro.props;
+
+// Full class strings so Tailwind can detect them.
+const WIDTH: Partial<Record<MediaPreset, string>> = {
+  "wide-diagram": "max-w-diagram",
+  "tall-screen": "max-w-copy",
+  embed: "max-w-embed",
+  presentation: "max-w-presentation",
+  poster: "max-w-copy",
+  phone: "max-w-phone",
+};
+const isDiagram = media.preset === "wide-diagram" || media.preset === "tall-screen";
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-40 bg-surface-primary px-page-gutter pt-section-96">
+  {heading && (
+    <h2 class:list={["w-full text-center font-bold text-text-primary", isDiagram ? "text-section" : "text-subsection"]}>{heading}</h2>
+  )}
+  <MediaSlot {...media} class:list={["w-full", WIDTH[media.preset] ?? "max-w-embed"]} />
+</section>

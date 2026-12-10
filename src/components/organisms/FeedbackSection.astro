@@ -1,0 +1,21 @@
+---
+/**
+ * FeedbackSection — 03 · Organisms · Content sections · Feedback panels (1:224)
+ * Tinted feedback panels (1:336) with per-panel `mediaPosition`.
+ */
+import InfoPanel from "../molecules/InfoPanel.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"feedbackSection">;
+
+const { heading, panels } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-36 bg-surface-primary px-page-gutter pt-section-224">
+  {heading && <h2 class="w-full text-center text-section font-bold text-text-primary">{heading}</h2>}
+  <div class="flex w-full max-w-cards flex-col gap-gap-section-36">
+    {panels.map((panel) => (
+      <InfoPanel title={panel.title} body={panel.body} media={panel.media} mediaPosition={panel.mediaPosition} surface="tinted" />
+    ))}
+  </div>
+</section>

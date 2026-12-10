@@ -1,0 +1,17 @@
+---
+/**
+ * PageOpening — 03 · Organisms · Page openings · Page title
+ * Figma: 1:135 (UI Kit) · template instances 1:388 (desktop) / 21:1591 (360 px)
+ * Centred page title for internal pages. The top inset (28 → 144) clears the
+ * desktop header that overlays the first section (WRT-07).
+ */
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"pageOpening">;
+
+const { heading } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center bg-surface-primary px-page-gutter pt-page-title pb-gap-compact-card md:pb-0">
+  <h1 class="w-full text-center text-page-title font-bold text-text-primary">{heading}</h1>
+</section>

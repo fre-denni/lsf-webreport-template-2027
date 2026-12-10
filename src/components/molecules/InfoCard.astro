@@ -1,0 +1,21 @@
+---
+/**
+ * InfoCard — 02 · Molecules · Panels · Info panel (Figma 1:115)
+ * A short technical explanation without media (compact title + body).
+ * Not to be confused with InfoPanel (Panels / Feedback · Testing, with media).
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  title: string;
+  body?: string;
+  class?: string;
+}
+
+const { title, body, class: className } = Astro.props;
+---
+
+<article class={cn("flex w-full flex-col items-start gap-gap-s rounded-md bg-surface-primary p-inset-xl", className)}>
+  <h3 class="w-full text-card-title-compact font-semibold text-text-primary">{title}</h3>
+  {body && <p class="w-full text-body-secondary whitespace-pre-line text-text-secondary">{body}</p>}
+</article>

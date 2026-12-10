@@ -1,0 +1,42 @@
+---
+/**
+ * NavLink — 01 · Atoms · Navigation · Nav link (Figma 1:11)
+ * One navigation destination (label 16/24, supporting colour).
+ * - `bar`: desktop Nav link row item (12 px inline · 8 px block inset).
+ * - `row`: Mobile side menu row (48 px touch height, full width).
+ * Without `href` it renders a non-interactive label (e.g. a drawer group).
+ * The default slot sits after the label (e.g. a dropdown caret).
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  label: string;
+  href?: string;
+  /** "page" = this page · "true" = parent of the current page */
+  current?: "page" | "true";
+  variant?: "bar" | "row";
+  hasPopup?: boolean;
+  class?: string;
+}
+
+const { label, href, current, variant = "bar", hasPopup = false, class: className } = Astro.props;
+
+const classes = cn(
+  "flex items-center gap-gap-compact text-nav-link whitespace-nowrap text-text-supporting",
+  variant === "bar" ? "px-inset-m py-inset-s" : "h-touch w-full py-inset-s",
+  href && "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-accent",
+  className,
+);
+---
+
+{href ? (
+  <a href={href} aria-current={current} aria-haspopup={hasPopup ? "true" : undefined} class={classes}>
+    {label}
+    <slot />
+  </a>
+) : (
+  <span class={classes}>
+    {label}
+    <slot />
+  </span>
+)}

@@ -1,0 +1,59 @@
+---
+/**
+ * InfoPanel — 02 · Molecules · Panels
+ * Figma: Panels / Feedback (1:336 · tinted) · Panels / Testing (1:357 · primary)
+ *
+ * Heading + body (+ optional supporting list) beside a proportional MediaSlot.
+ * `mediaPosition` is set per panel. Desktop: side by side, vertically centred.
+ * Mobile (< 768 px): stacked in DOM order (WRT-05).
+ */
+import ListItem from "../atoms/ListItem.astro";
+import MediaSlot from "../atoms/MediaSlot.astro";
+import type { MediaSlotData } from "../../types/report";
+import { cn } from "../../lib/utils";
+
+interface Props {
+  title: string;
+  body?: string;
+  media: Partial<MediaSlotData>;
+  mediaPosition?: "right" | "left";
+  /** Feedback panels sit on `tinted`, testing panels on `primary`. */
+  surface?: "tinted" | "primary";
+  /** Optional supporting lines (Figma "Additional content" slot). */
+  items?: ReadonlyArray<string>;
+  class?: string;
+}
+
+const {
+  title,
+  body,
+  media,
+  mediaPosition = "right",
+  surface = "tinted",
+  items = [],
+  class: className,
+} = Astro.props;
+
+const mediaFirst = mediaPosition === "left";
+const lines = items.filter((line) => line.trim() !== "");
+---
+
+<article
+  class={cn(
+    "flex w-full flex-col gap-panel-gap rounded-md p-panel-24 md:flex-row md:items-center",
+    surface === "tinted" ? "bg-surface-tinted" : "bg-surface-primary",
+    className,
+  )}
+>
+  {mediaFirst && <MediaSlot {...media} class="w-full md:w-96 md:shrink-0" />}
+  <div class="flex w-full flex-col gap-gap-panel-content p-inset-m md:flex-1">
+    <h3 class="text-feature-title font-semibold text-text-primary">{title}</h3>
+    {body && <p class="text-body whitespace-pre-line text-text-secondary">{body}</p>}
+    {lines.length > 0 && (
+      <ul class="flex w-full flex-col gap-gap-s">
+        {lines.map((line) => <ListItem text={line} />)}
+      </ul>
+    )}
+  </div>
+  {!mediaFirst && <MediaSlot {...media} class="w-full md:w-96 md:shrink-0" />}
+</article>

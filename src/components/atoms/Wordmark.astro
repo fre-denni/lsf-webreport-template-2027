@@ -1,0 +1,24 @@
+---
+/**
+ * Wordmark — 01 · Atoms · Brand · Wordmark (Figma 1:9)
+ * Project name as a text brand mark (accent colour, brand 20/28 bold).
+ * Links home by default.
+ */
+import { cn } from "../../lib/utils";
+
+interface Props {
+  label: string;
+  href?: string;
+  class?: string;
+}
+
+const { label, href = "/", class: className } = Astro.props;
+---
+
+<a
+  href={href}
+  class={cn(
+    "text-brand font-bold whitespace-nowrap text-text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-accent",
+    className,
+  )}>{label}</a
+>

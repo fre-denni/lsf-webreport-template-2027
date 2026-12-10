@@ -1,0 +1,26 @@
+---
+/**
+ * AbstractCard — 02 · Molecules · Cards · Abstract card (Figma 1:98)
+ * A key point without an image: step badge beside an accent title and a
+ * relaxed body, on the secondary surface (Landing summary grid).
+ */
+import StepBadge from "../atoms/StepBadge.astro";
+import { cn } from "../../lib/utils";
+
+interface Props {
+  title: string;
+  body?: string;
+  badge?: string;
+  class?: string;
+}
+
+const { title, body, badge, class: className } = Astro.props;
+---
+
+<article class={cn("flex w-full flex-row items-start gap-gap-l rounded-lg bg-surface-secondary p-card-32", className)}>
+  {badge && <StepBadge label={badge} />}
+  <div class="flex w-full flex-col gap-gap-s">
+    <h3 class="w-full text-card-title font-semibold text-text-accent">{title}</h3>
+    {body && <p class="w-full text-body-relaxed whitespace-pre-line text-text-secondary">{body}</p>}
+  </div>
+</article>

@@ -1,0 +1,21 @@
+---
+/**
+ * AppScreensSection — 03 · Organisms · Content sections · Application showcase (1:196)
+ * Featured heading, Section introduction, then App screen rows (65:141 · Fit).
+ */
+import AppScreenFrame from "../molecules/AppScreenFrame.astro";
+import SectionIntro from "../molecules/SectionIntro.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"appScreensSection">;
+
+const { heading, introHeading, introBody, screens } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-40 bg-surface-primary px-page-gutter pt-section-96">
+  {heading && <h2 class="w-full text-center text-featured font-bold text-text-primary">{heading}</h2>}
+  {introHeading && <SectionIntro heading={introHeading} body={introBody} />}
+  <div class="grid w-full max-w-showcase grid-cols-1 justify-items-center gap-cards-58 md:grid-cols-3">
+    {screens.map((screen) => <AppScreenFrame image={screen.image} caption={screen.caption} />)}
+  </div>
+</section>

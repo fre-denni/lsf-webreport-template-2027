@@ -1,0 +1,29 @@
+---
+/**
+ * TestingSection — 03 · Organisms · Content sections · Testing case studies (1:204)
+ * Section introduction + case study panels (Panels / Testing 1:357, primary
+ * surface). Media alternates right / left as in the Figma component.
+ */
+import InfoPanel from "../molecules/InfoPanel.astro";
+import SectionIntro from "../molecules/SectionIntro.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"testingSection">;
+
+const { introHeading, introBody, caseStudies } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-32 bg-surface-primary px-page-gutter pt-section-48">
+  {introHeading && <SectionIntro as="h2" heading={introHeading} body={introBody} />}
+  <div class="flex w-full max-w-showcase flex-col gap-gap-section-36">
+    {caseStudies.map((study, index) => (
+      <InfoPanel
+        title={study.title}
+        body={study.body}
+        media={study.media}
+        mediaPosition={index % 2 === 0 ? "right" : "left"}
+        surface="primary"
+      />
+    ))}
+  </div>
+</section>

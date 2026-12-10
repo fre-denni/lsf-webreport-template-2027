@@ -1,0 +1,29 @@
+---
+/**
+ * AcknowledgementsSection — 03 · Organisms · Credits and references ·
+ * Acknowledgements (1:247)
+ * Centred list of names (body 16/24, 6 px apart). Each Keystatic item adds an
+ * optional role/group label above its names (one name per line).
+ */
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"acknowledgementsSection">;
+
+const { heading, items } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-24 bg-surface-primary px-page-gutter pt-section-112 text-center">
+  {heading && <h2 class="w-full text-subsection font-bold text-text-primary">{heading}</h2>}
+  <div class="flex w-full max-w-list flex-col gap-gap-xl">
+    {items.map((item) => (
+      <div class="flex w-full flex-col gap-gap-compact">
+        {item.roleOrGroup && <h3 class="w-full text-group-title font-semibold text-text-secondary">{item.roleOrGroup}</h3>}
+        <ul class="flex w-full flex-col gap-gap-compact">
+          {item.names.split("\n").filter((name) => name.trim() !== "").map((name) => (
+            <li class="w-full text-body text-text-secondary">{name.trim()}</li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,31 @@
+---
+/**
+ * TechnologySection — 03 · Organisms · Content sections
+ * Keystatic schema: heading + information panels, each with its own
+ * `mediaPosition`. Rendered as a stacked InfoPanel list (Panels / Feedback,
+ * tinted) at the Technology split width (1160 → 1024 panels, 1:187).
+ * A panel without an image is a text-only Figma Info panel (InfoCard · 1:115).
+ * Note: Figma's Technology split (1:187) is one tall diagram + text-only
+ * Info panels; the CMS schema asks for per-panel media instead.
+ */
+import InfoCard from "../molecules/InfoCard.astro";
+import InfoPanel from "../molecules/InfoPanel.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"technologySection">;
+
+const { heading, panels } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center gap-section-gap-36 bg-surface-primary px-page-gutter pt-section-64">
+  {heading && <h2 class="w-full text-center text-section font-bold text-text-primary">{heading}</h2>}
+  <div class="flex w-full max-w-cards flex-col gap-gap-section-36">
+    {panels.map((panel) =>
+      panel.media.image ? (
+        <InfoPanel title={panel.title} body={panel.body} media={panel.media} mediaPosition={panel.mediaPosition} surface="tinted" />
+      ) : (
+        <InfoCard title={panel.title} body={panel.body} class="bg-surface-tinted" />
+      ),
+    )}
+  </div>
+</section>

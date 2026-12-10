@@ -1,0 +1,21 @@
+---
+/**
+ * WideCtaSection — 03 · Organisms · Actions · Call to action / Wide (1:154)
+ * Prominent standalone next step on the accent surface. `showBody` defaults to
+ * true in Keystatic.
+ */
+import Button from "../atoms/Button.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"wideCta">;
+
+const { heading, showBody, body, buttonLabel, buttonHref } = Astro.props;
+---
+
+<section class="flex w-full flex-col items-center bg-surface-primary px-page-gutter pt-section-112">
+  <div class="flex w-full max-w-cards flex-col items-center gap-gap-l rounded-md bg-surface-accent px-cta-24 py-cta-68 text-center">
+    <h2 class="w-full text-cta font-normal whitespace-pre-line text-text-inverse">{heading}</h2>
+    {showBody && body && <p class="w-full text-body-lead whitespace-pre-line text-text-on-feature">{body}</p>}
+    {buttonLabel && <Button label={buttonLabel} href={buttonHref || undefined} variant="light" />}
+  </div>
+</section>

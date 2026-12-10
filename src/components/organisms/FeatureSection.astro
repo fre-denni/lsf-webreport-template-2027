@@ -1,0 +1,33 @@
+---
+/**
+ * FeatureSection — 03 · Organisms · Content sections · Feature section
+ * Figma: 1:315 (Media position = Right 1:316 / Left 1:326) · 360 px 21:2268
+ * Optional topic tags + Feature copy beside a 14:11 MediaSlot.
+ * Mobile: one column in DOM order (media first when mediaPosition = left).
+ */
+import MediaSlot from "../atoms/MediaSlot.astro";
+import Tag from "../atoms/Tag.astro";
+import FeatureCopy from "../molecules/FeatureCopy.astro";
+import type { SectionProps } from "../../types/sections";
+
+type Props = SectionProps<"featureSection">;
+
+const { mediaPosition, showTags, tags, heading, body, media } = Astro.props;
+const mediaFirst = mediaPosition === "left";
+const visibleTags = showTags ? tags.filter((tag) => tag.trim() !== "") : [];
+---
+
+<section class="flex w-full flex-col items-center bg-surface-primary px-page-gutter py-section-28-40">
+  <div class="flex w-full max-w-feature flex-col gap-stack-96 md:flex-row md:items-center">
+    {mediaFirst && <MediaSlot {...media} class="w-full md:flex-1" />}
+    <div class="flex w-full flex-col items-start gap-gap-feature-copy md:max-w-feature-copy md:shrink-0">
+      {visibleTags.length > 0 && (
+        <ul class="flex flex-row flex-wrap items-start gap-gap-s" aria-label="Topics">
+          {visibleTags.map((tag) => <li class="flex"><Tag label={tag} /></li>)}
+        </ul>
+      )}
+      <FeatureCopy heading={heading} body={body} />
+    </div>
+    {!mediaFirst && <MediaSlot {...media} class="w-full md:flex-1" />}
+  </div>
+</section>
