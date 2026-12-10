@@ -47,4 +47,6 @@ export interface ProjectPerson {
 export interface SiteSettings {
   wordmark: string;
   people: ReadonlyArray<ProjectPerson>;
+  /** Student's duplicated Figma file (Keystatic Figma links); empty = template file. */
+  figmaFileUrl?: string;
 }

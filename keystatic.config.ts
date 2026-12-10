@@ -650,6 +650,17 @@ export default config({
           { label: "Mobile side menu", node: "23:2167" },
           { label: "Site footer", node: "1:130" },
         ]),
+        figmaFileUrl: fields.text({
+          label: "Your Figma File URL (optional)",
+          description:
+            "Paste the link of your duplicated copy of the Figma template (figma.com/design/…). All “Figma ↗” links in Keystatic then open your file instead of the template. Leave empty to use the template file. Reload Keystatic after saving.",
+          validation: {
+            pattern: {
+              regex: /^$|^https:\/\/(www\.)?figma\.com\/(design|file)\/[A-Za-z0-9]{22,128}(\/.*)?$/,
+              message: "Paste a Figma file link, e.g. https://www.figma.com/design/AbC123…/My-report",
+            },
+          },
+        }),
         wordmark: fields.text({
           label: "Project Name",
           description:

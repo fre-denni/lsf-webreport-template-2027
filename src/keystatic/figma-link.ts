@@ -2,17 +2,34 @@
 // Keystatic helper field: shows "Open in Figma" links to the component the
 // form edits (Dev Mode, where Code Connect snippets are visible).
 // It stores nothing: the content JSON never gets a `figma` key.
+//
+// Links point to the student's own copy of the Figma file when
+// Project Details → "Your Figma File URL" (siteData.figmaFileUrl) is set,
+// otherwise to the template file. Duplicating a Figma file keeps node IDs,
+// so the same node IDs work in both.
 import { createElement as h } from "react";
 import type { BasicFormField } from "@keystatic/core";
+import siteData from "../content/settings/site.json";
 
-const FIGMA_FILE =
-  "https://www.figma.com/design/3s63eWot7dAS0x5yJDQZ4A/Web-report-template";
+export const COMMUNITY_FIGMA_URL =
+  "https://www.figma.com/community/file/1712984438719089818";
+
+/** Accepts any figma.com /design/ or /file/ link; returns the file URL without query. */
+export function normalizeFigmaFileUrl(url: string | null | undefined): string | null {
+  const match = url
+    ?.trim()
+    .match(/^https:\/\/(?:www\.)?figma\.com\/(?:design|file)\/([A-Za-z0-9]{22,128})(\/[^?#]*)?/);
+  return match ? `https://www.figma.com/design/${match[1]}${match[2] ?? ""}` : null;
+}
+
+const settings = siteData as { figmaFileUrl?: string | null };
+export const FIGMA_BASE_URL = normalizeFigmaFileUrl(settings.figmaFileUrl) ?? COMMUNITY_FIGMA_URL;
 
 export type FigmaRef = { label: string; node: string };
 
-/** "1:137" → Dev Mode URL for that node. */
-export const figmaUrl = (node: string) =>
-  `${FIGMA_FILE}?node-id=${node.replace(":", "-")}&m=dev`;
+/** "1:137" (or "1-137") → Dev Mode URL for that node in the active Figma file. */
+export const figmaDevLink = (nodeId: string) =>
+  `${FIGMA_BASE_URL}?node-id=${nodeId.replace(":", "-")}&m=dev`;
 
 /**
  * figmaLink("Hero", "1:137") or figmaLink([{ label, node }, …]).
@@ -48,7 +65,7 @@ export function figmaLink(
             "a",
             {
               key: link.node,
-              href: figmaUrl(link.node),
+              href: figmaDevLink(link.node),
               target: "_blank",
               rel: "noopener noreferrer",
               style: {
