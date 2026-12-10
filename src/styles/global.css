@@ -133,6 +133,55 @@
     --type-caption-footer-leading-secondary-xxs
   );
 
+  /* Molecule / organism text styles (Figma Typography/* styles) */
+  /* type-heading-feature: semibold 30/36 → 26/32 (fluid section size) */
+  --text-feature-title: var(--type-section);
+  --text-feature-title--line-height: var(--leading-section-36);
+  --text-feature-title--letter-spacing: var(
+    --type-heading-feature-tracking-default-xxl
+  );
+  /* type-heading-panel: semibold 24/32 (Numbered media card) */
+  --text-panel-title: var(--type-heading-panel-size-default-xl);
+  --text-panel-title--line-height: var(--type-heading-panel-leading-default-xl);
+  --text-panel-title--letter-spacing: var(
+    --type-heading-panel-tracking-default-xl
+  );
+  /* type-heading-card-compact: semibold 18/26 (Info panel, Captioned detail) */
+  --text-card-title-compact: var(--type-heading-card-size-compact-m);
+  --text-card-title-compact--line-height: var(
+    --type-heading-card-leading-compact-m
+  );
+  --text-card-title-compact--letter-spacing: var(
+    --type-heading-card-tracking-compact-m
+  );
+  /* type-heading-info: semibold 18/28 (Profile name) */
+  --text-info-title: var(--type-heading-info-size-default-m);
+  --text-info-title--line-height: var(--type-heading-info-leading-default-m);
+  --text-info-title--letter-spacing: var(--type-heading-info-tracking-default-m);
+  /* type-heading-cta-secondary: regular 30/36 → 26/32 (Compact CTA) */
+  --text-cta-compact: var(--type-section);
+  --text-cta-compact--line-height: var(--leading-section-36);
+  --text-cta-compact--letter-spacing: var(
+    --type-heading-cta-tracking-secondary-xxl
+  );
+  /* type-heading-group: semibold 14/20 (Reference group title) */
+  --text-group-title: var(--type-heading-group-size-default-xs);
+  --text-group-title--line-height: var(--type-heading-group-leading-default-xs);
+  /* type-body-secondary 14/22 · type-body-relaxed 16/26 */
+  --text-body-secondary: var(--type-body-size-secondary-xs);
+  --text-body-secondary--line-height: var(--type-body-leading-secondary-xs);
+  --text-body-relaxed: var(--type-body-size-relaxed-s);
+  --text-body-relaxed--line-height: var(--type-body-leading-relaxed-s);
+  /* type-caption-emphasis: bold 18/28 (App screen caption) */
+  --text-caption-emphasis: var(--type-caption-size-emphasis-m);
+  --text-caption-emphasis--line-height: var(--type-caption-leading-emphasis-m);
+  /* type-label-compact: semibold 12/20 (Tag) */
+  --text-tag: var(--type-label-size-compact-xxs);
+  --text-tag--line-height: var(--type-label-leading-compact-xxs);
+  /* type-label-reference: regular 12/18 (Citation + number) */
+  --text-reference: var(--type-label-size-reference-xxs);
+  --text-reference--line-height: var(--type-label-leading-reference-xxs);
+
   /* =========================================================
      3. SPAZIATURE (Inset / Padding & Gap Responsive)
      Uso: px-page-gutter, py-section-96, gap-cards-32
@@ -191,6 +240,52 @@
   --container-hero-copy: 448px; /* Hero text max width */
   --spacing-hero-content: 620px; /* desktop Hero content min height (812 total) */
   --spacing-hero-mobile: 784px; /* 360 px example frame height */
+
+  /* Page organisms (Figma templates 1:378 … 1:417 · 360 px frames 21:*) */
+  /* Fluid section insets bound in the templates */
+  --spacing-page-title: var(--inset-section-28-144); /* 28 → 144 (clears overlaid header) */
+  --spacing-section-28-64: var(--inset-section-28-64); /* Feature · intro top */
+  --spacing-section-28-40: var(--inset-section-28-40); /* Feature rows */
+  --spacing-section-172: var(--inset-section-40-172); /* References top */
+  --spacing-section-gap-24: var(--gap-section-16-24); /* Acknowledgements */
+  --spacing-cta-24: var(--inset-cta-20-24); /* CTA panel inline */
+  --spacing-panel-gap: var(--gap-panel-20-24); /* Panel media ↔ copy */
+  /* Fixed component spacing (Figma Semantic/* bindings) */
+  --spacing-gap-s: var(--space-gap-default-s); /* 8 */
+  --spacing-gap-l: var(--space-gap-default-l); /* 16 */
+  --spacing-gap-xl: var(--space-gap-default-xl); /* 24 */
+  --spacing-gap-compact: var(--space-gap-compact-xs); /* 6 */
+  --spacing-gap-panel-content: var(--space-gap-panel-content-m); /* 14 */
+  --spacing-gap-feature-copy: var(--space-gap-feature-copy-l); /* 18 */
+  --spacing-gap-reference-group: var(--space-gap-reference-group-xl); /* 28 */
+  --spacing-gap-text-card-row: var(--space-gap-text-card-row-l); /* 15.5 */
+  --spacing-gap-section-32: var(--space-gap-section-xxl); /* 32 */
+  --spacing-gap-section-36: var(--space-gap-section-36-xxl); /* 36 */
+  --spacing-gap-profile-rows: var(--space-gap-profile-rows-5xl); /* 56 */
+  --spacing-inset-xxs: var(--space-inset-default-xxs); /* 2 */
+  --spacing-inset-xl: var(--space-inset-default-xl); /* 24 */
+  --spacing-inset-media-card: var(--space-inset-media-card-l); /* 18 */
+  --spacing-section-32: var(--space-gap-section-xxl); /* 32 fixed (Testing top) */
+  /* Raw Figma content widths, not variable-bound (max-width only, fluid below): */
+  --container-copy: 576px; /* Section intro, compact CTA, conclusions */
+  --container-feature: 1104px; /* Feature columns */
+  --container-feature-copy: 448px; /* Feature text */
+  --container-cards: 1024px; /* Abstract/text cards, wide CTA, feedback panels */
+  --container-scenarios: 1280px; /* Scenario rows */
+  --container-details: 1232px; /* Detail card row */
+  --container-technology: 1160px; /* Technology columns */
+  --container-showcase: 896px; /* App screens, testing panels */
+  --container-team: 768px; /* Team profiles */
+  --container-references: 512px; /* Reference groups */
+  --container-list: 360px; /* Acknowledgement list */
+  --container-caption: 320px; /* Captioned detail caption */
+  --container-embed: 1080px; /* Embed · Prototype / Demo media */
+  --container-diagram: 1000px; /* Architecture diagram */
+  --container-presentation: 704px; /* Presentation media */
+  --container-posters: 872px; /* Poster row */
+  --container-logo: 163px; /* Institution logo */
+  --container-portrait: 160px; /* Profile portrait */
+  --container-phone: 260px; /* App screen */
 
   /* Media placeholder device radius — Figma radii are NOT variable-bound
      (raw 4 / 6 / 8 / 28 px); 4/6/8 use Tailwind's rounded-sm/md/lg. */
